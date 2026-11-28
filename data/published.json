@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261120",
-      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! 😱 (Reacciones Épicas)",
-      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! 😱 (Reacciones Épicas)",
-      "date": "20261120-234414",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/ranking-20261120-234414",
-      "instagram": null
-    },
-    {
       "type": "live",
       "key": "mejores-20261121-002244-1",
       "title": "¡Pánico en GTA 6! Momento de pura tensión",
@@ -3147,6 +3137,16 @@
       "date": "20261128-212901",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5ee47cb716685f77b67f"
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261128",
+      "title": "LO MÁS VIRAL DE GTA 6 HOY 🚀",
+      "video_title": "LO MÁS VIRAL DE GTA 6 HOY 🚀",
+      "date": "20261128-231738",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-9587159ada07bf41119f",
+      "instagram": null
     }
   ]
 }
