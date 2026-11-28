@@ -2,17 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "live-20261120-232338-7",
-      "title": "PASEO A TODA VELOCIDAD CON LUCIA",
-      "video_title": "PASEO A TODA VELOCIDAD CON LUCIA",
-      "date": "20261120-232338",
-      "source": "https://kick.com/tedysincontrol",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/directo-20261120-232338",
-      "file": "out/20261120-232338-directo-tedysincontrol/clip7.mp4"
-    },
-    {
-      "type": "live",
       "key": "live-20261120-232338-8",
       "title": "TIEMPO LIBRE CON LUCIA EN GTA 6",
       "video_title": "TIEMPO LIBRE CON LUCIA EN GTA 6",
@@ -3150,6 +3139,15 @@
       "date": "20261128-185929",
       "youtube": "https://youtube.com/shorts/7NKQH3NEoJ8",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-211424"
+    },
+    {
+      "key": "a333a25205770cec",
+      "title": "The best hidden side missions in GTA 6 and where to find them - Red Bull",
+      "video_title": "¡Descubren Misiones Ocultas y Cajas Fuertes en GTA 6!",
+      "date": "20261128-205613",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-86fa3b3f6aa242cfeb71",
+      "instagram": null
     }
   ]
 }
