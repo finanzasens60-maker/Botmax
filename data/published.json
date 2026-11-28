@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "type": "live",
-      "key": "live-20261120-232338-8",
-      "title": "TIEMPO LIBRE CON LUCIA EN GTA 6",
-      "video_title": "TIEMPO LIBRE CON LUCIA EN GTA 6",
-      "date": "20261120-232338",
-      "source": "https://kick.com/tedysincontrol",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/directo-20261120-232338",
-      "file": "out/20261120-232338-directo-tedysincontrol/clip8.mp4"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261120",
       "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! 😱 (Reacciones Épicas)",
@@ -3148,6 +3137,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-86fa3b3f6aa242cfeb71",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Secretos",
+      "key": "long-20261128-212901",
+      "title": "GTA seis: ¡Siete Secretos y Easter Eggs Ocultos que NO VISTE!",
+      "video_title": "GTA seis: ¡Siete Secretos y Easter Eggs Ocultos que NO VISTE!",
+      "date": "20261128-212901",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5ee47cb716685f77b67f"
     }
   ]
 }
