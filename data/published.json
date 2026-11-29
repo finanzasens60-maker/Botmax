@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_01",
-      "title": "El plan de la ganga para viajar en jet privado a Cartagena",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/fp4VjYLOsoQ",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261121-013920-westcol_02",
       "title": "Brindis oficial de la ganga con Westcol",
       "date": "20261121-162845",
@@ -3108,6 +3100,15 @@
       "date": "20261129-190052",
       "youtube": "https://youtube.com/shorts/k-JRpqPATLo",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "key": "b594c585f79cbc7c",
+      "title": "GTA 6's Michael De Santa, Trevor Philips & Franklin Clinton Easter Egg Explained - SVG",
+      "video_title": "Los secretos y guiños ocultos de GTA 6 que debes conocer",
+      "date": "20261129-205933",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-26fb5ba7eff9c1fb94b4",
+      "instagram": null
     }
   ]
 }
