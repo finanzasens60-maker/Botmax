@@ -2,17 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "mejores-20261121-002244-6",
-      "title": "El peor conductor de bicicletas en GTA 6",
-      "video_title": "El peor conductor de bicicletas en GTA 6",
-      "date": "20261121-002244",
-      "source": "https://kick.com/tedysincontrol/videos/01a1f5cb-bae0-7504-9114-875d3e275d6c",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/mejores-20261121-002244",
-      "file": "out/20261121-002244-mejores-tedysincontrol/clip6.mp4"
-    },
-    {
-      "type": "live",
       "key": "mejores-20261121-002244-7",
       "title": "Escuchando los temazos musicales en GTA VI",
       "video_title": "Escuchando los temazos musicales en GTA VI",
@@ -3138,6 +3127,15 @@
       "ts": 1795925504,
       "tiktok": "v_inbox_file~v2.7713440586208053255",
       "caption": "La ganga rodando junta por el camino destapado #westcol #laganga #motos #stunt #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_05",
+      "title": "Se cayó una cuatrimoto a la zanja en plena rodada",
+      "date": "20261129-072203",
+      "ts": 1795937236,
+      "tiktok": "v_inbox_file~v2.7713490910906075188",
+      "caption": "Se cayó una cuatrimoto a la zanja en plena rodada #Westcol #Cuatrimoto #Accidente #LaGanga #GTA6 #fyp"
     }
   ]
 }
