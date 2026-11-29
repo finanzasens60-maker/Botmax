@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_02",
-      "title": "Brindis oficial de la ganga con Westcol",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/Uo8pt-dgcAA",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261121-013920-westcol_03",
       "title": "La idea de Westcol de armar una cama gigante para toda la ganga",
       "date": "20261121-162845",
@@ -3108,6 +3100,16 @@
       "date": "20261129-205933",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-26fb5ba7eff9c1fb94b4",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261129",
+      "title": "¡Los 5 momentos más virales de GTA seis hoy!",
+      "video_title": "¡Los 5 momentos más virales de GTA seis hoy!",
+      "date": "20261129-232231",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e73a7b073e2e62765a84",
       "instagram": null
     }
   ]
