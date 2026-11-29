@@ -2,50 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "mejores-20261121-002244-2",
-      "title": "Probando la conducción por primera vez en GTA VI",
-      "video_title": "Probando la conducción por primera vez en GTA VI",
-      "date": "20261121-002244",
-      "source": "https://kick.com/tedysincontrol/videos/01a1f5cb-bae0-7504-9114-875d3e275d6c",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/mejores-20261121-002244",
-      "file": "out/20261121-002244-mejores-tedysincontrol/clip2.mp4"
-    },
-    {
-      "type": "live",
-      "key": "mejores-20261121-002244-3",
-      "title": "¡Me robé un carro y la policía me persigue!",
-      "video_title": "¡Me robé un carro y la policía me persigue!",
-      "date": "20261121-002244",
-      "source": "https://kick.com/tedysincontrol/videos/01a1f5cb-bae0-7504-9114-875d3e275d6c",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/mejores-20261121-002244",
-      "file": "out/20261121-002244-mejores-tedysincontrol/clip3.mp4"
-    },
-    {
-      "type": "live",
-      "key": "mejores-20261121-002244-4",
-      "title": "¡Disparo épico a la cabeza en GTA 6!",
-      "video_title": "¡Disparo épico a la cabeza en GTA 6!",
-      "date": "20261121-002244",
-      "source": "https://kick.com/tedysincontrol/videos/01a1f5cb-bae0-7504-9114-875d3e275d6c",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/mejores-20261121-002244",
-      "file": "out/20261121-002244-mejores-tedysincontrol/clip4.mp4"
-    },
-    {
-      "type": "live",
-      "key": "mejores-20261121-002244-5",
-      "title": "Encontrando pistas ocultas y lugares en GTA VI",
-      "video_title": "Encontrando pistas ocultas y lugares en GTA VI",
-      "date": "20261121-002244",
-      "source": "https://kick.com/tedysincontrol/videos/01a1f5cb-bae0-7504-9114-875d3e275d6c",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/mejores-20261121-002244",
-      "file": "out/20261121-002244-mejores-tedysincontrol/clip5.mp4"
-    },
-    {
-      "type": "live",
       "key": "mejores-20261121-002244-6",
       "title": "El peor conductor de bicicletas en GTA 6",
       "video_title": "El peor conductor de bicicletas en GTA 6",
@@ -3146,6 +3102,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-3f2af6007c3a902ac3bd",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_01",
+      "title": "Casi se voltean en el cuatrimoto en plena trocha",
+      "date": "20261129-040415",
+      "ts": 1795925364,
+      "tiktok": "v_inbox_file~v2.7713440173875087368",
+      "caption": "Casi se voltean en el cuatrimoto en plena trocha #westcol #fail #cuatrimoto #laganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_02",
+      "title": "Terminaron volcados en la trocha por buñuelos",
+      "date": "20261129-040415",
+      "ts": 1795925403,
+      "tiktok": "v_inbox_file~v2.7713440173875267592",
+      "caption": "Terminaron volcados en la trocha por buñuelos #westcol #fail #laganga #motos #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_03",
+      "title": "Wilito se dio durísimo al caerse de la mini moto",
+      "date": "20261129-040415",
+      "ts": 1795925453,
+      "tiktok": "v_inbox_file~v2.7713440411880392712",
+      "caption": "Wilito se dio durísimo al caerse de la mini moto #westcol #wilito #caida #laganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_04",
+      "title": "La ganga rodando junta por el camino destapado",
+      "date": "20261129-040415",
+      "ts": 1795925504,
+      "tiktok": "v_inbox_file~v2.7713440586208053255",
+      "caption": "La ganga rodando junta por el camino destapado #westcol #laganga #motos #stunt #GTA6 #fyp"
     }
   ]
 }
