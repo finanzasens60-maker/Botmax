@@ -2,17 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "mejores-20261121-002244-7",
-      "title": "Escuchando los temazos musicales en GTA VI",
-      "video_title": "Escuchando los temazos musicales en GTA VI",
-      "date": "20261121-002244",
-      "source": "https://kick.com/tedysincontrol/videos/01a1f5cb-bae0-7504-9114-875d3e275d6c",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/mejores-20261121-002244",
-      "file": "out/20261121-002244-mejores-tedysincontrol/clip7.mp4"
-    },
-    {
-      "type": "live",
       "key": "mejores-20261121-002244-8",
       "title": "¡Casi choca por leer el celular en GTA 6!",
       "video_title": "¡Casi choca por leer el celular en GTA 6!",
@@ -3136,6 +3125,15 @@
       "ts": 1795937236,
       "tiktok": "v_inbox_file~v2.7713490910906075188",
       "caption": "Se cayó una cuatrimoto a la zanja en plena rodada #Westcol #Cuatrimoto #Accidente #LaGanga #GTA6 #fyp"
+    },
+    {
+      "key": "4bf37e3da47cbfb2",
+      "title": "Grand Theft Auto 6 is what happens when fidelity becomes game design - Eurogamer.net",
+      "video_title": "GTA 6: Cómo el realismo cambia el diseño de juego y los coches más rápidos",
+      "date": "20261129-141816",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5e5ff0e0e8c8f2291a6c",
+      "instagram": null
     }
   ]
 }
