@@ -2,17 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "mejores-20261121-002244-8",
-      "title": "¡Casi choca por leer el celular en GTA 6!",
-      "video_title": "¡Casi choca por leer el celular en GTA 6!",
-      "date": "20261121-002244",
-      "source": "https://kick.com/tedysincontrol/videos/01a1f5cb-bae0-7504-9114-875d3e275d6c",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/gta6-bot/releases/tag/mejores-20261121-002244",
-      "file": "out/20261121-002244-mejores-tedysincontrol/clip8.mp4"
-    },
-    {
-      "type": "live",
       "key": "mejores-20261121-002244-9",
       "title": "¡Me robaron el carro y no tengo balas!",
       "video_title": "¡Me robaron el carro y no tengo balas!",
@@ -3134,6 +3123,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5e5ff0e0e8c8f2291a6c",
       "instagram": null
+    },
+    {
+      "key": "cc55fd4cef138905",
+      "title": "Lo que nadie te dice de los trucos en GTA 6",
+      "video_title": "Lo que nadie te dice de los trucos en GTA 6",
+      "date": "20261129-173039",
+      "youtube": "https://youtube.com/shorts/wtC7EXVdYtg",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7f92c94c4025617bf521",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
