@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7XSQ4M02J50VZFAR6ZJ1Y6N",
-      "title": "Asi funciona la nueva plataforma de clips de Westcol",
-      "date": "20261121-170609",
-      "source": "https://clips.kick.com/clips/61/clip_01M7XSQ4M02J50VZFAR6ZJ1Y6N/playlist.m3u8",
-      "score": 7,
-      "views": 25,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-033d4c41407b9b301726"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7XWK5ZMAXY6T2837SG54HDW",
       "title": "Westcol demuestra que no sabe la capital de Canadá",
       "date": "20261121-170609",
@@ -3097,6 +3085,15 @@
       "date": "20261130-191558",
       "youtube": "https://youtube.com/shorts/d_Qi_lbt21s",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-053820"
+    },
+    {
+      "key": "52bf42b60a7b0de3",
+      "title": "Guía completa de GTA 6: todas las misiones, coleccionables, armas, vehículos, trucos, secretos y consejos para el 100%",
+      "video_title": "Guía completa de GTA 6: Cómo lograr el 100% y todos los secretos",
+      "date": "20261130-205656",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-99866b80d31dac99c842",
+      "instagram": null
     }
   ]
 }
