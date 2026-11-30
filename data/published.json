@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_09",
-      "title": "Broma sobre DJ Bluetooth y los planes de viaje",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/w34jwzWib5c",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261121-013920-westcol_10",
       "title": "Westcol y la ganga discuten si aceptan a un nuevo integrante",
       "date": "20261121-162845",
@@ -3118,6 +3110,15 @@
       "ts": 1796024944,
       "tiktok": "v_inbox_file~v2.7713867878398789640",
       "caption": "Alistando las motos para salir a rodar por la finca #westcol #laganga #motos #finca #GTA6 #fyp"
+    },
+    {
+      "key": "2d4b620d2b713af2",
+      "title": "GTA VI Soundtrack Makes History as First Video Game Album to Top Billboard 200 - Indie Boulevard Magazine",
+      "video_title": "GTA 6 Soundtrack Makes History on Billboard 200",
+      "date": "20261130-143839",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-dac435e479a16d1cd456",
+      "instagram": null
     }
   ]
 }
