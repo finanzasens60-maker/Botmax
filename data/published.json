@@ -1,102 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261121-013920-westcol_01",
-      "title": "El plan de la ganga para viajar en jet privado a Cartagena",
-      "date": "20261121-162845",
-      "ts": 1795278639,
-      "tiktok": "v_inbox_file~v2.7710662885740087317",
-      "caption": "El plan de la ganga para viajar en jet privado a Cartagena #westcol #jetprivado #laganga #cartagena #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261121-013920-westcol_02",
-      "title": "Brindis oficial de la ganga con Westcol",
-      "date": "20261121-162845",
-      "ts": 1795278677,
-      "tiktok": "v_inbox_file~v2.7710662952705378324",
-      "caption": "Brindis oficial de la ganga con Westcol #westcol #laganga #brindis #clips #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261121-013920-westcol_03",
-      "title": "La idea de Westcol de armar una cama gigante para toda la ganga",
-      "date": "20261121-162845",
-      "ts": 1795278714,
-      "tiktok": "v_inbox_file~v2.7710663158968748052",
-      "caption": "La idea de Westcol de armar una cama gigante para toda la ganga #westcol #laganga #comedia #directo #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261121-013920-westcol_04",
-      "title": "Westcol discute cuántos miembros oficiales debe tener la ganga",
-      "date": "20261121-162845",
-      "ts": 1795278751,
-      "tiktok": "v_inbox_file~v2.7710663277813958676",
-      "caption": "Westcol discute cuántos miembros oficiales debe tener la ganga #westcol #laganga #polemica #GTA6 #fyp"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7XRE5STMFXAA4PZP9FB7FFH",
-      "title": "El insólito brindis de la ganga en el restaurante",
-      "date": "20261121-170609",
-      "source": "https://clips.kick.com/clips/84/clip_01M7XRE5STMFXAA4PZP9FB7FFH/playlist.m3u8",
-      "score": 8,
-      "views": 96,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-033d4c41407b9b301726"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7XM9CEH45DDDZQZ4873YP70",
-      "title": "Westcol y la ganga reaccionan al directo de Rey",
-      "date": "20261121-170609",
-      "source": "https://clips.kick.com/clips/56/clip_01M7XM9CEH45DDDZQZ4873YP70/playlist.m3u8",
-      "score": 8,
-      "views": 43,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-033d4c41407b9b301726"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7Z731E9PRC6SF3NDG63NQK5",
-      "title": "Westcol explota contra la producción por ignorar sus mensajes",
-      "date": "20261121-170609",
-      "source": "https://clips.kick.com/clips/37/clip_01M7Z731E9PRC6SF3NDG63NQK5/playlist.m3u8",
-      "score": 8,
-      "views": 27,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-033d4c41407b9b301726"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7XP3D83B19Q1VFCAW04Z9AG",
-      "title": "La ganga debate sobre la polémica situación de Rey",
-      "date": "20261121-170609",
-      "source": "https://clips.kick.com/clips/a9/clip_01M7XP3D83B19Q1VFCAW04Z9AG/playlist.m3u8",
-      "score": 7,
-      "views": 69,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-033d4c41407b9b301726"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7Y85RDDJCVC521NPBZMAJ94",
-      "title": "Le mandan un desatado mensaje a Rey en la rumba",
-      "date": "20261121-170609",
-      "source": "https://clips.kick.com/clips/77/clip_01M7Y85RDDJCVC521NPBZMAJ94/playlist.m3u8",
-      "score": 7,
-      "views": 30,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-033d4c41407b9b301726"
-    },
-    {
       "type": "live",
       "key": "kick-clip_01M7XSQ4M02J50VZFAR6ZJ1Y6N",
       "title": "Asi funciona la nueva plataforma de clips de Westcol",
@@ -3121,6 +3025,78 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-aad5a49f0dca684ff1f8",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-094346-westcol_03",
+      "title": "Leandro explica cómo se estrelló en la cuatrimoto",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/E2vho_cIQDU",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-094346-westcol_04",
+      "title": "Así quedó la cuatrimoto después del choque",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/Ro5FtSb73ko",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-094346-westcol_05",
+      "title": "¡Casi se cae Tabique manejando la moto por la trocha!",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/a9rdsOoMhTk",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-094346-westcol_06",
+      "title": "¡Mensaje de agradecimiento por las 72 horas de directo!",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/5seHtOucQDE",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-094346-westcol_07",
+      "title": "¡Uno de la ganga termina lesionado tras caerse en la moto!",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/b-Em4b8obHU",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-094346-westcol_08",
+      "title": "¡Estrellaron la cuatrimoto de la ganga contra el barranco!",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/i5JGkXB8g98",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-094346-westcol_09",
+      "title": "Revisando la conexión del stream afuera de la casa",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/P_w9QG4qCJg",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-094346-westcol_10",
+      "title": "La ganga se despide tras completar las 72 horas",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/OxVAFkRAIn8",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-094346"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261123-053820-westcol_01",
+      "title": "Casi se matan en cuatrimoto en la ruta",
+      "date": "20261130-191558",
+      "youtube": "https://youtube.com/shorts/d_Qi_lbt21s",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-053820"
     }
   ]
 }
