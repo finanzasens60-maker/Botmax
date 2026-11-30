@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_03",
-      "title": "La idea de Westcol de armar una cama gigante para toda la ganga",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/XH4wyyYpCDc",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261121-013920-westcol_04",
       "title": "Westcol discute cuántos miembros oficiales debe tener la ganga",
       "date": "20261121-162845",
@@ -3111,6 +3103,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e73a7b073e2e62765a84",
       "instagram": null
+    },
+    {
+      "key": "71c04718387cbdf7",
+      "title": "¡Los trucos de GTA 6 piden requisitos secretos para activarse!",
+      "video_title": "¡Los trucos de GTA 6 piden requisitos secretos para activarse!",
+      "date": "20261130-014454",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e8186a89f04b9c8a9a74",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
