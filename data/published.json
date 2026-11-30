@@ -2,38 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_04",
-      "title": "Westcol discute cuántos miembros oficiales debe tener la ganga",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/g7fQ1VNxp6c",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_05",
-      "title": "El tribunal de la ganga debate la situación de Rey",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/7b13DWmZWgY",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_06",
-      "title": "Westcol propone alquilar otra vez una chiva para la ganga",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/kJSGT0dKGes",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_07",
-      "title": "Westcol y la ganga planean llevar las 24 horas a Perú",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/h5EY9iVt7zM",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261121-013920-westcol_08",
       "title": "La ganga debate quién debería volver y los nuevos integrantes",
       "date": "20261121-162845",
@@ -3113,6 +3081,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e8186a89f04b9c8a9a74",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_06",
+      "title": "Se volcó la cuatrimoto en plena ruta con la ganga",
+      "date": "20261130-042859",
+      "ts": 1796013159,
+      "tiktok": "v_inbox_file~v2.7713817360062547988",
+      "caption": "Se volcó la cuatrimoto en plena ruta con la ganga #westcol #accidente #cuatrimoto #laganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_07",
+      "title": "La ganga de Westcol recorriendo las trochas en moto",
+      "date": "20261130-042859",
+      "ts": 1796013203,
+      "tiktok": "v_inbox_file~v2.7713817508126509077",
+      "caption": "La ganga de Westcol recorriendo las trochas en moto #westcol #laganga #motos #trocha #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_08",
+      "title": "La ganga dominando los caminos destapados en moto",
+      "date": "20261130-042859",
+      "ts": 1796013249,
+      "tiktok": "v_inbox_file~v2.7713817872643966996",
+      "caption": "La ganga dominando los caminos destapados en moto #westcol #motos #laganga #offroad #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_09",
+      "title": "Rodando en minimoto por la carretera de montaña",
+      "date": "20261130-042859",
+      "ts": 1796013299,
+      "tiktok": "v_inbox_file~v2.7713817840960522261",
+      "caption": "Rodando en minimoto por la carretera de montaña #westcol #pitbike #laganga #minimoto #GTA6 #fyp"
     }
   ]
 }
