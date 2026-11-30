@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261121-013920-westcol_10",
-      "title": "Westcol y la ganga discuten si aceptan a un nuevo integrante",
-      "date": "20261121-162845",
-      "youtube": "https://youtube.com/shorts/WAlT0rkaAdo",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-013920"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261121-013920-westcol_01",
       "title": "El plan de la ganga para viajar en jet privado a Cartagena",
@@ -3119,6 +3111,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-dac435e479a16d1cd456",
       "instagram": null
+    },
+    {
+      "key": "979f9d2c29bd7734",
+      "title": "Movimientos de lucha secretos en GTA 6",
+      "video_title": "Movimientos de lucha secretos en GTA 6",
+      "date": "20261130-174504",
+      "youtube": "https://youtube.com/shorts/cz8VTEAkRYQ",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-aad5a49f0dca684ff1f8",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
