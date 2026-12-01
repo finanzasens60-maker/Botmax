@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7ZV6C0CYNCY2TV2DKN8ACGG",
-      "title": "Debate sobre la privacidad y los problemas de pareja",
-      "date": "20261122-013420",
-      "source": "https://clips.kick.com/clips/67/clip_01M7ZV6C0CYNCY2TV2DKN8ACGG/playlist.m3u8",
-      "score": 7,
-      "views": 21,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8aa4f912aca9cdfaf574"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7YAPD06DFMF0M654ZVW509B",
       "title": "Uno del parche les advierte qué pasará cuando consiga novia",
       "date": "20261122-013420",
@@ -3042,6 +3030,16 @@
       "date": "20261201-170019",
       "youtube": "https://youtube.com/shorts/EeOMOMjaOKs",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-014125"
+    },
+    {
+      "key": "d37703659be39233",
+      "title": "Cómo pescar en GTA 6 como un experto",
+      "video_title": "Cómo pescar en GTA 6 como un experto",
+      "date": "20261201-183935",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-efc19965c3dd073b126c",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
