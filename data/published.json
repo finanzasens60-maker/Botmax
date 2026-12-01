@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7YAPD06DFMF0M654ZVW509B",
-      "title": "Uno del parche les advierte qué pasará cuando consiga novia",
-      "date": "20261122-013420",
-      "source": "https://clips.kick.com/clips/2f/clip_01M7YAPD06DFMF0M654ZVW509B/playlist.m3u8",
-      "score": 7,
-      "views": 16,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8aa4f912aca9cdfaf574"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7XF69KPCT7R6BFMHR70ETF1",
       "title": "Westcol organiza la movilidad y seguridad del evento",
       "date": "20261122-013420",
@@ -3040,6 +3028,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-efc19965c3dd073b126c",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "65fdff4432deb8df",
+      "title": "GTA 6 Works Because Jason And Lucia Aren’t Perfect Victims",
+      "video_title": "¿Jason y Lucía mueren en GTA 6? Nuevos detalles de la historia",
+      "date": "20261201-220350",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6b3a45011c267304eb84",
+      "instagram": null
     }
   ]
 }
