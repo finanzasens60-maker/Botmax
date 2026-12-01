@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7ZC1CPS8QVVP8S7X4Z62ZDP",
-      "title": "Reaccionan a lujosa mansión frente al lago",
-      "date": "20261121-210118",
-      "source": "https://clips.kick.com/clips/de/clip_01M7ZC1CPS8QVVP8S7X4Z62ZDP/playlist.m3u8",
-      "score": 8,
-      "views": 16,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-15c4add16242945c99ae"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7YM0CN599KT0CH8Q55Z8A3V",
       "title": "Las risas y ocurrencias de la ganga en la chiva",
       "date": "20261121-210118",
@@ -3084,6 +3072,15 @@
       "ts": 1796102400,
       "tiktok": "v_inbox_file~v2.7714200298507782162",
       "caption": "Paseando en parejita por el camino destapado #Westcol #LaGanga #Motos #Cuatrimoto #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-014047-westcol_05",
+      "title": "Casi se matan en moto y asi reaccionaron",
+      "date": "20261201-083333",
+      "ts": 1796114388,
+      "tiktok": "v_inbox_file~v2.7714251470526547989",
+      "caption": "Casi se matan en moto y asi reaccionaron #westcol #motos #parche #sustos #GTA6 #fyp"
     }
   ]
 }
