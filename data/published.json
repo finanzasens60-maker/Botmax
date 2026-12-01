@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7XF69KPCT7R6BFMHR70ETF1",
-      "title": "Westcol organiza la movilidad y seguridad del evento",
-      "date": "20261122-013420",
-      "source": "https://clips.kick.com/clips/d3/clip_01M7XF69KPCT7R6BFMHR70ETF1/playlist.m3u8",
-      "score": 6,
-      "views": 23,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8aa4f912aca9cdfaf574"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7ZA9QTQEF6P73EN624XT4H1",
       "title": "La ganga se reúne en una cena elegante",
       "date": "20261122-013420",
@@ -3037,6 +3025,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6b3a45011c267304eb84",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Consejos",
+      "key": "long-20261201-221753",
+      "title": "GTA 6: Guía para Principiantes de Dinero, Autos y Misiones",
+      "video_title": "GTA 6: Guía para Principiantes de Dinero, Autos y Misiones",
+      "date": "20261201-221753",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b4f83f80e89b47b77017"
     }
   ]
 }
