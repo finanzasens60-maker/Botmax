@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M80SCRSH04CXX3BX4WNASXQT",
-      "title": "Un colombiano opinando sobre la selección de corazón",
-      "date": "20261122-051809",
-      "source": "https://clips.kick.com/clips/e2/clip_01M80SCRSH04CXX3BX4WNASXQT/playlist.m3u8",
-      "score": 7,
-      "views": 38,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-065b61dffe3bf4d230c8"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7YW49PSZP4VXTNGCADJDBNS",
       "title": "La ganga debate sobre el respeto y la lealtad en el carro",
       "date": "20261122-051809",
@@ -3021,6 +3009,15 @@
       "ts": 1796200903,
       "tiktok": "v_inbox_file~v2.7714623581090678790",
       "caption": "La ganga se despide tras completar más de 70 horas en directo #Westcol #LaGanga #Stream #70Horas #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_03",
+      "title": "El eufórico cierre de la ganga tras 70 horas en vivo",
+      "date": "20261202-112236",
+      "ts": 1796210939,
+      "tiktok": "v_inbox_file~v2.7714666737844832264",
+      "caption": "El eufórico cierre de la ganga tras 70 horas en vivo #Westcol #LaGanga #Streamer #Motos #GTA6 #fyp"
     }
   ]
 }
