@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7ZG7WAK6RECHMQ7P1X0F52S",
-      "title": "El panorama en la habitación tras la rumba",
-      "date": "20261122-090717",
-      "source": "https://clips.kick.com/clips/21/clip_01M7ZG7WAK6RECHMQ7P1X0F52S/playlist.m3u8",
-      "score": 6,
-      "views": 57,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-f734a82e63bfe8e334e2"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7ZFZW4MS56RJYFNYZG34VV1",
       "title": "Reaccionando a la ganga rendida tras la fiesta",
       "date": "20261122-090717",
@@ -2975,6 +2963,16 @@
       "date": "20261202-171000",
       "youtube": "https://youtube.com/shorts/hA1NIMpBxLo",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-210304"
+    },
+    {
+      "key": "515e2c7d4fe6d77b",
+      "title": "¡Cómo conseguir el auto y armas de Bonnie y Clyde en GTA 6!",
+      "video_title": "¡Cómo conseguir el auto y armas de Bonnie y Clyde en GTA 6!",
+      "date": "20261202-183750",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-78b2737a124e42e7b1de",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
