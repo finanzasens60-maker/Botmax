@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7ZA9QTQEF6P73EN624XT4H1",
-      "title": "La ganga se reúne en una cena elegante",
-      "date": "20261122-013420",
-      "source": "https://clips.kick.com/clips/7c/clip_01M7ZA9QTQEF6P73EN624XT4H1/playlist.m3u8",
-      "score": 6,
-      "views": 22,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8aa4f912aca9cdfaf574"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7XV1D0CCG64BN0AQ2X0X7ZT",
       "title": "¿Llegarán a tiempo? La prisa de la ganga en la camioneta",
       "date": "20261122-013420",
@@ -3035,6 +3023,16 @@
       "date": "20261201-221753",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b4f83f80e89b47b77017"
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261202",
+      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! CLIPS ÉPICOS Y FALLOS INCREÍBLES",
+      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! CLIPS ÉPICOS Y FALLOS INCREÍBLES",
+      "date": "20261202-001228",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2370b0907953d84b10ca",
+      "instagram": null
     }
   ]
 }
