@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7YW49PSZP4VXTNGCADJDBNS",
-      "title": "La ganga debate sobre el respeto y la lealtad en el carro",
-      "date": "20261122-051809",
-      "source": "https://clips.kick.com/clips/3d/clip_01M7YW49PSZP4VXTNGCADJDBNS/playlist.m3u8",
-      "score": 7,
-      "views": 20,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-065b61dffe3bf4d230c8"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M80HA6F88AFZ1BE1MSYB90GX",
       "title": "¿Qué haría la ganga si alguien del parche se enferma?",
       "date": "20261122-051809",
@@ -3018,6 +3006,15 @@
       "ts": 1796210939,
       "tiktok": "v_inbox_file~v2.7714666737844832264",
       "caption": "El eufórico cierre de la ganga tras 70 horas en vivo #Westcol #LaGanga #Streamer #Motos #GTA6 #fyp"
+    },
+    {
+      "key": "b25b0d453701c89e",
+      "title": "‘GTA 6’ Will Have ‘Sideways’ Expansion, Not Just ‘GTA 6 Online’",
+      "video_title": "GTA 6: Así será su increíble expansión lateral según Rockstar",
+      "date": "20261202-152819",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6c40968ea13fe91fd958",
+      "instagram": null
     }
   ]
 }
