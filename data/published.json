@@ -2,54 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7XV1D0CCG64BN0AQ2X0X7ZT",
-      "title": "¿Llegarán a tiempo? La prisa de la ganga en la camioneta",
-      "date": "20261122-013420",
-      "source": "https://clips.kick.com/clips/ca/clip_01M7XV1D0CCG64BN0AQ2X0X7ZT/playlist.m3u8",
-      "score": 6,
-      "views": 19,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8aa4f912aca9cdfaf574"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M80DF263ETY4DBZNJZD9QZGA",
-      "title": "El trabajo más asqueroso que tuvo Westcol antes de la fama",
-      "date": "20261122-051809",
-      "source": "https://clips.kick.com/clips/49/clip_01M80DF263ETY4DBZNJZD9QZGA/playlist.m3u8",
-      "score": 8,
-      "views": 20,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-065b61dffe3bf4d230c8"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7ZAVVR6XN00TQRF002D2MS7",
-      "title": "Westcol y la ganga cantando a todo volumen en la chiva",
-      "date": "20261122-051809",
-      "source": "https://clips.kick.com/clips/90/clip_01M7ZAVVR6XN00TQRF002D2MS7/playlist.m3u8",
-      "score": 7,
-      "views": 123,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-065b61dffe3bf4d230c8"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M80H101CWDJ5XFRJ55ZMV6EF",
-      "title": "La ganga reacciona a la increíble casa en Guatapé",
-      "date": "20261122-051809",
-      "source": "https://clips.kick.com/clips/29/clip_01M80H101CWDJ5XFRJ55ZMV6EF/playlist.m3u8",
-      "score": 7,
-      "views": 57,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-065b61dffe3bf4d230c8"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M80SCRSH04CXX3BX4WNASXQT",
       "title": "Un colombiano opinando sobre la selección de corazón",
       "date": "20261122-051809",
@@ -3033,6 +2985,42 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2370b0907953d84b10ca",
       "instagram": null
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-014047-westcol_06",
+      "title": "Asi quedo despues del choque en la ruta",
+      "date": "20261202-083335",
+      "ts": 1796200736,
+      "tiktok": "v_inbox_file~v2.7714622861834602502",
+      "caption": "Asi quedo despues del choque en la ruta #westcol #accidente #clipsvirales #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-211424-westcol_02",
+      "title": "El momento de la caída en cuatrimoto en la ruta",
+      "date": "20261202-083335",
+      "ts": 1796200786,
+      "tiktok": "v_inbox_file~v2.7714622793836595252",
+      "caption": "El momento de la caída en cuatrimoto en la ruta #westcol #caidas #motos #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_01",
+      "title": "Un seguidor tumbo a Westcol mientras andaba en minimoto",
+      "date": "20261202-083335",
+      "ts": 1796200852,
+      "tiktok": "v_inbox_file~v2.7714623407672805377",
+      "caption": "Un seguidor tumbo a Westcol mientras andaba en minimoto #Westcol #Minimotos #Anecdota #Colombia #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_02",
+      "title": "La ganga se despide tras completar más de 70 horas en directo",
+      "date": "20261202-083335",
+      "ts": 1796200903,
+      "tiktok": "v_inbox_file~v2.7714623581090678790",
+      "caption": "La ganga se despide tras completar más de 70 horas en directo #Westcol #LaGanga #Stream #70Horas #GTA6 #fyp"
     }
   ]
 }
