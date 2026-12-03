@@ -2,54 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M80E98YK8E9DWJ0P6J4ZBFKM",
-      "title": "Las risas y bromas nocturnas del parche en el jacuzzi",
-      "date": "20261122-090717",
-      "source": "https://clips.kick.com/clips/9a/clip_01M80E98YK8E9DWJ0P6J4ZBFKM/playlist.m3u8",
-      "score": 6,
-      "views": 19,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-f734a82e63bfe8e334e2"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7XQMMJC0DT57DKGBR9BV64E",
-      "title": "Westcol y la ganga debaten sobre las invitadas del show",
-      "date": "20261122-132201",
-      "source": "https://clips.kick.com/clips/10/clip_01M7XQMMJC0DT57DKGBR9BV64E/playlist.m3u8",
-      "score": 8,
-      "views": 18,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0f47645bfab6c619a54a"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7ZWP6GK73T4ZJF11TN2TSRG",
-      "title": "La única mujer de la ganga habla de su papel en el grupo",
-      "date": "20261122-132201",
-      "source": "https://clips.kick.com/clips/a6/clip_01M7ZWP6GK73T4ZJF11TN2TSRG/playlist.m3u8",
-      "score": 8,
-      "views": 17,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0f47645bfab6c619a54a"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M7YRJ7VD264RW5N6SQ13WKKV",
-      "title": "Westcol prende la fiesta y defiende el ambiente en la chiva",
-      "date": "20261122-132201",
-      "source": "https://clips.kick.com/clips/43/clip_01M7YRJ7VD264RW5N6SQ13WKKV/playlist.m3u8",
-      "score": 7.5,
-      "views": 27,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0f47645bfab6c619a54a"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M81GMW1GJ093PM59SV5MGA9W",
       "title": "¡Samy descontrolado en la discoteca junto a Westcol!",
       "date": "20261122-132201",
@@ -2966,6 +2918,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-175e6ddb4d8462f23c2a",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_04",
+      "title": "Westcol y la ganga en peligro por una caída en el carro",
+      "date": "20261203-084035",
+      "ts": 1796287591,
+      "tiktok": "v_inbox_file~v2.7714995977773434888",
+      "caption": "Westcol y la ganga en peligro por una caída en el carro #westcol #laganga #susto #streamer #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_05",
+      "title": "Accidente en la trocha durante la ruta en minimotos",
+      "date": "20261203-084035",
+      "ts": 1796287654,
+      "tiktok": "v_inbox_file~v2.7714996089606146066",
+      "caption": "Accidente en la trocha durante la ruta en minimotos #Westcol #Caida #Minimotos #Humor #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_06",
+      "title": "El parche organizando un reto extremo con las minimotos",
+      "date": "20261203-084035",
+      "ts": 1796287705,
+      "tiktok": "v_inbox_file~v2.7714996151841294343",
+      "caption": "El parche organizando un reto extremo con las minimotos #Westcol #Reto #Minimotos #Ganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_07",
+      "title": "El agradecimiento de la ganga tras terminar el directo",
+      "date": "20261203-084035",
+      "ts": 1796287751,
+      "tiktok": "v_inbox_file~v2.7714996466413996039",
+      "caption": "El agradecimiento de la ganga tras terminar el directo #Westcol #LaGanga #Directo #GTA6 #fyp"
     }
   ]
 }
