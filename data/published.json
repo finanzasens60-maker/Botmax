@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7YS129S43E939652BFKDZYA",
-      "title": "Westcol liderando la fiesta en la chiva",
-      "date": "20261122-090717",
-      "source": "https://clips.kick.com/clips/52/clip_01M7YS129S43E939652BFKDZYA/playlist.m3u8",
-      "score": 6,
-      "views": 26,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-f734a82e63bfe8e334e2"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M8030NX20GMBHYW9SB95Y2CN",
       "title": "¿Se perdieron los patrocinios? Hablan de negocios en la ganga",
       "date": "20261122-090717",
@@ -2969,6 +2957,16 @@
       "date": "20261202-220554",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e61a5e6a5ee1330a18d4",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261203",
+      "title": "¡LOS MOMENTOS MÁS VIRALES DE GTA SEIS HOY!",
+      "video_title": "¡LOS MOMENTOS MÁS VIRALES DE GTA SEIS HOY!",
+      "date": "20261203-003048",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-36fb167168b61e00c4ef",
       "instagram": null
     }
   ]
