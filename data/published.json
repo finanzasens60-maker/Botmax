@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7ZY00N8ZP4JSMTV7WH9261N",
-      "title": "¡Motos de agua a toda velocidad con la ganga!",
-      "date": "20261122-132201",
-      "source": "https://clips.kick.com/clips/8f/clip_01M7ZY00N8ZP4JSMTV7WH9261N/playlist.m3u8",
-      "score": 7.0,
-      "views": 22,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0f47645bfab6c619a54a"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7Z6GQN6CZ15GPCX4GMNHBA4",
       "title": "¡Intensa discusión entre una invitada y uno del parche!",
       "date": "20261122-132201",
@@ -2951,6 +2939,15 @@
       "ts": 1796297717,
       "tiktok": "v_inbox_file~v2.7715039587286075412",
       "caption": "Leandro cuenta cómo salió volando de la cuatrimoto #westcol #laganga #leandro #caida #humor #GTA6 #fyp"
+    },
+    {
+      "key": "a3761189a7f0c1f8",
+      "title": "GTA 6: Carter Mining Boathouse | Illegal Operation Walkthrough & All Key Valuables - IGN India",
+      "video_title": "¿Misiones ilegales filtradas de GTA 6? IGN publica guías",
+      "date": "20261203-154639",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-f656eb8b20120be97823",
+      "instagram": null
     }
   ]
 }
