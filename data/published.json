@@ -2,17 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7XP2N8CWAYQPBA1GA5WRWKY",
-      "title": "La ganga arma un tribunal en el carro para dar consejos",
-      "date": "20261122-170545",
-      "source": "https://clips.kick.com/clips/d0/clip_01M7XP2N8CWAYQPBA1GA5WRWKY/playlist.m3u8",
-      "score": 7,
-      "views": 16,
-      "youtube": "https://youtube.com/shorts/lU-02SkP1uE",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1f1439b50e91eec80cfc"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7ZGBB1A4935QDEVQFCQZ8RT",
       "title": "Westcol habla sobre un evento importante en Panamá",
       "date": "20261122-170545",
@@ -2915,6 +2904,16 @@
       "date": "20261203-171106",
       "youtube": "https://youtube.com/shorts/W2yeAJNO5NQ",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "key": "249482ded7b61384",
+      "title": "¡El auto más clásico de GTA 3 reaparece en GTA 6!",
+      "video_title": "¡El auto más clásico de GTA 3 reaparece en GTA 6!",
+      "date": "20261203-184131",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-064356b1d3ab0532c16f",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
