@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M8030NX20GMBHYW9SB95Y2CN",
-      "title": "¿Se perdieron los patrocinios? Hablan de negocios en la ganga",
-      "date": "20261122-090717",
-      "source": "https://clips.kick.com/clips/b0/clip_01M8030NX20GMBHYW9SB95Y2CN/playlist.m3u8",
-      "score": 6,
-      "views": 25,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-f734a82e63bfe8e334e2"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M80E98YK8E9DWJ0P6J4ZBFKM",
       "title": "Las risas y bromas nocturnas del parche en el jacuzzi",
       "date": "20261122-090717",
@@ -2968,6 +2956,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-36fb167168b61e00c4ef",
       "instagram": null
+    },
+    {
+      "key": "7b0c6a1c4bfbcae4",
+      "title": "La razón por la que no puedes entrar a los casinos en GTA 6",
+      "video_title": "La razón por la que no puedes entrar a los casinos en GTA 6",
+      "date": "20261203-024925",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-175e6ddb4d8462f23c2a",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
