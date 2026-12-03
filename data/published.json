@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M81GMW1GJ093PM59SV5MGA9W",
-      "title": "¡Samy descontrolado en la discoteca junto a Westcol!",
-      "date": "20261122-132201",
-      "source": "https://clips.kick.com/clips/28/clip_01M81GMW1GJ093PM59SV5MGA9W/playlist.m3u8",
-      "score": 7.0,
-      "views": 24,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0f47645bfab6c619a54a"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7ZY00N8ZP4JSMTV7WH9261N",
       "title": "¡Motos de agua a toda velocidad con la ganga!",
       "date": "20261122-132201",
@@ -2954,6 +2942,15 @@
       "ts": 1796287751,
       "tiktok": "v_inbox_file~v2.7714996466413996039",
       "caption": "El agradecimiento de la ganga tras terminar el directo #Westcol #LaGanga #Directo #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_01",
+      "title": "Leandro cuenta cómo salió volando de la cuatrimoto",
+      "date": "20261203-112943",
+      "ts": 1796297717,
+      "tiktok": "v_inbox_file~v2.7715039587286075412",
+      "caption": "Leandro cuenta cómo salió volando de la cuatrimoto #westcol #laganga #leandro #caida #humor #GTA6 #fyp"
     }
   ]
 }
