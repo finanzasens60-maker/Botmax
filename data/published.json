@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261122-170545-westcol_03",
-      "title": "Así nació La Ganga: el origen que empezó como un meme",
-      "date": "20261122-185641",
-      "ts": 1795374089,
-      "tiktok": "v_inbox_file~v2.7711072818432002066",
-      "caption": "Así nació La Ganga: el origen que empezó como un meme #Westcol #LaGanga #Historia #Colombia #Piscina #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261122-170545-westcol_04",
       "title": "Westcol y la ganga en pleno concierto con el público",
       "date": "20261122-185641",
@@ -2908,6 +2899,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c18b79777f4498fdc551",
       "instagram": null
+    },
+    {
+      "key": "974e4509fac89051",
+      "title": "Cómo conseguir el AUTO DE SPIDER-MAN en GTA 6",
+      "video_title": "Cómo conseguir el AUTO DE SPIDER-MAN en GTA 6",
+      "date": "20261204-174209",
+      "youtube": "https://youtube.com/shorts/pnjKeGU9-g0",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6cc49cb37bc79df40c46",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
