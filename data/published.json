@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7ZW0M7QGVGMCSBJXHC1R89R",
-      "title": "Westcol y su grupo paseando al aire libre",
-      "date": "20261122-170545",
-      "source": "https://clips.kick.com/clips/29/clip_01M7ZW0M7QGVGMCSBJXHC1R89R/playlist.m3u8",
-      "score": 6,
-      "views": 16,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1f1439b50e91eec80cfc"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7XTHEG4V2SRQ2YNCVKVVNH4",
       "title": "Westcol recorriendo las instalaciones de noche",
       "date": "20261122-170545",
@@ -2910,6 +2898,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-eea1f6f3323e1beb61dd",
       "instagram": null
+    },
+    {
+      "key": "d406d2dd6f92a09c",
+      "title": "El secreto de la caja fuerte de Sunrise RV Park en GTA 6",
+      "video_title": "El secreto de la caja fuerte de Sunrise RV Park en GTA 6",
+      "date": "20261204-024106",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-3e98052f062260869c08",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
