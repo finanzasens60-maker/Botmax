@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M7YNSGVXCK2CPQ6VNF17YGNM",
-      "title": "Rumba intensa a bordo de la chiva rumbera",
-      "date": "20261122-210304",
-      "source": "https://clips.kick.com/clips/39/clip_01M7YNSGVXCK2CPQ6VNF17YGNM/playlist.m3u8",
-      "score": 6,
-      "views": 41,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1acad0dd2a8010d4f7e1"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M81VVFES7T153EJMQSB3KCB4",
       "title": "La ganga habla sobre lo que pasó anoche en la finca",
       "date": "20261122-210304",
@@ -2879,6 +2867,15 @@
       "date": "20261204-191631",
       "youtube": "https://youtube.com/shorts/sj13Bd4e5nk",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
+    },
+    {
+      "key": "8aeb31ebfc74f867",
+      "title": "Where to find Satan in GTA 6",
+      "video_title": "¿Cómo encontrar a Satanás en GTA 6? Ubicación y secreto",
+      "date": "20261204-205916",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-07c00fb10fce73d75999",
+      "instagram": null
     }
   ]
 }
