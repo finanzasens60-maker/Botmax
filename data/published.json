@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "type": "live",
-      "key": "kick-clip_01M81VVFES7T153EJMQSB3KCB4",
-      "title": "La ganga habla sobre lo que pasó anoche en la finca",
-      "date": "20261122-210304",
-      "source": "https://clips.kick.com/clips/7f/clip_01M81VVFES7T153EJMQSB3KCB4/playlist.m3u8",
-      "score": 6,
-      "views": 19,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1acad0dd2a8010d4f7e1"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261122-210304-westcol_01",
       "title": "¡Casi lo tiran al agua en plena maniobra!",
@@ -2875,6 +2863,16 @@
       "date": "20261204-205916",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-07c00fb10fce73d75999",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261204",
+      "title": "LO MÁS VIRAL DE GTA SEIS HOY | TOP 5 CLIPS",
+      "video_title": "LO MÁS VIRAL DE GTA SEIS HOY | TOP 5 CLIPS",
+      "date": "20261204-233001",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d44ce5ebda9a1a7345e0",
       "instagram": null
     }
   ]
