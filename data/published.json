@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M802ETB2EJT38KXV4SQ10J6K",
-      "title": "Westcol explica los próximos proyectos grandes de la ganga",
-      "date": "20261122-170545",
-      "source": "https://clips.kick.com/clips/ff/clip_01M802ETB2EJT38KXV4SQ10J6K/playlist.m3u8",
-      "score": 6,
-      "views": 16,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1f1439b50e91eec80cfc"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M7ZW0M7QGVGMCSBJXHC1R89R",
       "title": "Westcol y su grupo paseando al aire libre",
       "date": "20261122-170545",
@@ -2911,6 +2899,16 @@
       "date": "20261203-220016",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cc18ff202a694a803f9e",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261204",
+      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Clips locos y momentos épicos",
+      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Clips locos y momentos épicos",
+      "date": "20261204-002015",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-eea1f6f3323e1beb61dd",
       "instagram": null
     }
   ]
