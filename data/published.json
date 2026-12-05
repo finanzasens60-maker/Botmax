@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82KSQ47MDY7QWAVRB5SR524",
-      "title": "Willito sufre una caída en pit bike y muestra la raspadura",
-      "date": "20261123-014125",
-      "source": "https://clips.kick.com/clips/94/clip_01M82KSQ47MDY7QWAVRB5SR524/playlist.m3u8",
-      "score": 8,
-      "views": 10,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5f867462d1dbf49cd711"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82MXBTQK0FNMZVS2MAY1WBA",
       "title": "Leandro volando en cuatrimoto por la montaña",
       "date": "20261123-014125",
@@ -2864,6 +2852,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fe856cd5ef9787634f91",
       "instagram": null
+    },
+    {
+      "key": "2fb1009c6f95c1c1",
+      "title": "¡El secreto del transporte público en GTA 6!",
+      "video_title": "¡El secreto del transporte público en GTA 6!",
+      "date": "20261205-173052",
+      "youtube": "https://youtube.com/shorts/d20zvxKL3OE",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5ab33b527e50ffd2e667",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
