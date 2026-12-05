@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261122-210304-westcol_01",
-      "title": "¡Casi lo tiran al agua en plena maniobra!",
-      "date": "20261122-215124",
-      "ts": 1795384512,
-      "tiktok": "v_inbox_file~v2.7711117140812154901",
-      "caption": "¡Casi lo tiran al agua en plena maniobra! #Westcol #Fail #DeportesAcuaticos #Risas #GTA6 #fyp"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261122",
       "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Clips increíbles de streamers",
@@ -2874,6 +2865,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d44ce5ebda9a1a7345e0",
       "instagram": null
+    },
+    {
+      "key": "9d4d65d6734b6f61",
+      "title": "¡Encuentran el departamento de Dexter en GTA 6!",
+      "video_title": "¡Encuentran el departamento de Dexter en GTA 6!",
+      "date": "20261205-014752",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cecff5d664daeb3da4b9",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
