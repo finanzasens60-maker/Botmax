@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82MQYQCHQ3GGVKYG1FQR9DH",
-      "title": "La tragedia de Leandro al volcarse en la cuatrimoto",
-      "date": "20261123-014125",
-      "source": "https://clips.kick.com/clips/11/clip_01M82MQYQCHQ3GGVKYG1FQR9DH/playlist.m3u8",
-      "score": 8,
-      "views": 134,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5f867462d1dbf49cd711"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82KSQ47MDY7QWAVRB5SR524",
       "title": "Willito sufre una caída en pit bike y muestra la raspadura",
       "date": "20261123-014125",
@@ -2867,6 +2855,15 @@
       "ts": 1796471997,
       "tiktok": "v_inbox_file~v2.7715788134424004609",
       "caption": "La ganga se despide tras completar las 72 horas #westcol #laganga #72horas #streamer #GTA6 #fyp"
+    },
+    {
+      "key": "7484ea3cb6bd2822",
+      "title": "Guía definitiva para jugar a GTA 6 desde (casi) cualquier lugar tanto en Xbox como en PlayStation - elsotanoperdido",
+      "video_title": "¿CÓMO JUGAR GTA 6 DESDE CUALQUIER LUGAR? Novedades y Trucos",
+      "date": "20261205-142053",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fe856cd5ef9787634f91",
+      "instagram": null
     }
   ]
 }
