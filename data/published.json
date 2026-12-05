@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82MPB2VKNG7QAEZ4RRKEZYD",
-      "title": "¿Casi se van al abismo en la trocha?",
-      "date": "20261123-053820",
-      "source": "https://clips.kick.com/clips/66/clip_01M82MPB2VKNG7QAEZ4RRKEZYD/playlist.m3u8",
-      "score": 7,
-      "views": 30,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-52330d671f0666fd9ad9"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82MT25625MH0MFYCJKYDFSZ",
       "title": "El momento en que ayudan a levantar la cuatrimoto",
       "date": "20261123-053820",
@@ -2823,6 +2811,16 @@
       "ts": 1796502822,
       "tiktok": "v_inbox_file~v2.7715919261839198216",
       "caption": "Casi se matan en cuatrimoto en la ruta #westcol #ganga #humor #clips #GTA6 #fyp"
+    },
+    {
+      "type": "long",
+      "theme": "Resumen semanal",
+      "key": "long-20261205-213016",
+      "title": "¡Grandes novedades de GTA seis esta semana!",
+      "video_title": "¡Grandes novedades de GTA seis esta semana!",
+      "date": "20261205-213016",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-633143eb9179158897aa"
     }
   ]
 }
