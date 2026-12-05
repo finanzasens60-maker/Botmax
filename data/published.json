@@ -1,50 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261122",
-      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Clips increíbles de streamers",
-      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Clips increíbles de streamers",
-      "date": "20261122-231722",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d88954a7241b1e1d2207",
-      "instagram": null
-    },
-    {
-      "key": "04299151e81c1eee",
-      "title": "Cómo encontrar el sombrero de Arthur Morgan en GTA 6",
-      "video_title": "Cómo encontrar el sombrero de Arthur Morgan en GTA 6",
-      "date": "20261123-013555",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-88b35cdc9ee1efe6d59e",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M82MQQ0JTPJ8S6ZWQ2FHR368",
-      "title": "La impactante caída de Leandro en la cuatrimoto",
-      "date": "20261123-014125",
-      "source": "https://clips.kick.com/clips/63/clip_01M82MQQ0JTPJ8S6ZWQ2FHR368/playlist.m3u8",
-      "score": 9,
-      "views": 400,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5f867462d1dbf49cd711"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M82MWSKG524E79NWCYXFPSS0",
-      "title": "Leandro se accidenta con la cuatrimoto en la ruta",
-      "date": "20261123-014125",
-      "source": "https://clips.kick.com/clips/9c/clip_01M82MWSKG524E79NWCYXFPSS0/playlist.m3u8",
-      "score": 8,
-      "views": 269,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5f867462d1dbf49cd711"
-    },
-    {
       "type": "live",
       "key": "kick-clip_01M82MQYQCHQ3GGVKYG1FQR9DH",
       "title": "La tragedia de Leandro al volcarse en la cuatrimoto",
@@ -2875,6 +2831,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cecff5d664daeb3da4b9",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_07",
+      "title": "¡Uno de la ganga termina lesionado tras caerse en la moto!",
+      "date": "20261205-115249",
+      "ts": 1796471867,
+      "tiktok": "v_inbox_file~v2.7715787556704733202",
+      "caption": "¡Uno de la ganga termina lesionado tras caerse en la moto! #Westcol #LaGanga #Motos #Accidente #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_08",
+      "title": "¡Estrellaron la cuatrimoto de la ganga contra el barranco!",
+      "date": "20261205-115249",
+      "ts": 1796471918,
+      "tiktok": "v_inbox_file~v2.7715787783927793716",
+      "caption": "¡Estrellaron la cuatrimoto de la ganga contra el barranco! #Westcol #LaGanga #Cuatrimoto #Fail #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_09",
+      "title": "Revisando la conexión del stream afuera de la casa",
+      "date": "20261205-115249",
+      "ts": 1796471957,
+      "tiktok": "v_inbox_file~v2.7715787984180496390",
+      "caption": "Revisando la conexión del stream afuera de la casa #westcol #stream #laganga #en #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_10",
+      "title": "La ganga se despide tras completar las 72 horas",
+      "date": "20261205-115249",
+      "ts": 1796471997,
+      "tiktok": "v_inbox_file~v2.7715788134424004609",
+      "caption": "La ganga se despide tras completar las 72 horas #westcol #laganga #72horas #streamer #GTA6 #fyp"
     }
   ]
 }
