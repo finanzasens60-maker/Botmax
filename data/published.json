@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82T3W1Z6GYTDJ02D7WMD12W",
-      "title": "Así despertaron a un amigo a gritos durante las 72 horas",
-      "date": "20261123-053820",
-      "source": "https://clips.kick.com/clips/55/clip_01M82T3W1Z6GYTDJ02D7WMD12W/playlist.m3u8",
-      "score": 7,
-      "views": 8,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-52330d671f0666fd9ad9"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82MZ5G8ZSM2MYVJAXKX4556",
       "title": "Tuvieron que levantar el cuatrimoto que se volcó",
       "date": "20261123-053820",
@@ -2816,6 +2804,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-77949b4427b90e0a7ee9",
       "instagram": null
+    },
+    {
+      "key": "3ef54030d56e914f",
+      "title": "¡3 detalles increíbles que no viste en GTA 6!",
+      "video_title": "¡3 detalles increíbles que no viste en GTA 6!",
+      "date": "20261206-074346",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0522803bf63de416516c",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
