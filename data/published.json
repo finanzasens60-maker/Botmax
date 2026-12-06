@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82MTFHP2BWK07TS06H54A9Z",
-      "title": "Westcol y la ganga en peligro por una caída en el carro",
-      "date": "20261123-135118",
-      "source": "https://clips.kick.com/clips/ae/clip_01M82MTFHP2BWK07TS06H54A9Z/playlist.m3u8",
-      "score": 6,
-      "views": 813,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ef935eb2d80b1cbdf518"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82N1JCDX8YHDTK1G2AV3ZNK",
       "title": "Accidente en la trocha durante la ruta en minimotos",
       "date": "20261123-135118",
@@ -2759,6 +2747,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-53c400993c1c084b58e6",
       "instagram": null
+    },
+    {
+      "key": "7b11c1633958756b",
+      "title": "¡El truco para ganar $40,000 dólares en GTA 6!",
+      "video_title": "¡El truco para ganar $40,000 dólares en GTA 6!",
+      "date": "20261206-230215",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1f52690eb721b1bb5785",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
