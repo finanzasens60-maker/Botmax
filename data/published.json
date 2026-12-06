@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82MS73XZWY7ZX7XYMB9TR72",
-      "title": "Así contaron cómo terminaron volcados en la montaña",
-      "date": "20261123-053820",
-      "source": "https://clips.kick.com/clips/e8/clip_01M82MS73XZWY7ZX7XYMB9TR72/playlist.m3u8",
-      "score": 7,
-      "views": 10,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-52330d671f0666fd9ad9"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82T3W1Z6GYTDJ02D7WMD12W",
       "title": "Así despertaron a un amigo a gritos durante las 72 horas",
       "date": "20261123-053820",
@@ -2817,6 +2805,16 @@
       "date": "20261206-014226",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c99556288700d5cd2e81",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261206",
+      "title": "¡Los Momentos Más Virales y Épicos de GTA Seis Hoy!",
+      "video_title": "¡Los Momentos Más Virales y Épicos de GTA Seis Hoy!",
+      "date": "20261206-032750",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-77949b4427b90e0a7ee9",
       "instagram": null
     }
   ]
