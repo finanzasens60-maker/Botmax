@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82MT25625MH0MFYCJKYDFSZ",
-      "title": "El momento en que ayudan a levantar la cuatrimoto",
-      "date": "20261123-053820",
-      "source": "https://clips.kick.com/clips/f1/clip_01M82MT25625MH0MFYCJKYDFSZ/playlist.m3u8",
-      "score": 7,
-      "views": 16,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-52330d671f0666fd9ad9"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82MS73XZWY7ZX7XYMB9TR72",
       "title": "Así contaron cómo terminaron volcados en la montaña",
       "date": "20261123-053820",
@@ -2821,6 +2809,15 @@
       "date": "20261205-213016",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-633143eb9179158897aa"
+    },
+    {
+      "key": "2ec440c345badb20",
+      "title": "GTA 6 devs say they want players to be constantly presented with a feeling of wonder",
+      "video_title": "La ambiciosa meta de Rockstar para GTA 6 revelada por su director",
+      "date": "20261206-014226",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c99556288700d5cd2e81",
+      "instagram": null
     }
   ]
 }
