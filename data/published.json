@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82PT6E1S1YSY416RKAFSJB2",
-      "title": "El eufórico cierre de la ganga tras 70 horas en vivo",
-      "date": "20261123-135118",
-      "source": "https://clips.kick.com/clips/bc/clip_01M82PT6E1S1YSY416RKAFSJB2/playlist.m3u8",
-      "score": 7,
-      "views": 5,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ef935eb2d80b1cbdf518"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82MTFHP2BWK07TS06H54A9Z",
       "title": "Westcol y la ganga en peligro por una caída en el carro",
       "date": "20261123-135118",
@@ -2762,6 +2750,15 @@
       "ts": 1796589387,
       "tiktok": "v_inbox_file~v2.7716292295875659782",
       "caption": "¿Casi se van al abismo en la trocha? #Westcol #LaGanga #Susto #Trocha #GTA6 #fyp"
+    },
+    {
+      "key": "cee235e445663b5d",
+      "title": "NickEh30 teases GTA 6 comeback after Fortnite return, confirms plans for Online mode and PC version",
+      "video_title": "NickEh30 volverá a GTA 6 y confirma planes en PC",
+      "date": "20261206-211938",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-53c400993c1c084b58e6",
+      "instagram": null
     }
   ]
 }
