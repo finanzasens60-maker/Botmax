@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "type": "live",
-      "key": "kick-clip_01M82PV7TB3PNWZ44NKB7PZKV4",
-      "title": "El agradecimiento de la ganga tras terminar el directo",
-      "date": "20261123-135118",
-      "source": "https://clips.kick.com/clips/a1/clip_01M82PV7TB3PNWZ44NKB7PZKV4/playlist.m3u8",
-      "score": 6,
-      "views": 5,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ef935eb2d80b1cbdf518"
-    },
-    {
       "key": "9999c2127ae6b680",
       "title": "Trucos de GTA 6 para PS5 y Xbox: cómo se desbloquearían y qué debes saber antes de usar los códigos",
       "video_title": "¡Cambian los trucos en GTA 6! Así los desbloquearás en PS5 y Xbox",
@@ -2751,6 +2739,16 @@
       "ts": 1796611178,
       "tiktok": "v_inbox_file~v2.7716385826216724500",
       "caption": "El momento en que ayudan a levantar la cuatrimoto #Westcol #LaGanga #Cuatrimoto #GTA6 #fyp"
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261207",
+      "title": "¡LO MÁS VIRAL DE GTA 6 HOY! 😱🔥",
+      "video_title": "¡LO MÁS VIRAL DE GTA 6 HOY! 😱🔥",
+      "date": "20261207-034557",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-93d14a0beb5e8ecdd87d",
+      "instagram": null
     }
   ]
 }
