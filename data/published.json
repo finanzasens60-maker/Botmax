@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M838EDR6HFHKF6RFCGDDQWYA",
-      "title": "El parche organizando un reto extremo con las minimotos",
-      "date": "20261123-135118",
-      "source": "https://clips.kick.com/clips/d7/clip_01M838EDR6HFHKF6RFCGDDQWYA/playlist.m3u8",
-      "score": 6,
-      "views": 5,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ef935eb2d80b1cbdf518"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82PV7TB3PNWZ44NKB7PZKV4",
       "title": "El agradecimiento de la ganga tras terminar el directo",
       "date": "20261123-135118",
@@ -2754,6 +2742,15 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-31eafb1c2328b0bd0494",
       "instagram": null
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-053820-westcol_06",
+      "title": "El momento en que ayudan a levantar la cuatrimoto",
+      "date": "20261207-023225",
+      "ts": 1796611178,
+      "tiktok": "v_inbox_file~v2.7716385826216724500",
+      "caption": "El momento en que ayudan a levantar la cuatrimoto #Westcol #LaGanga #Cuatrimoto #GTA6 #fyp"
     }
   ]
 }
