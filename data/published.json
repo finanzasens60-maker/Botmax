@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M84Z32DZY48X91YVT4JX2HVY",
-      "title": "Leandro se vueltea con la cuatrimoto en pleno directo",
-      "date": "20261123-211424",
-      "source": "https://clips.kick.com/clips/6a/clip_01M84Z32DZY48X91YVT4JX2HVY/playlist.m3u8",
-      "score": 9,
-      "views": 4,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6700c0918774f9b7db9a"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82MMN94HYFZ1PAZNFBNZYWD",
       "title": "El momento de la caída en cuatrimoto en la ruta",
       "date": "20261123-211424",
@@ -2738,6 +2726,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1d7b4b7dfa186b6c18f6",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "da499dc532d1977f",
+      "title": "Best GTA 6 Soundtrack Songs Ranked: Top Five Picks - destroy all fanboys!",
+      "video_title": "¡Las 5 MEJORES canciones para la banda sonora de GTA 6!",
+      "date": "20261208-064529",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-bbfb152638852a047ebc",
+      "instagram": null
     }
   ]
 }
