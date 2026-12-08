@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261123",
-      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! 🎮 #GTA6",
-      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! 🎮 #GTA6",
-      "date": "20261123-232533",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-842402c5750ca4ea0e11",
-      "instagram": null
-    },
-    {
       "key": "8ee29151dedcc3c0",
       "title": "¡El ATERRADOR Easter Egg de Stephen King en GTA 6!",
       "video_title": "¡El ATERRADOR Easter Egg de Stephen King en GTA 6!",
@@ -2734,6 +2724,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-bae87f501d2e9e7208c2",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-211424-westcol_01",
+      "title": "Leandro se vueltea con la cuatrimoto en pleno directo",
+      "date": "20261208-181710",
+      "ts": 1796754279,
+      "tiktok": "v_inbox_file~v2.7717000376355932166",
+      "caption": "Leandro se vueltea con la cuatrimoto en pleno directo #westcol #accidentes #cuatrimoto #risas #GTA6 #fyp"
     }
   ]
 }
