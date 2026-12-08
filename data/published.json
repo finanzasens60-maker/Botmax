@@ -1,126 +1,6 @@
 {
   "items": [
     {
-      "type": "live",
-      "key": "kick-clip_01M82MPW2JKDQX898VMRZFE7XT",
-      "title": "¡Se fueron de lado! Accidente en cuatrimoto",
-      "date": "20261123-173039",
-      "source": "https://clips.kick.com/clips/79/clip_01M82MPW2JKDQX898VMRZFE7XT/playlist.m3u8",
-      "score": 7,
-      "views": 5,
-      "youtube": "https://youtube.com/shorts/lBsl-6SyeNw",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fc487b37604798740cff"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M82MM1A4PB3RY3D92VRDMQ64",
-      "title": "¿Casi se accidentan en la ruta de motos?",
-      "date": "20261123-173039",
-      "source": "https://clips.kick.com/clips/4c/clip_01M82MM1A4PB3RY3D92VRDMQ64/playlist.m3u8",
-      "score": 6,
-      "views": 7,
-      "youtube": "https://youtube.com/shorts/w4cEnPJMamU",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fc487b37604798740cff"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M82N1ZY6GJMYVPMPP4NSVT7W",
-      "title": "La blanquita manejando minimoto en la trocha",
-      "date": "20261123-173039",
-      "source": "https://clips.kick.com/clips/76/clip_01M82N1ZY6GJMYVPMPP4NSVT7W/playlist.m3u8",
-      "score": 6,
-      "views": 6,
-      "youtube": "https://youtube.com/shorts/JzRYw2p3-ks",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fc487b37604798740cff"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M84NMHV5T84Y8YHVYRGYQ1VN",
-      "title": "Planeando cómo grabar al grupo para la presentación",
-      "date": "20261123-173039",
-      "source": "https://clips.kick.com/clips/23/clip_01M84NMHV5T84Y8YHVYRGYQ1VN/playlist.m3u8",
-      "score": 6,
-      "views": 5,
-      "youtube": "https://youtube.com/shorts/7dQxEFf7oUU",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fc487b37604798740cff"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261123-173039-westcol_01",
-      "title": "¡Se fueron de lado! Accidente en cuatrimoto",
-      "date": "20261123-191027",
-      "youtube": "https://youtube.com/shorts/JnpLBM243Ss",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-173039"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261123-173039-westcol_02",
-      "title": "¿Casi se accidentan en la ruta de motos?",
-      "date": "20261123-191027",
-      "youtube": "https://youtube.com/shorts/KwtsRR7gRko",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-173039"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261123-173039-westcol_03",
-      "title": "La blanquita manejando minimoto en la trocha",
-      "date": "20261123-191027",
-      "youtube": "https://youtube.com/shorts/VyZz9X7Lj3M",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-173039"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261123-173039-westcol_04",
-      "title": "Planeando cómo grabar al grupo para la presentación",
-      "date": "20261123-191027",
-      "youtube": "https://youtube.com/shorts/inplPPGJx8E",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-173039"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261123-135118-westcol_01",
-      "title": "Un seguidor tumbo a Westcol mientras andaba en minimoto",
-      "date": "20261123-191027",
-      "youtube": "https://youtube.com/shorts/gANYQzjGMKw",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-135118"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-173039-westcol_01",
-      "title": "¡Se fueron de lado! Accidente en cuatrimoto",
-      "date": "20261123-191027",
-      "ts": 1795461255,
-      "tiktok": "v_inbox_file~v2.7711446986926639122",
-      "caption": "¡Se fueron de lado! Accidente en cuatrimoto #Westcol #accidente #cuatrimoto #fails #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-173039-westcol_02",
-      "title": "¿Casi se accidentan en la ruta de motos?",
-      "date": "20261123-191027",
-      "ts": 1795461292,
-      "tiktok": "v_inbox_file~v2.7711447177331001351",
-      "caption": "¿Casi se accidentan en la ruta de motos? #westcol #laganga #motos #trocha #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-173039-westcol_03",
-      "title": "La blanquita manejando minimoto en la trocha",
-      "date": "20261123-191027",
-      "ts": 1795461342,
-      "tiktok": "v_inbox_file~v2.7711447177331197959",
-      "caption": "La blanquita manejando minimoto en la trocha #westcol #laganga #motos #pitbike #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-173039-westcol_04",
-      "title": "Planeando cómo grabar al grupo para la presentación",
-      "date": "20261123-191027",
-      "ts": 1795461396,
-      "tiktok": "v_inbox_file~v2.7711447603854018567",
-      "caption": "Planeando cómo grabar al grupo para la presentación #westcol #laganga #humor #streamer #GTA6 #fyp"
-    },
-    {
       "key": "37fe067c0e75d81d",
       "title": "Encuentra Analgésicos y Habla con Vicki en GTA 6 - Walkthrough de Viaje de Chicas en el Capítulo 2 - Eurogamer.es",
       "video_title": "¡Se revelan las primeras misiones y capítulos de GTA 6!",
@@ -2749,6 +2629,114 @@
       "youtube": "https://youtube.com/shorts/N4f3OsN7iMI",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2188ee4b59e18f681c4d",
       "instagram": null
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_02",
+      "title": "Westcol y la ganga cantando a todo volumen en la chiva",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/AlTXUT-pJzY",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_03",
+      "title": "La ganga reacciona a la increíble casa en Guatapé",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/ADUYrkQlnJw",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_04",
+      "title": "Un colombiano opinando sobre la selección de corazón",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/3r40xRHkcTE",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_05",
+      "title": "La ganga debate sobre el respeto y la lealtad en el carro",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/EeYrmvm7HBA",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_06",
+      "title": "¿Qué haría la ganga si alguien del parche se enferma?",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/_nNN26VjBPg",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_07",
+      "title": "Westcol enciende la rumba en la chiva con la ganga",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/jdxYYrnBj9U",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_08",
+      "title": "Westcol y la ganga cantando en la discoteca",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/RNqW_yYuL0Q",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_09",
+      "title": "La intensa fiesta de Westcol en la chiva rumbera",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/OoH6ze4gl8I",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-051809-westcol_10",
+      "title": "La ganga llega de sorpresa a la habitación",
+      "date": "20261208-042123",
+      "youtube": "https://youtube.com/shorts/mJN5YRVxOOk",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-051809"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-053820-westcol_07",
+      "title": "Así contaron cómo terminaron volcados en la montaña",
+      "date": "20261208-042123",
+      "ts": 1796704009,
+      "tiktok": "v_inbox_file~v2.7716784089843501062",
+      "caption": "Así contaron cómo terminaron volcados en la montaña #Westcol #LaGanga #Accidente #Cuatrimoto #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-053820-westcol_08",
+      "title": "Así despertaron a un amigo a gritos durante las 72 horas",
+      "date": "20261208-042123",
+      "ts": 1796704054,
+      "tiktok": "v_inbox_file~v2.7716784089843648518",
+      "caption": "Así despertaron a un amigo a gritos durante las 72 horas #Westcol #LaGanga #Bromas #72Horas #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-053820-westcol_09",
+      "title": "Tuvieron que levantar el cuatrimoto que se volcó",
+      "date": "20261208-042123",
+      "ts": 1796704104,
+      "tiktok": "v_inbox_file~v2.7716784603410827316",
+      "caption": "Tuvieron que levantar el cuatrimoto que se volcó #Westcol #Cuatrimoto #Accidente #LaGanga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-053820-westcol_10",
+      "title": "Paseo en motos por la montaña con la ganga",
+      "date": "20261208-042123",
+      "ts": 1796704144,
+      "tiktok": "v_inbox_file~v2.7716784603411056692",
+      "caption": "Paseo en motos por la montaña con la ganga #westcol #motos #aventura #GTA6 #fyp"
     }
   ]
 }
