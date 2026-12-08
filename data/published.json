@@ -1,18 +1,6 @@
 {
   "items": [
     {
-      "type": "live",
-      "key": "kick-clip_01M82MMN94HYFZ1PAZNFBNZYWD",
-      "title": "El momento de la caída en cuatrimoto en la ruta",
-      "date": "20261123-211424",
-      "source": "https://clips.kick.com/clips/cb/clip_01M82MMN94HYFZ1PAZNFBNZYWD/playlist.m3u8",
-      "score": 7,
-      "views": 6,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6700c0918774f9b7db9a"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261123-211424-westcol_01",
       "title": "Leandro se vueltea con la cuatrimoto en pleno directo",
@@ -2734,6 +2722,16 @@
       "date": "20261208-064529",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-bbfb152638852a047ebc",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261208",
+      "title": "LO MÁS VIRAL DE GTA 6 HOY: Huídas caóticas y momentos absurdos",
+      "video_title": "LO MÁS VIRAL DE GTA 6 HOY: Huídas caóticas y momentos absurdos",
+      "date": "20261208-075158",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1990dc5abb167fbb9d53",
       "instagram": null
     }
   ]
