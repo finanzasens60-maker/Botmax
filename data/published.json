@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M8542A562NHAHF7NM1CWDC3X",
-      "title": "Se volcó la cuatrimoto en plena ruta con la ganga",
-      "date": "20261124-052741",
-      "source": "https://clips.kick.com/clips/cd/clip_01M8542A562NHAHF7NM1CWDC3X/playlist.m3u8",
-      "score": 7,
-      "views": 4,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-58680129e437ce3fe295"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82PFRB2HZX18W3K86Q9XAJF",
       "title": "La ganga de Westcol recorriendo las trochas en moto",
       "date": "20261124-052741",
@@ -2690,6 +2678,15 @@
       "date": "20261209-034816",
       "youtube": "https://youtube.com/shorts/aiWXZ9F4XaQ",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-013420"
+    },
+    {
+      "key": "6023f00dc6469212",
+      "title": "Es oficial: GTA VI ya se puede jugar sin consola gracias a Xbox Cloud Gaming. Sólo necesitas una Smart TV de Samsung - 3DJuegos México",
+      "video_title": "¡GTA 6 se podrá jugar sin consola en Smart TV de Samsung!",
+      "date": "20261209-044643",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1fa74df347f89255ea3a",
+      "instagram": null
     }
   ]
 }
