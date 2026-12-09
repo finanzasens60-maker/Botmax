@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82M7EMA38R68PPJ3DBJEPMR",
-      "title": "Rodando en minimoto por la carretera de montaña",
-      "date": "20261124-052741",
-      "source": "https://clips.kick.com/clips/98/clip_01M82M7EMA38R68PPJ3DBJEPMR/playlist.m3u8",
-      "score": 6,
-      "views": 22,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-58680129e437ce3fe295"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M849N3D2BY5Y0AT6P7T5DPQH",
       "title": "Alistando las motos para salir a rodar por la finca",
       "date": "20261124-052741",
@@ -2683,6 +2671,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-a3d76a65a832faada096",
       "instagram": null
+    },
+    {
+      "key": "9751a5445fa09439",
+      "title": "El aterrador secreto de la radio en GTA 6 que pocos notaron",
+      "video_title": "El aterrador secreto de la radio en GTA 6 que pocos notaron",
+      "date": "20261209-113641",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cb199dbfda948b616010",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
