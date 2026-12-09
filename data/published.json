@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M83T26JJF0HZJNCTFBSVEVHT",
-      "title": "Se les fue la cuatrimoto al barranco en plena trocha",
-      "date": "20261124-014047",
-      "source": "https://clips.kick.com/clips/42/clip_01M83T26JJF0HZJNCTFBSVEVHT/playlist.m3u8",
-      "score": 8,
-      "views": 29,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8be4390529e7d7637057"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M83137TJ50S1VPRVXM4BM4MY",
       "title": "Caos total en la rodada con la ganga",
       "date": "20261124-014047",
@@ -2732,6 +2720,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7dfbb423cd87904976f6",
       "instagram": null
+    },
+    {
+      "key": "fbf8f64eb13fb423",
+      "title": "¡Eliminaron el truco de dinero en GTA 6!",
+      "video_title": "¡Eliminaron el truco de dinero en GTA 6!",
+      "date": "20261209-021022",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7e1eeea5b214de7502cf",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
