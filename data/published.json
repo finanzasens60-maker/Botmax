@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82NFPNKDAPJ6EFSZ2EVMPJJ",
-      "title": "La ganga dominando los caminos destapados en moto",
-      "date": "20261124-052741",
-      "source": "https://clips.kick.com/clips/c9/clip_01M82NFPNKDAPJ6EFSZ2EVMPJJ/playlist.m3u8",
-      "score": 6,
-      "views": 67,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-58680129e437ce3fe295"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82M7EMA38R68PPJ3DBJEPMR",
       "title": "Rodando en minimoto por la carretera de montaña",
       "date": "20261124-052741",
@@ -2685,6 +2673,16 @@
       "date": "20261209-050311",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c993fed74b57f2aad456"
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261209",
+      "title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡REACCIONES ÉPICAS!",
+      "video_title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡REACCIONES ÉPICAS!",
+      "date": "20261209-070304",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-a3d76a65a832faada096",
+      "instagram": null
     }
   ]
 }
