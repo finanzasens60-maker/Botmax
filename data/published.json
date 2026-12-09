@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M82PFRB2HZX18W3K86Q9XAJF",
-      "title": "La ganga de Westcol recorriendo las trochas en moto",
-      "date": "20261124-052741",
-      "source": "https://clips.kick.com/clips/b1/clip_01M82PFRB2HZX18W3K86Q9XAJF/playlist.m3u8",
-      "score": 6,
-      "views": 172,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-58680129e437ce3fe295"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M82NFPNKDAPJ6EFSZ2EVMPJJ",
       "title": "La ganga dominando los caminos destapados en moto",
       "date": "20261124-052741",
@@ -2687,6 +2675,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1fa74df347f89255ea3a",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Trucos",
+      "key": "long-20261209-050311",
+      "title": "Trucos y Secretos de GTA seis: Consejos, Cajas Fuertes y Parches",
+      "video_title": "Trucos y Secretos de GTA seis: Consejos, Cajas Fuertes y Parches",
+      "date": "20261209-050311",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c993fed74b57f2aad456"
     }
   ]
 }
