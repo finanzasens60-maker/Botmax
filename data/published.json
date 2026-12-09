@@ -2,54 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M849N3D2BY5Y0AT6P7T5DPQH",
-      "title": "Alistando las motos para salir a rodar por la finca",
-      "date": "20261124-052741",
-      "source": "https://clips.kick.com/clips/9f/clip_01M849N3D2BY5Y0AT6P7T5DPQH/playlist.m3u8",
-      "score": 6,
-      "views": 7,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-58680129e437ce3fe295"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M84TG1F20HCY5Z2A2BR58Q2F",
-      "title": "Listos para arrancar el paseo en motos",
-      "date": "20261124-093357",
-      "source": "https://clips.kick.com/clips/10/clip_01M84TG1F20HCY5Z2A2BR58Q2F/playlist.m3u8",
-      "score": 7,
-      "views": 5,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-35d2efe0cde1f24f59c5"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M82XR0ERVR9DPR8V24699FKB",
-      "title": "Ruta extrema en mini motos por la trocha",
-      "date": "20261124-093357",
-      "source": "https://clips.kick.com/clips/0b/clip_01M82XR0ERVR9DPR8V24699FKB/playlist.m3u8",
-      "score": 6,
-      "views": 8,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-35d2efe0cde1f24f59c5"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M82N199TZ9564V820230HRYH",
-      "title": "Toda la ganga rodando en mini motos",
-      "date": "20261124-093357",
-      "source": "https://clips.kick.com/clips/18/clip_01M82N199TZ9564V820230HRYH/playlist.m3u8",
-      "score": 6,
-      "views": 6,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-35d2efe0cde1f24f59c5"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M85QQN7CA8QAZBF7G6BXM5ZK",
       "title": "Manejando mini motos en la trocha",
       "date": "20261124-093357",
@@ -2681,6 +2633,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cb199dbfda948b616010",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-173039-westcol_01",
+      "title": "¡Se fueron de lado! Accidente en cuatrimoto",
+      "date": "20261209-205140",
+      "ts": 1796849870,
+      "tiktok": "v_inbox_file~v2.7717410704269363208",
+      "caption": "¡Se fueron de lado! Accidente en cuatrimoto #Westcol #accidente #cuatrimoto #fails #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-173039-westcol_02",
+      "title": "¿Casi se accidentan en la ruta de motos?",
+      "date": "20261209-205140",
+      "ts": 1796849915,
+      "tiktok": "v_inbox_file~v2.7717411176321452050",
+      "caption": "¿Casi se accidentan en la ruta de motos? #westcol #laganga #motos #trocha #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-173039-westcol_03",
+      "title": "La blanquita manejando minimoto en la trocha",
+      "date": "20261209-205140",
+      "ts": 1796849961,
+      "tiktok": "v_inbox_file~v2.7717411353010505735",
+      "caption": "La blanquita manejando minimoto en la trocha #westcol #laganga #motos #pitbike #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-173039-westcol_04",
+      "title": "Planeando cómo grabar al grupo para la presentación",
+      "date": "20261209-205140",
+      "ts": 1796850012,
+      "tiktok": "v_inbox_file~v2.7717411697694246919",
+      "caption": "Planeando cómo grabar al grupo para la presentación #westcol #laganga #humor #streamer #GTA6 #fyp"
     }
   ]
 }
