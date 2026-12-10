@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "type": "live",
-      "key": "kick-clip_01M845FRF22H9JFMJ7V2F610WQ",
-      "title": "La ganga reunida afuera analizando la situación",
-      "date": "20261124-172139",
-      "source": "https://clips.kick.com/clips/99/clip_01M845FRF22H9JFMJ7V2F610WQ/playlist.m3u8",
-      "score": 6,
-      "views": 3,
-      "youtube": "https://youtube.com/shorts/L0q8eKViuQg",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7590a059e6783c406cef"
-    },
-    {
       "key": "eec218e0746392e1",
       "title": "\"Gracias por su pasión\": Sony anuncia que GTA VI es el mayor lanzamiento de la historia de PlayStation - BioBioChile",
       "video_title": "¡GTA 6 rompe todos los récords de PlayStation!",
@@ -2632,6 +2621,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-9b5b622726bf5876189d",
       "instagram": null
+    },
+    {
+      "key": "c4867159b917d6ac",
+      "title": "¡Cómo conseguir el sombrero de Arthur Morgan en GTA 6!",
+      "video_title": "¡Cómo conseguir el sombrero de Arthur Morgan en GTA 6!",
+      "date": "20261210-143346",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-58d5fc15cb4d0857c551",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
