@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M84SA48ZGXTRQNM8PXQ01PXX",
-      "title": "Westcol se emociona en medio de la ruta en cuatrimoto",
-      "date": "20261124-093357",
-      "source": "https://clips.kick.com/clips/f0/clip_01M84SA48ZGXTRQNM8PXQ01PXX/playlist.m3u8",
-      "score": 6,
-      "views": 3,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-35d2efe0cde1f24f59c5"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M84NRKSJ1GX8ZN0KEG9C03XS",
       "title": "La reacción épica de la ganga ante un momento insólito",
       "date": "20261124-134031",
@@ -2664,6 +2652,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2950c49653e25157f605",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "51f97ecf21b69c82",
+      "title": "Game Awards 2026 Preview: Every Record ‘GTA 6’ Could Break on Its Way to Becoming the ‘Titanic’ of Gaming - Variety",
+      "video_title": "GTA 6 podría romper TODOS los récords en The Game Awards",
+      "date": "20261210-085111",
+      "youtube": "https://youtube.com/shorts/JQ3Ct1uaPMo",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-334717e41a02beb1c65a",
+      "instagram": null
     }
   ]
 }
