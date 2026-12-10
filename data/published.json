@@ -2,17 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M83PJ1C029H0XMCXGXY20XY6",
-      "title": "La ganga posando para las fotos afuera",
-      "date": "20261124-172139",
-      "source": "https://clips.kick.com/clips/94/clip_01M83PJ1C029H0XMCXGXY20XY6/playlist.m3u8",
-      "score": 7,
-      "views": 3,
-      "youtube": "https://youtube.com/shorts/PxOuY3UOGk4",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7590a059e6783c406cef"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M845FRF22H9JFMJ7V2F610WQ",
       "title": "La ganga reunida afuera analizando la situación",
       "date": "20261124-172139",
@@ -2633,6 +2622,16 @@
       "ts": 1796895610,
       "tiktok": "v_inbox_file~v2.7717607040700712966",
       "caption": "La impactante caída de Leandro en la cuatrimoto #Westcol #Leandro #Caida #Cuatrimoto #MomentoViral #GTA6 #fyp"
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261210",
+      "title": "LO MÁS VIRAL DE GTA SEIS HOY: Bancos, risas y caos total",
+      "video_title": "LO MÁS VIRAL DE GTA SEIS HOY: Bancos, risas y caos total",
+      "date": "20261210-104416",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-9b5b622726bf5876189d",
+      "instagram": null
     }
   ]
 }
