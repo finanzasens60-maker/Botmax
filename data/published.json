@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M85QQN7CA8QAZBF7G6BXM5ZK",
-      "title": "Manejando mini motos en la trocha",
-      "date": "20261124-093357",
-      "source": "https://clips.kick.com/clips/c2/clip_01M85QQN7CA8QAZBF7G6BXM5ZK/playlist.m3u8",
-      "score": 6,
-      "views": 5,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-35d2efe0cde1f24f59c5"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M85W5CJSC9GA23BSTZ3NJM0R",
       "title": "Caravana de mini motos y cuatrimotos",
       "date": "20261124-093357",
@@ -2669,6 +2657,15 @@
       "ts": 1796850012,
       "tiktok": "v_inbox_file~v2.7717411697694246919",
       "caption": "Planeando cómo grabar al grupo para la presentación #westcol #laganga #humor #streamer #GTA6 #fyp"
+    },
+    {
+      "key": "8bef45a3d9482d52",
+      "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds - Eurogamer.net",
+      "video_title": "¿GTA 6 Online hasta 2027? La espera será larguísima",
+      "date": "20261210-041126",
+      "youtube": "https://youtube.com/shorts/KCZou3y19so",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2cbfc92f69ddcedfbca2",
+      "instagram": null
     }
   ]
 }
