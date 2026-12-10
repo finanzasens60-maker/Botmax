@@ -2,18 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M85W5CJSC9GA23BSTZ3NJM0R",
-      "title": "Caravana de mini motos y cuatrimotos",
-      "date": "20261124-093357",
-      "source": "https://clips.kick.com/clips/90/clip_01M85W5CJSC9GA23BSTZ3NJM0R/playlist.m3u8",
-      "score": 6,
-      "views": 4,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-35d2efe0cde1f24f59c5"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M84SA48ZGXTRQNM8PXQ01PXX",
       "title": "Westcol se emociona en medio de la ruta en cuatrimoto",
       "date": "20261124-093357",
@@ -2666,6 +2654,16 @@
       "youtube": "https://youtube.com/shorts/KCZou3y19so",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2cbfc92f69ddcedfbca2",
       "instagram": null
+    },
+    {
+      "key": "70bee23fa397c4df",
+      "title": "¡El ATERRADOR auto de Christine en GTA 6!",
+      "video_title": "¡El ATERRADOR auto de Christine en GTA 6!",
+      "date": "20261210-062917",
+      "youtube": "https://youtube.com/shorts/RQRKmLZjoWw",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2950c49653e25157f605",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
