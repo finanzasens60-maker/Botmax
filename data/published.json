@@ -2,99 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "kick-clip_01M84NRKSJ1GX8ZN0KEG9C03XS",
-      "title": "La reacción épica de la ganga ante un momento insólito",
-      "date": "20261124-134031",
-      "source": "https://clips.kick.com/clips/e9/clip_01M84NRKSJ1GX8ZN0KEG9C03XS/playlist.m3u8",
-      "score": 8,
-      "views": 4,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4467c589e55311c8f6d4"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M83SKN8JV4PN28XSP8S0QM43",
-      "title": "El accidente en cuatrimoto que sorprendió a todos",
-      "date": "20261124-134031",
-      "source": "https://clips.kick.com/clips/24/clip_01M83SKN8JV4PN28XSP8S0QM43/playlist.m3u8",
-      "score": 7,
-      "views": 4,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4467c589e55311c8f6d4"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M831TYCDXM05KEGCV4NF480T",
-      "title": "Diversión y baile con la ganga en el exterior",
-      "date": "20261124-134031",
-      "source": "https://clips.kick.com/clips/b7/clip_01M831TYCDXM05KEGCV4NF480T/playlist.m3u8",
-      "score": 7,
-      "views": 4,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4467c589e55311c8f6d4"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M850VDY1QX4J62AA3CT757VY",
-      "title": "Carrera de motos con la ganga por el campo",
-      "date": "20261124-134031",
-      "source": "https://clips.kick.com/clips/dc/clip_01M850VDY1QX4J62AA3CT757VY/playlist.m3u8",
-      "score": 7,
-      "views": 3,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4467c589e55311c8f6d4"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M86T6A6GGGQ87S99V348GDXT",
-      "title": "Bromas y descontrol en la habitación con la ganga",
-      "date": "20261124-134031",
-      "source": "https://clips.kick.com/clips/9a/clip_01M86T6A6GGGQ87S99V348GDXT/playlist.m3u8",
-      "score": 6,
-      "views": 3,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4467c589e55311c8f6d4"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M84HKB453YRHC6KYHJ6C38GX",
-      "title": "¡Si te caes te levantas y te subes otra vez!",
-      "date": "20261124-134031",
-      "source": "https://clips.kick.com/clips/b4/clip_01M84HKB453YRHC6KYHJ6C38GX/playlist.m3u8",
-      "score": 6,
-      "views": 3,
-      "youtube": null,
-      "pendiente": true,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4467c589e55311c8f6d4"
-    },
-    {
-      "key": "d31f2faa1b6f42a4",
-      "title": "Cómo conseguir los gorros de Mario y Luigi en GTA 6",
-      "video_title": "Cómo conseguir los gorros de Mario y Luigi en GTA 6",
-      "date": "20261124-173350",
-      "youtube": "https://youtube.com/shorts/l-3zvwRIIKw",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-f3626c6a5d76a65d9a66",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "type": "live",
-      "key": "kick-clip_01M842ZFZC67KA6XXHN8D03XNK",
-      "title": "El desmadre en la habitación con la ganga",
-      "date": "20261124-172139",
-      "source": "https://clips.kick.com/clips/67/clip_01M842ZFZC67KA6XXHN8D03XNK/playlist.m3u8",
-      "score": 7,
-      "views": 3,
-      "youtube": "https://youtube.com/shorts/yqefIukQcOM",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7590a059e6783c406cef"
-    },
-    {
-      "type": "live",
       "key": "kick-clip_01M83PJ1C029H0XMCXGXY20XY6",
       "title": "La ganga posando para las fotos afuera",
       "date": "20261124-172139",
@@ -2661,6 +2568,71 @@
       "youtube": "https://youtube.com/shorts/JQ3Ct1uaPMo",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-334717e41a02beb1c65a",
       "instagram": null
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-013420-westcol_06",
+      "title": "Uno del parche les advierte qué pasará cuando consiga novia",
+      "date": "20261210-093244",
+      "youtube": "https://youtube.com/shorts/6YCqNdfycBk",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-013420"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-013420-westcol_07",
+      "title": "Westcol organiza la movilidad y seguridad del evento",
+      "date": "20261210-093244",
+      "youtube": "https://youtube.com/shorts/mYpVEvaHFpg",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-013420"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-013420-westcol_08",
+      "title": "La ganga se reúne en una cena elegante",
+      "date": "20261210-093244",
+      "youtube": "https://youtube.com/shorts/QqNxFGfo-0o",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-013420"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-013420-westcol_09",
+      "title": "¿Llegarán a tiempo? La prisa de la ganga en la camioneta",
+      "date": "20261210-093244",
+      "youtube": "https://youtube.com/shorts/HqkXP4TWr3U",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-013420"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261121-210118-westcol_01",
+      "title": "Westcol pide un jet privado gratis a cambio de historias",
+      "date": "20261210-093244",
+      "youtube": "https://youtube.com/shorts/sa3LVWlUK0U",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-210118"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261121-210118-westcol_02",
+      "title": "Reaccionan a lujosa mansión frente al lago",
+      "date": "20261210-093244",
+      "youtube": "https://youtube.com/shorts/oIffzxg2EVI",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-210118"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261121-210118-westcol_03",
+      "title": "Las risas y ocurrencias de la ganga en la chiva",
+      "date": "20261210-093244",
+      "youtube": "https://youtube.com/shorts/QPFoyuWXiEA",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-210118"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-014125-westcol_01",
+      "title": "La impactante caída de Leandro en la cuatrimoto",
+      "date": "20261210-093244",
+      "ts": 1796895610,
+      "tiktok": "v_inbox_file~v2.7717607040700712966",
+      "caption": "La impactante caída de Leandro en la cuatrimoto #Westcol #Leandro #Caida #Cuatrimoto #MomentoViral #GTA6 #fyp"
     }
   ]
 }
