@@ -1,17 +1,6 @@
 {
   "items": [
     {
-      "type": "live",
-      "key": "live-20261125-010016-4",
-      "title": "¡Casi se le sale el corazón pensando que vio a Pie Grande!",
-      "video_title": "¡Casi se le sale el corazón pensando que vio a Pie Grande!",
-      "date": "20261125-010016",
-      "source": "https://kick.com/tedysincontrol/videos/74132c9b-67ad-437c-ab2c-e0b5bc826664",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-20bb7ec454188fd53cae",
-      "file": "out/20261125-010016-directo-tedysincontrol/clip4.mp4"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261124-211743-westcol_05",
       "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
@@ -2603,6 +2592,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e6302af6311983c8908f",
       "instagram": null
+    },
+    {
+      "key": "b3f9f21b23de53bb",
+      "title": "¡Cómo conseguir la MEJORA DE RESISTENCIA en GTA 6!",
+      "video_title": "¡Cómo conseguir la MEJORA DE RESISTENCIA en GTA 6!",
+      "date": "20261211-081545",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-04a6b1fb8ea51cf4da65",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
