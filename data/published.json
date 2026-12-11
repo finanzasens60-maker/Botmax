@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-211743-westcol_02",
-      "title": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto",
-      "date": "20261125-190027",
-      "youtube": "https://youtube.com/shorts/d0RVEdyDFTw",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-211743-westcol_03",
       "title": "La extraña situación de Leandro en la cama con la ganga",
       "date": "20261125-190027",
@@ -2603,6 +2595,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cccea01c7b6fea7b5c57",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_01",
+      "title": "Wilito se cae de la moto en plena ruta",
+      "date": "20261211-232413",
+      "ts": 1797031782,
+      "tiktok": "v_inbox_file~v2.7718192039452542982",
+      "caption": "Wilito se cae de la moto en plena ruta #westcol #wilito #fail #accidentemoto #momentosgraciosos #GTA6 #fyp"
     }
   ]
 }
