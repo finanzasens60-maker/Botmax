@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "key": "2ed2528624f8fe99",
-      "title": "¡El INCREÍBLE Easter Egg de los X-MEN en GTA 6!",
-      "video_title": "¡El INCREÍBLE Easter Egg de los X-MEN en GTA 6!",
-      "date": "20261125-173340",
-      "youtube": "https://youtube.com/shorts/8fVC6J-Q05g",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cf6327ab4fefb1909157",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
       "type": "cola",
       "key": "cola-kick-westcol-20261124-211743-westcol_02",
       "title": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto",
@@ -2603,6 +2593,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1650c92b3df2ac070a44",
       "instagram": null
+    },
+    {
+      "key": "4a6a9d050bd37e02",
+      "title": "¡El truco de $5 dólares que te salvará en GTA 6!",
+      "video_title": "¡El truco de $5 dólares que te salvará en GTA 6!",
+      "date": "20261211-151727",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cccea01c7b6fea7b5c57",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
