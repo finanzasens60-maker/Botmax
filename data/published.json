@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-211743-westcol_05",
-      "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
-      "date": "20261125-012508",
-      "ts": 1795570226,
-      "tiktok": "v_inbox_file~v2.7711914992237086727",
-      "caption": "Westcol y la ganga en el campo: ¡No me lo recuerdes! #westcol #laganga #aventura #risas #GTA6 #fyp"
-    },
-    {
       "key": "536ff5fed0dfacf8",
       "title": "Dónde encontrar a Pennywise en GTA 6 (Easter Egg)",
       "video_title": "Dónde encontrar a Pennywise en GTA 6 (Easter Egg)",
@@ -2602,6 +2593,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-04a6b1fb8ea51cf4da65",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "34340aa06fcc6565",
+      "title": "'GTA VI' arrasa en los Game Awards, los Oscar de los videojuegos, con 8 premios, incluido el ansiado título de Juego del Año (GOTY) - 20 Minutos",
+      "video_title": "¡GTA 6 gana el Juego del Año y se lleva 8 premios históricos!",
+      "date": "20261211-101418",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e961ffcc7f6e3e4d425d",
+      "instagram": null
     }
   ]
 }
