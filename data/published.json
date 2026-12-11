@@ -2,17 +2,6 @@
   "items": [
     {
       "type": "live",
-      "key": "live-20261125-010016-3",
-      "title": "¡Descubrimos el primer secreto del mapa en GTA 6!",
-      "video_title": "¡Descubrimos el primer secreto del mapa en GTA 6!",
-      "date": "20261125-010016",
-      "source": "https://kick.com/tedysincontrol/videos/74132c9b-67ad-437c-ab2c-e0b5bc826664",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-20bb7ec454188fd53cae",
-      "file": "out/20261125-010016-directo-tedysincontrol/clip3.mp4"
-    },
-    {
-      "type": "live",
       "key": "live-20261125-010016-4",
       "title": "¡Casi se le sale el corazón pensando que vio a Pie Grande!",
       "video_title": "¡Casi se le sale el corazón pensando que vio a Pie Grande!",
@@ -2605,6 +2594,15 @@
       "ts": 1796968753,
       "tiktok": "v_inbox_file~v2.7717921138214750228",
       "caption": "Leandro volando en cuatrimoto por la montaña #Westcol #LaGanga #Cuatrimoto #Motos #GTA6 #fyp"
+    },
+    {
+      "key": "687a0aa37da2738c",
+      "title": "The Game Awards 2026: Complete list of winners as GTA 6 wins Game of the Year and 7 more awards - Video Games Chronicle",
+      "video_title": "¡GTA 6 es el Juego del Año y gana 8 premios en The Game Awards!",
+      "date": "20261211-063823",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e6302af6311983c8908f",
+      "instagram": null
     }
   ]
 }
