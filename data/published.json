@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-211743-westcol_05",
-      "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
-      "date": "20261125-190027",
-      "youtube": "https://youtube.com/shorts/YsviTtcbBFw",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-172139-westcol_01",
       "title": "El desmadre en la habitación con la ganga",
       "date": "20261125-190027",
@@ -2607,6 +2599,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-02ef9cc5fd2481e894b0",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "50587ac337532a8f",
+      "title": "GTA 6: Afternoon Delight | Gameplay Walkthrough (4K) - IGN India",
+      "video_title": "¿IGN publicó misiones de GTA 6? Aparecen guías en 4K",
+      "date": "20261212-103224",
+      "youtube": "https://youtube.com/shorts/e-nFDqKlyF0",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8ba6c002552a137b45fe",
+      "instagram": null
     }
   ]
 }
