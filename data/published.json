@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-172139-westcol_01",
-      "title": "El desmadre en la habitación con la ganga",
-      "date": "20261125-190027",
-      "youtube": "https://youtube.com/shorts/a6jLcBKl8ts",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-172139"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-172139-westcol_02",
       "title": "La ganga posando para las fotos afuera",
       "date": "20261125-190027",
@@ -2607,6 +2599,16 @@
       "date": "20261212-103224",
       "youtube": "https://youtube.com/shorts/e-nFDqKlyF0",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8ba6c002552a137b45fe",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261212",
+      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! (El puesto 1 es una locura)",
+      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! (El puesto 1 es una locura)",
+      "date": "20261212-115747",
+      "youtube": "https://youtube.com/shorts/oxcYrKkP7pY",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-85b966870f46fa61b2b4",
       "instagram": null
     }
   ]
