@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-211743-westcol_04",
-      "title": "La ganga se despide tras 70 horas de directo",
-      "date": "20261125-190027",
-      "youtube": "https://youtube.com/shorts/p-O-tustgto",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-211743-westcol_05",
       "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
       "date": "20261125-190027",
@@ -2605,6 +2597,16 @@
       "youtube": "https://youtube.com/shorts/kkTHACIYgZ0",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8c65cff25e191dc6f2c6",
       "instagram": null
+    },
+    {
+      "key": "730671f0c093aa77",
+      "title": "¡El secreto de la misión Desayuno Turbulento en GTA 6!",
+      "video_title": "¡El secreto de la misión Desayuno Turbulento en GTA 6!",
+      "date": "20261212-082908",
+      "youtube": "https://youtube.com/shorts/s1zJIhjN-d4",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-02ef9cc5fd2481e894b0",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
