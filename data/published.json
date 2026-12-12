@@ -1,93 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-172139-westcol_02",
-      "title": "La ganga posando para las fotos afuera",
-      "date": "20261125-190027",
-      "youtube": "https://youtube.com/shorts/ErR4cfHaYjA",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-172139"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-172139-westcol_03",
-      "title": "La ganga reunida afuera analizando la situación",
-      "date": "20261125-190027",
-      "youtube": "https://youtube.com/shorts/aHIb7i0jXsA",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-172139"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-134031-westcol_01",
-      "title": "La reacción épica de la ganga ante un momento insólito",
-      "date": "20261125-190027",
-      "youtube": "https://youtube.com/shorts/y-ZYxAcvI_w",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-134031"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-134031-westcol_02",
-      "title": "El accidente en cuatrimoto que sorprendió a todos",
-      "date": "20261125-190027",
-      "youtube": "https://youtube.com/shorts/KIh5WMBedRQ",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-134031"
-    },
-    {
-      "key": "ec1634afe80a76a7",
-      "title": "Cómo desbloquear el portátil en el apartamento de Vice City y conseguir un Porche Rosa (Growler) en el Capítulo 3 de GTA 6 - VidaExtra",
-      "video_title": "Cómo conseguir el Porche Rosa y trucos clave en GTA 6",
-      "date": "20261125-210538",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-f460bcb24f71a5ada262",
-      "instagram": null
-    },
-    {
-      "type": "ranking",
-      "key": "ranking-20261125",
-      "title": "¡Lo más VIRAL de GTA seis hoy no tiene sentido!",
-      "video_title": "¡Lo más VIRAL de GTA seis hoy no tiene sentido!",
-      "date": "20261125-232525",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fc7779723993c2d0abf8",
-      "instagram": null
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-172139-westcol_01",
-      "title": "El desmadre en la habitación con la ganga",
-      "date": "20261126-012536",
-      "ts": 1795656556,
-      "tiktok": "v_inbox_file~v2.7712285657288312838",
-      "caption": "El desmadre en la habitación con la ganga #westcol #clips #humor #stream #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-172139-westcol_02",
-      "title": "La ganga posando para las fotos afuera",
-      "date": "20261126-012536",
-      "ts": 1795656596,
-      "tiktok": "v_inbox_file~v2.7712285871894153222",
-      "caption": "La ganga posando para las fotos afuera #westcol #laganga #momentos #streamer #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-172139-westcol_03",
-      "title": "La ganga reunida afuera analizando la situación",
-      "date": "20261126-012536",
-      "ts": 1795656651,
-      "tiktok": "v_inbox_file~v2.7712286376837842945",
-      "caption": "La ganga reunida afuera analizando la situación #westcol #laganga #directo #twitch #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-134031-westcol_01",
-      "title": "La reacción épica de la ganga ante un momento insólito",
-      "date": "20261126-012536",
-      "ts": 1795656688,
-      "tiktok": "v_inbox_file~v2.7712286536729790465",
-      "caption": "La reacción épica de la ganga ante un momento insólito #westcol #laganga #clips #viral #GTA6 #fyp"
-    },
-    {
       "key": "9aa56634949074dc",
       "title": "Cómo encontrar la trampa de Saw en GTA 6",
       "video_title": "Cómo encontrar la trampa de Saw en GTA 6",
@@ -2610,6 +2523,90 @@
       "youtube": "https://youtube.com/shorts/oxcYrKkP7pY",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-85b966870f46fa61b2b4",
       "instagram": null
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-211743-westcol_01",
+      "title": "Wilito se cae de la moto en plena ruta",
+      "date": "20261212-144517",
+      "youtube": "https://youtube.com/shorts/ScYjp4e1qAQ",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-211743-westcol_02",
+      "title": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto",
+      "date": "20261212-144517",
+      "youtube": "https://youtube.com/shorts/vly7tx69di4",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-211743-westcol_03",
+      "title": "La extraña situación de Leandro en la cama con la ganga",
+      "date": "20261212-144517",
+      "youtube": "https://youtube.com/shorts/husZjqRw4MU",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-211743-westcol_04",
+      "title": "La ganga se despide tras 70 horas de directo",
+      "date": "20261212-144517",
+      "youtube": "https://youtube.com/shorts/DkVZcTAxQI4",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-211743-westcol_05",
+      "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
+      "date": "20261212-144517",
+      "youtube": "https://youtube.com/shorts/5Ba-3pkzdWY",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-172139-westcol_01",
+      "title": "El desmadre en la habitación con la ganga",
+      "date": "20261212-144517",
+      "youtube": "https://youtube.com/shorts/oWExdu_5gzI",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-172139"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_02",
+      "title": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto",
+      "date": "20261212-144517",
+      "ts": 1797087081,
+      "tiktok": "v_inbox_file~v2.7718429806672676916",
+      "caption": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto #westcol #leandro #accidente #fail #momentosdivertidos #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_03",
+      "title": "La extraña situación de Leandro en la cama con la ganga",
+      "date": "20261212-144517",
+      "ts": 1797087134,
+      "tiktok": "v_inbox_file~v2.7718430081005307905",
+      "caption": "La extraña situación de Leandro en la cama con la ganga #westcol #leandro #laganga #momentosrandom #streamers #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_04",
+      "title": "La ganga se despide tras 70 horas de directo",
+      "date": "20261212-144517",
+      "ts": 1797087181,
+      "tiktok": "v_inbox_file~v2.7718430204930263061",
+      "caption": "La ganga se despide tras 70 horas de directo #westcol #laganga #streamer #final #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_05",
+      "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
+      "date": "20261212-144517",
+      "ts": 1797087229,
+      "tiktok": "v_inbox_file~v2.7718430428721629204",
+      "caption": "Westcol y la ganga en el campo: ¡No me lo recuerdes! #westcol #laganga #aventura #risas #GTA6 #fyp"
     }
   ]
 }
