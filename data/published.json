@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-134031-westcol_03",
-      "title": "Diversión y baile con la ganga en el exterior",
-      "date": "20261127-012826",
-      "ts": 1795743108,
-      "tiktok": "v_inbox_file~v2.7712657664032131080",
-      "caption": "Diversión y baile con la ganga en el exterior #westcol #laganga #baile #risas #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-134031-westcol_04",
       "title": "Carrera de motos con la ganga por el campo",
       "date": "20261127-012826",
@@ -2605,6 +2596,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0016cd8e9419be7cc86b",
       "instagram": null
+    },
+    {
+      "key": "f636a38b932e917b",
+      "title": "¡El secreto de Gomez el gato no-muerto en GTA 6!",
+      "video_title": "¡El secreto de Gomez el gato no-muerto en GTA 6!",
+      "date": "20261213-133420",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1c047b1ea2301aa09b88",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
