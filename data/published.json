@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261126",
-      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Momentos épicos y gritos",
-      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Momentos épicos y gritos",
-      "date": "20261126-232815",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ca33509b2400ac5965c3",
-      "instagram": null
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261124-134031-westcol_03",
       "title": "Diversión y baile con la ganga en el exterior",
@@ -2605,6 +2595,16 @@
       "date": "20261213-085652",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8794f5f281a88cafd88b"
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261213",
+      "title": "¡Lo Más Viral de GTA seis Hoy! Los 5 Clips Más Épicos",
+      "video_title": "¡Lo Más Viral de GTA seis Hoy! Los 5 Clips Más Épicos",
+      "date": "20261213-094549",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0016cd8e9419be7cc86b",
+      "instagram": null
     }
   ]
 }
