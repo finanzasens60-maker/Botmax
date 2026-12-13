@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "long",
-      "theme": "Trucos",
-      "key": "long-20261126-213257",
-      "title": "Trucos y secretos de GTA seis que debes conocer ahora",
-      "video_title": "Trucos y secretos de GTA seis que debes conocer ahora",
-      "date": "20261126-213257",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-adb95467bd0af889c3e8"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261126",
       "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Momentos épicos y gritos",
@@ -2605,6 +2595,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fbe77f31a090261380b3",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Consejos",
+      "key": "long-20261213-085652",
+      "title": "Consejos de GTA 6 para Principiantes: Dinero, Autos y Misiones",
+      "video_title": "Consejos de GTA 6 para Principiantes: Dinero, Autos y Misiones",
+      "date": "20261213-085652",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8794f5f281a88cafd88b"
     }
   ]
 }
