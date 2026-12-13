@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-093357-westcol_05",
-      "title": "Caravana de mini motos y cuatrimotos",
-      "date": "20261126-190812",
-      "youtube": "https://youtube.com/shorts/a1PgZFgzoLQ",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
-    },
-    {
       "key": "5c6bf6200af50f85",
       "title": "No disc, no problem: GTA 6 is the biggest physical game launch since 2019 - The Game Business",
       "video_title": "¡GTA 6 rompe récord de ventas físicas en Reino Unido sin traer disco!",
@@ -2603,6 +2595,16 @@
       "ts": 1797141934,
       "tiktok": "v_inbox_file~v2.7718665482441607188",
       "caption": "El desmadre en la habitación con la ganga #westcol #clips #humor #stream #GTA6 #fyp"
+    },
+    {
+      "key": "65a3e090b6cde3f6",
+      "title": "¡El truco millonario de Dacity Coin en GTA 6!",
+      "video_title": "¡El truco millonario de Dacity Coin en GTA 6!",
+      "date": "20261213-063949",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8089136df16cfed74b72",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
