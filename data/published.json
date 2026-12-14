@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-093357-westcol_06",
-      "title": "Westcol se emociona en medio de la ruta en cuatrimoto",
-      "date": "20261127-190607",
-      "youtube": "https://youtube.com/shorts/7LgVBcNJEEE",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-052741-westcol_01",
       "title": "Casi se voltean en el cuatrimoto en plena trocha",
       "date": "20261127-190607",
@@ -2604,6 +2596,16 @@
       "date": "20261214-085926",
       "youtube": "https://youtube.com/shorts/To_aAPo_Kvw",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-3401b66a78906465475d",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261214",
+      "title": "LO MÁS VIRAL DE GTA 6 HOY: ¡CAOS TOTAL EN LAS CALLES!",
+      "video_title": "LO MÁS VIRAL DE GTA 6 HOY: ¡CAOS TOTAL EN LAS CALLES!",
+      "date": "20261214-101111",
+      "youtube": "https://youtube.com/shorts/1lRZYiRTroQ",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-21415dacc0c8577cfd6d",
       "instagram": null
     }
   ]
