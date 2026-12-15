@@ -1,120 +1,6 @@
 {
   "items": [
     {
-      "key": "164f4456fdcdea77",
-      "title": "¡El escalofriante secreto del NPC atrapado en GTA 6!",
-      "video_title": "¡El escalofriante secreto del NPC atrapado en GTA 6!",
-      "date": "20261128-013800",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6273c50ac97d7e9f9983",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_02",
-      "title": "Ruta extrema en mini motos por la trocha",
-      "date": "20261128-040337",
-      "ts": 1795838822,
-      "tiktok": "v_inbox_file~v2.7713068496317630485",
-      "caption": "Ruta extrema en mini motos por la trocha #Westcol #Motos #LaGanga #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_03",
-      "title": "Toda la ganga rodando en mini motos",
-      "date": "20261128-040337",
-      "ts": 1795838873,
-      "tiktok": "v_inbox_file~v2.7713068873079097396",
-      "caption": "Toda la ganga rodando en mini motos #Westcol #Motos #LaGanga #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_04",
-      "title": "Manejando mini motos en la trocha",
-      "date": "20261128-040337",
-      "ts": 1795838918,
-      "tiktok": "v_inbox_file~v2.7713068873079294004",
-      "caption": "Manejando mini motos en la trocha #Westcol #Motos #LaGanga #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_05",
-      "title": "Caravana de mini motos y cuatrimotos",
-      "date": "20261128-040337",
-      "ts": 1795838963,
-      "tiktok": "v_inbox_file~v2.7713069025856817172",
-      "caption": "Caravana de mini motos y cuatrimotos #Westcol #Motos #Cuatrimoto #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_06",
-      "title": "Westcol se emociona en medio de la ruta en cuatrimoto",
-      "date": "20261128-072318",
-      "ts": 1795850830,
-      "tiktok": "v_inbox_file~v2.7713119800973608981",
-      "caption": "Westcol se emociona en medio de la ruta en cuatrimoto #Westcol #LaGanga #Cuatrimoto #Directo #GTA6 #fyp"
-    },
-    {
-      "key": "023d380cdd89de11",
-      "title": "Everything you need to know about unofficial GTA 6 PC ports — including how they're happening so fast, how Rockstar is dealing with them, and what this might mean for the official release - TechRadar",
-      "video_title": "Lo que se sabe de los puertos no oficiales de GTA 6 en PC",
-      "date": "20261128-141612",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-324e0456ec85489eefc0",
-      "instagram": null
-    },
-    {
-      "key": "930dde91c00e9f03",
-      "title": "Cómo encontrar al jefe secreto de Satanás en GTA 6",
-      "video_title": "Cómo encontrar al jefe secreto de Satanás en GTA 6",
-      "date": "20261128-173236",
-      "youtube": "https://youtube.com/shorts/-NqGM_FvWNU",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-010061a4b7963c1b63e1",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_09",
-      "title": "Rodando en minimoto por la carretera de montaña",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/aOBSOOiNpsI",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_10",
-      "title": "Alistando las motos para salir a rodar por la finca",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/-7yMuqreXJA",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-014047-westcol_01",
-      "title": "Se les fue la cuatrimoto al barranco en plena trocha",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/xRSnz27cR9k",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-014047"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-014047-westcol_02",
-      "title": "Caos total en la rodada con la ganga",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/6ePEURG47ro",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-014047"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-014047-westcol_03",
-      "title": "Susto en la rodada con la ganga",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/kqa0a4348kI",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-014047"
-    },
-    {
       "type": "cola",
       "key": "cola-kick-westcol-20261124-014047-westcol_04",
       "title": "Paseando en parejita por el camino destapado",
@@ -2608,6 +2494,114 @@
       "youtube": "https://youtube.com/shorts/WYeDoQuE6YU",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d899a21be95b978e3c9c",
       "instagram": null
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_04",
+      "title": "Manejando mini motos en la trocha",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/meTjLrf7FVU",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_05",
+      "title": "Caravana de mini motos y cuatrimotos",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/7z2YfK6VmBE",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_06",
+      "title": "Westcol se emociona en medio de la ruta en cuatrimoto",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/9nIBnGJSAJ8",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-052741-westcol_01",
+      "title": "Casi se voltean en el cuatrimoto en plena trocha",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/IHn11coQ7Kw",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-052741-westcol_02",
+      "title": "Terminaron volcados en la trocha por buñuelos",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/5HvNw1WNvfQ",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-052741-westcol_03",
+      "title": "Wilito se dio durísimo al caerse de la mini moto",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/tiUGs9gWHTs",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-052741-westcol_04",
+      "title": "La ganga rodando junta por el camino destapado",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/p2tvgkStEtA",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-052741-westcol_05",
+      "title": "Se cayó una cuatrimoto a la zanja en plena rodada",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/dsmhrAl2iHE",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-052741-westcol_06",
+      "title": "Se volcó la cuatrimoto en plena ruta con la ganga",
+      "date": "20261215-115937",
+      "youtube": "https://youtube.com/shorts/44znF2n-9bY",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-134031-westcol_04",
+      "title": "Carrera de motos con la ganga por el campo",
+      "date": "20261215-115937",
+      "ts": 1797336343,
+      "tiktok": "v_inbox_file~v2.7719500640527009810",
+      "caption": "Carrera de motos con la ganga por el campo #motos #westcol #carrera #laganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-134031-westcol_05",
+      "title": "Bromas y descontrol en la habitación con la ganga",
+      "date": "20261215-115937",
+      "ts": 1797336375,
+      "tiktok": "v_inbox_file~v2.7719500788330006535",
+      "caption": "Bromas y descontrol en la habitación con la ganga #westcol #laganga #broma #habitacion #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-134031-westcol_06",
+      "title": "¡Si te caes te levantas y te subes otra vez!",
+      "date": "20261215-115937",
+      "ts": 1797336419,
+      "tiktok": "v_inbox_file~v2.7719500875739416583",
+      "caption": "¡Si te caes te levantas y te subes otra vez! #Westcol #LaGanga #MiniMoto #Humor #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-093357-westcol_01",
+      "title": "Listos para arrancar el paseo en motos",
+      "date": "20261215-115937",
+      "ts": 1797336456,
+      "tiktok": "v_inbox_file~v2.7719501045261436935",
+      "caption": "Listos para arrancar el paseo en motos #Westcol #Motos #LaGanga #GTA6 #fyp"
     }
   ]
 }
