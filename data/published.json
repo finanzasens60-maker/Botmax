@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-014047-westcol_06",
-      "title": "Asi quedo despues del choque en la ruta",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/mfiNqjmBvCk",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-014047"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261123-211424-westcol_01",
       "title": "Leandro se vueltea con la cuatrimoto en pleno directo",
       "date": "20261128-185929",
@@ -2604,6 +2596,16 @@
       "date": "20261215-145920",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7e7cb282cb1dbd4f3945",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261215",
+      "title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡CAOS TOTAL Y HEADSHOTS!",
+      "video_title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡CAOS TOTAL Y HEADSHOTS!",
+      "date": "20261215-161259",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ec5a4006b296a3e3f465",
       "instagram": null
     }
   ]
