@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-014047-westcol_05",
-      "title": "Casi se matan en moto y asi reaccionaron",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/zCju4PePDis",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-014047"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-014047-westcol_06",
       "title": "Asi quedo despues del choque en la ruta",
       "date": "20261128-185929",
@@ -2604,6 +2596,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b43221d91c2d16005fe4",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "3fe6250bccee75d6",
+      "title": "GTA 6: todas las canciones de Dirty South Classics, la lista de reproducción completa de la emisora de radio - Sortir à Paris",
+      "video_title": "¡Filtran las emisoras de radio de GTA 6 y sus canciones!",
+      "date": "20261215-145920",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7e7cb282cb1dbd4f3945",
+      "instagram": null
     }
   ]
 }
