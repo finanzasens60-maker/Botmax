@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261123-211424-westcol_01",
-      "title": "Leandro se vueltea con la cuatrimoto en pleno directo",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/7NKQH3NEoJ8",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-211424"
-    },
-    {
       "key": "a333a25205770cec",
       "title": "The best hidden side missions in GTA 6 and where to find them - Red Bull",
       "video_title": "¡Descubren Misiones Ocultas y Cajas Fuertes en GTA 6!",
@@ -2607,6 +2599,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ec5a4006b296a3e3f465",
       "instagram": null
+    },
+    {
+      "key": "475e3f2bcdefa5fb",
+      "title": "¡Cómo encontrar a la CHICA FANTASMA en GTA 6!",
+      "video_title": "¡Cómo encontrar a la CHICA FANTASMA en GTA 6!",
+      "date": "20261215-194020",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b782fe2d33f8cfac5732",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
