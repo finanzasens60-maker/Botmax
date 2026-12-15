@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261127",
-      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! ¿EL NÚMERO UNO ES REAL?",
-      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! ¿EL NÚMERO UNO ES REAL?",
-      "date": "20261127-232535",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7de978213dc1589abc9c",
-      "instagram": null
-    },
-    {
       "key": "164f4456fdcdea77",
       "title": "¡El escalofriante secreto del NPC atrapado en GTA 6!",
       "video_title": "¡El escalofriante secreto del NPC atrapado en GTA 6!",
@@ -2609,6 +2599,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7527a177c053b0c4ecf9",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "6c8ac6744c17d1ad",
+      "title": "GTA 6: All the Tracks on The Vault Radio, the Complete Playlist of the Secret Radio Station - Sortir à Paris",
+      "video_title": "Las estaciones de radio y música filtradas en GTA 6",
+      "date": "20261215-105054",
+      "youtube": "https://youtube.com/shorts/WYeDoQuE6YU",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d899a21be95b978e3c9c",
+      "instagram": null
     }
   ]
 }
