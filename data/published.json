@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-014047-westcol_04",
-      "title": "Paseando en parejita por el camino destapado",
-      "date": "20261128-185929",
-      "youtube": "https://youtube.com/shorts/Fjs3mawiWJM",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-014047"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-014047-westcol_05",
       "title": "Casi se matan en moto y asi reaccionaron",
       "date": "20261128-185929",
@@ -2602,6 +2594,16 @@
       "ts": 1797336456,
       "tiktok": "v_inbox_file~v2.7719501045261436935",
       "caption": "Listos para arrancar el paseo en motos #Westcol #Motos #LaGanga #GTA6 #fyp"
+    },
+    {
+      "key": "54ec411d02bfb7d6",
+      "title": "Descubre las misiones que más pagan en GTA 6",
+      "video_title": "Descubre las misiones que más pagan en GTA 6",
+      "date": "20261215-130342",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b43221d91c2d16005fe4",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
