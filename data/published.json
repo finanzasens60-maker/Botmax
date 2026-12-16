@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261129",
-      "title": "¡Los 5 momentos más virales de GTA seis hoy!",
-      "video_title": "¡Los 5 momentos más virales de GTA seis hoy!",
-      "date": "20261129-232231",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e73a7b073e2e62765a84",
-      "instagram": null
-    },
-    {
       "key": "71c04718387cbdf7",
       "title": "¡Los trucos de GTA 6 piden requisitos secretos para activarse!",
       "video_title": "¡Los trucos de GTA 6 piden requisitos secretos para activarse!",
@@ -2609,6 +2599,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7091d7491d3ecaf2fc91",
       "instagram": null
+    },
+    {
+      "key": "8d90f22c89150148",
+      "title": "¿Debes matar a Gustavo en GTA 6? Consecuencias ocultas",
+      "video_title": "¿Debes matar a Gustavo en GTA 6? Consecuencias ocultas",
+      "date": "20261216-231812",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-feec792046323904066d",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
