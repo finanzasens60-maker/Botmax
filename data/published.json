@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-052741-westcol_01",
-      "title": "Casi se voltean en el cuatrimoto en plena trocha",
-      "date": "20261129-040415",
-      "ts": 1795925364,
-      "tiktok": "v_inbox_file~v2.7713440173875087368",
-      "caption": "Casi se voltean en el cuatrimoto en plena trocha #westcol #fail #cuatrimoto #laganga #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-052741-westcol_02",
       "title": "Terminaron volcados en la trocha por buñuelos",
       "date": "20261129-040415",
@@ -2607,6 +2598,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-dd6f8510b011cfcd209a",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Resumen semanal",
+      "key": "long-20261216-092214",
+      "title": "Noticias de GTA seis: Fecha en PC, DLC de Historia y Trucos de Manejo",
+      "video_title": "Noticias de GTA seis: Fecha en PC, DLC de Historia y Trucos de Manejo",
+      "date": "20261216-092214",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2f0202052d6243239bd5"
     }
   ]
 }
