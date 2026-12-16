@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "key": "f65ffcff627ad9df",
-      "title": "¡El ATERRADOR Easter Egg de Silent Hill en GTA 6!",
-      "video_title": "¡El ATERRADOR Easter Egg de Silent Hill en GTA 6!",
-      "date": "20261129-013616",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-3f2af6007c3a902ac3bd",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261124-052741-westcol_01",
       "title": "Casi se voltean en el cuatrimoto en plena trocha",
@@ -2608,6 +2598,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6fcaf9f405798168f62a",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "05ef765ef4771937",
+      "title": "Epic Games COO says AI could build a GTA VI-scale game in months, Sweeney agrees - Inven Global",
+      "video_title": "¿GTA 6 hecho en meses? Epic Games dice que sí",
+      "date": "20261216-091259",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-dd6f8510b011cfcd209a",
+      "instagram": null
     }
   ]
 }
