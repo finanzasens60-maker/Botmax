@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261128",
-      "title": "LO MÁS VIRAL DE GTA 6 HOY 🚀",
-      "video_title": "LO MÁS VIRAL DE GTA 6 HOY 🚀",
-      "date": "20261128-231738",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-9587159ada07bf41119f",
-      "instagram": null
-    },
-    {
       "key": "f65ffcff627ad9df",
       "title": "¡El ATERRADOR Easter Egg de Silent Hill en GTA 6!",
       "video_title": "¡El ATERRADOR Easter Egg de Silent Hill en GTA 6!",
@@ -2608,6 +2598,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-769f06f7aa6b3b4920c3",
       "instagram": null
+    },
+    {
+      "key": "447842d4ecc0176d",
+      "title": "¡El secreto de Breaking Bad oculto en GTA 6!",
+      "video_title": "¡El secreto de Breaking Bad oculto en GTA 6!",
+      "date": "20261216-075059",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6fcaf9f405798168f62a",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
