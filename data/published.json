@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-052741-westcol_03",
-      "title": "Wilito se dio durísimo al caerse de la mini moto",
-      "date": "20261129-040415",
-      "ts": 1795925453,
-      "tiktok": "v_inbox_file~v2.7713440411880392712",
-      "caption": "Wilito se dio durísimo al caerse de la mini moto #westcol #wilito #caida #laganga #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-052741-westcol_04",
       "title": "La ganga rodando junta por el camino destapado",
       "date": "20261129-040415",
@@ -2609,6 +2600,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-467e12957a032d9a6c6c",
       "instagram": null
+    },
+    {
+      "key": "071b97d341ae0b6c",
+      "title": "El detalle más triste de GTA 6 que rompe el corazón",
+      "video_title": "El detalle más triste de GTA 6 que rompe el corazón",
+      "date": "20261216-114929",
+      "youtube": "https://youtube.com/shorts/qDokpa3utFE",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-76c5cffcebc57a4dee01",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
