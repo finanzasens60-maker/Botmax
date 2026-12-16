@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "long",
-      "theme": "Secretos",
-      "key": "long-20261128-212901",
-      "title": "GTA seis: ¡Siete Secretos y Easter Eggs Ocultos que NO VISTE!",
-      "video_title": "GTA seis: ¡Siete Secretos y Easter Eggs Ocultos que NO VISTE!",
-      "date": "20261128-212901",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5ee47cb716685f77b67f"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261128",
       "title": "LO MÁS VIRAL DE GTA 6 HOY 🚀",
@@ -2609,6 +2599,15 @@
       "ts": 1797401038,
       "tiktok": "v_inbox_file~v2.7719778412462147605",
       "caption": "Ruta extrema en mini motos por la trocha #Westcol #Motos #LaGanga #GTA6 #fyp"
+    },
+    {
+      "key": "753c54651e935f0c",
+      "title": "Reúnete con Dre'Quan para colarte en la Mansión de Dante en GTA 6 - Walkthrough de Pruebas dantescas en el Capítulo 4 - Eurogamer.es",
+      "video_title": "¡Nuevas misiones filtradas de GTA 6! Mansión de Dante y más",
+      "date": "20261216-063528",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-769f06f7aa6b3b4920c3",
+      "instagram": null
     }
   ]
 }
