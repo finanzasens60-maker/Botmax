@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-014047-westcol_03",
-      "title": "Susto en la rodada con la ganga",
-      "date": "20261201-051204",
-      "ts": 1796102362,
-      "tiktok": "v_inbox_file~v2.7714198564448176135",
-      "caption": "Susto en la rodada con la ganga #westcol #motos #clips #viral #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-014047-westcol_04",
       "title": "Paseando en parejita por el camino destapado",
       "date": "20261201-051204",
@@ -2603,6 +2594,16 @@
       "ts": 1797537169,
       "tiktok": "v_inbox_file~v2.7720362944609110036",
       "caption": "Se cayó una cuatrimoto a la zanja en plena rodada #Westcol #Cuatrimoto #Accidente #LaGanga #GTA6 #fyp"
+    },
+    {
+      "key": "b0931d12b9f26695",
+      "title": "¡El garaje secreto con más de $51,000 en GTA 6!",
+      "video_title": "¡El garaje secreto con más de $51,000 en GTA 6!",
+      "date": "20261217-204917",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7db356da26290b4af42d",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
