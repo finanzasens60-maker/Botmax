@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-014047-westcol_04",
-      "title": "Paseando en parejita por el camino destapado",
-      "date": "20261201-051204",
-      "ts": 1796102400,
-      "tiktok": "v_inbox_file~v2.7714200298507782162",
-      "caption": "Paseando en parejita por el camino destapado #Westcol #LaGanga #Motos #Cuatrimoto #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-014047-westcol_05",
       "title": "Casi se matan en moto y asi reaccionaron",
       "date": "20261201-083333",
@@ -2604,6 +2595,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7db356da26290b4af42d",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "8495fe8400fc0402",
+      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too - Eurogamer.net",
+      "video_title": "GTA 6 HACE HISTORIA: El lanzamiento más GRANDE de Estados Unidos",
+      "date": "20261217-233750",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0ce251822700f8f4b7f2",
+      "instagram": null
     }
   ]
 }
