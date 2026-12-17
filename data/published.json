@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-052741-westcol_06",
-      "title": "Se volcó la cuatrimoto en plena ruta con la ganga",
-      "date": "20261130-042859",
-      "ts": 1796013159,
-      "tiktok": "v_inbox_file~v2.7713817360062547988",
-      "caption": "Se volcó la cuatrimoto en plena ruta con la ganga #westcol #accidente #cuatrimoto #laganga #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-052741-westcol_07",
       "title": "La ganga de Westcol recorriendo las trochas en moto",
       "date": "20261130-042859",
@@ -2607,6 +2598,16 @@
       "date": "20261217-012539",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d832a2b64be6c6a1eaf3",
+      "instagram": null
+    },
+    {
+      "type": "ranking",
+      "key": "ranking-20261217",
+      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! ¿Lucía humillada?",
+      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! ¿Lucía humillada?",
+      "date": "20261217-024428",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2fdac5b185a1ba613a67",
       "instagram": null
     }
   ]
