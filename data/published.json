@@ -1,44 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261130",
-      "title": "¡LO MÁS VIRAL DE GTA 6 HOY! 😱 (Mejores Clips)",
-      "video_title": "¡LO MÁS VIRAL DE GTA 6 HOY! 😱 (Mejores Clips)",
-      "date": "20261130-233448",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-44985e25833fc0b3d478",
-      "instagram": null
-    },
-    {
-      "key": "cbfda374d87b0830",
-      "title": "Cómo encontrar a la SEGUNDA asesina en serie de GTA 6",
-      "video_title": "Cómo encontrar a la SEGUNDA asesina en serie de GTA 6",
-      "date": "20261201-021611",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-579a0799a82fc62e81e6",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-014047-westcol_01",
-      "title": "Se les fue la cuatrimoto al barranco en plena trocha",
-      "date": "20261201-051204",
-      "ts": 1796102282,
-      "tiktok": "v_inbox_file~v2.7714200074972055570",
-      "caption": "Se les fue la cuatrimoto al barranco en plena trocha #Westcol #LaGanga #Cuatrimoto #Accidente #Motos #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-014047-westcol_02",
-      "title": "Caos total en la rodada con la ganga",
-      "date": "20261201-051204",
-      "ts": 1796102331,
-      "tiktok": "v_inbox_file~v2.7714200299300374580",
-      "caption": "Caos total en la rodada con la ganga #westcol #motos #aventura #viral #GTA6 #fyp"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261124-014047-westcol_03",
       "title": "Susto en la rodada con la ganga",
@@ -2605,6 +2567,42 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7f7581cc336bfcc3754f",
       "instagram": null
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_02",
+      "title": "Terminaron volcados en la trocha por buñuelos",
+      "date": "20261217-194343",
+      "ts": 1797537031,
+      "tiktok": "v_inbox_file~v2.7720362409948629012",
+      "caption": "Terminaron volcados en la trocha por buñuelos #westcol #fail #laganga #motos #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_03",
+      "title": "Wilito se dio durísimo al caerse de la mini moto",
+      "date": "20261217-194343",
+      "ts": 1797537082,
+      "tiktok": "v_inbox_file~v2.7720362747544012821",
+      "caption": "Wilito se dio durísimo al caerse de la mini moto #westcol #wilito #caida #laganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_04",
+      "title": "La ganga rodando junta por el camino destapado",
+      "date": "20261217-194343",
+      "ts": 1797537125,
+      "tiktok": "v_inbox_file~v2.7720362944608897044",
+      "caption": "La ganga rodando junta por el camino destapado #westcol #laganga #motos #stunt #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_05",
+      "title": "Se cayó una cuatrimoto a la zanja en plena rodada",
+      "date": "20261217-194343",
+      "ts": 1797537169,
+      "tiktok": "v_inbox_file~v2.7720362944609110036",
+      "caption": "Se cayó una cuatrimoto a la zanja en plena rodada #Westcol #Cuatrimoto #Accidente #LaGanga #GTA6 #fyp"
     }
   ]
 }
