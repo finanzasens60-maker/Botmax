@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-052741-westcol_07",
-      "title": "La ganga de Westcol recorriendo las trochas en moto",
-      "date": "20261130-042859",
-      "ts": 1796013203,
-      "tiktok": "v_inbox_file~v2.7713817508126509077",
-      "caption": "La ganga de Westcol recorriendo las trochas en moto #westcol #laganga #motos #trocha #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-052741-westcol_08",
       "title": "La ganga dominando los caminos destapados en moto",
       "date": "20261130-042859",
@@ -2609,6 +2600,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2fdac5b185a1ba613a67",
       "instagram": null
+    },
+    {
+      "key": "7b81a19e5e9d49a8",
+      "title": "¡El túnel secreto de la prisión en GTA 6!",
+      "video_title": "¡El túnel secreto de la prisión en GTA 6!",
+      "date": "20261217-060335",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7f04e876a308847f4963",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
