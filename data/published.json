@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "long",
-      "theme": "Consejos",
-      "key": "long-20261201-221753",
-      "title": "GTA 6: Guía para Principiantes de Dinero, Autos y Misiones",
-      "video_title": "GTA 6: Guía para Principiantes de Dinero, Autos y Misiones",
-      "date": "20261201-221753",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b4f83f80e89b47b77017"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261202",
       "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! CLIPS ÉPICOS Y FALLOS INCREÍBLES",
@@ -2605,6 +2595,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-dc91c6550da1249526e2",
       "instagram": null
+    },
+    {
+      "key": "585139178a2b303f",
+      "title": "¡CÓMO CONSEGUIR COCAÍNA INFINITA Y DINERO FÁCIL EN GTA 6!",
+      "video_title": "¡CÓMO CONSEGUIR COCAÍNA INFINITA Y DINERO FÁCIL EN GTA 6!",
+      "date": "20261218-205228",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d883d4fde77808eb8198",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
