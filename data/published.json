@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "9708b7f870928871",
-      "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one - Eurogamer.net",
-      "video_title": "¡Descubren nuevo fallo en primera persona en GTA 6!",
-      "date": "20261201-153956",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e2e07d1d4289b23e4e07",
-      "instagram": null
-    },
-    {
       "type": "cola",
       "key": "cola-kick-westcol-20261123-053820-westcol_02",
       "title": "¡Leandro se volcó en la cuatrimoto!",
@@ -2605,6 +2596,16 @@
       "date": "20261217-235712",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-56a3118c8642298a64d8"
+    },
+    {
+      "key": "a6b236690069e0c9",
+      "title": "¡Haz esto antes del Capítulo 5 en GTA 6!",
+      "video_title": "¡Haz esto antes del Capítulo 5 en GTA 6!",
+      "date": "20261218-053431",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d150638d7e50377bcc76",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
