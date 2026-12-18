@@ -1,43 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261202",
-      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! CLIPS ÉPICOS Y FALLOS INCREÍBLES",
-      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! CLIPS ÉPICOS Y FALLOS INCREÍBLES",
-      "date": "20261202-001228",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2370b0907953d84b10ca",
-      "instagram": null
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-014047-westcol_06",
-      "title": "Asi quedo despues del choque en la ruta",
-      "date": "20261202-083335",
-      "ts": 1796200736,
-      "tiktok": "v_inbox_file~v2.7714622861834602502",
-      "caption": "Asi quedo despues del choque en la ruta #westcol #accidente #clipsvirales #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-211424-westcol_02",
-      "title": "El momento de la caída en cuatrimoto en la ruta",
-      "date": "20261202-083335",
-      "ts": 1796200786,
-      "tiktok": "v_inbox_file~v2.7714622793836595252",
-      "caption": "El momento de la caída en cuatrimoto en la ruta #westcol #caidas #motos #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-135118-westcol_01",
-      "title": "Un seguidor tumbo a Westcol mientras andaba en minimoto",
-      "date": "20261202-083335",
-      "ts": 1796200852,
-      "tiktok": "v_inbox_file~v2.7714623407672805377",
-      "caption": "Un seguidor tumbo a Westcol mientras andaba en minimoto #Westcol #Minimotos #Anecdota #Colombia #GTA6 #fyp"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261123-135118-westcol_02",
       "title": "La ganga se despide tras completar más de 70 horas en directo",
@@ -2605,6 +2568,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d883d4fde77808eb8198",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_07",
+      "title": "La ganga de Westcol recorriendo las trochas en moto",
+      "date": "20261218-215625",
+      "ts": 1797631418,
+      "tiktok": "v_inbox_file~v2.7720767914743547924",
+      "caption": "La ganga de Westcol recorriendo las trochas en moto #westcol #laganga #motos #trocha #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_08",
+      "title": "La ganga dominando los caminos destapados en moto",
+      "date": "20261218-215625",
+      "ts": 1797631463,
+      "tiktok": "v_inbox_file~v2.7720768124987164693",
+      "caption": "La ganga dominando los caminos destapados en moto #westcol #motos #laganga #offroad #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_09",
+      "title": "Rodando en minimoto por la carretera de montaña",
+      "date": "20261218-215625",
+      "ts": 1797631514,
+      "tiktok": "v_inbox_file~v2.7720768333767002133",
+      "caption": "Rodando en minimoto por la carretera de montaña #westcol #pitbike #laganga #minimoto #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-052741-westcol_10",
+      "title": "Alistando las motos para salir a rodar por la finca",
+      "date": "20261218-215625",
+      "ts": 1797631560,
+      "tiktok": "v_inbox_file~v2.7720768483172288564",
+      "caption": "Alistando las motos para salir a rodar por la finca #westcol #laganga #motos #finca #GTA6 #fyp"
     }
   ]
 }
