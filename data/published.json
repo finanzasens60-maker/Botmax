@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-014047-westcol_05",
-      "title": "Casi se matan en moto y asi reaccionaron",
-      "date": "20261201-083333",
-      "ts": 1796114388,
-      "tiktok": "v_inbox_file~v2.7714251470526547989",
-      "caption": "Casi se matan en moto y asi reaccionaron #westcol #motos #parche #sustos #GTA6 #fyp"
-    },
-    {
       "key": "9708b7f870928871",
       "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one - Eurogamer.net",
       "video_title": "¡Descubren nuevo fallo en primera persona en GTA 6!",
@@ -2604,6 +2595,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0ce251822700f8f4b7f2",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Trucos",
+      "key": "long-20261217-235712",
+      "title": "Trucos y Atajos Confirmados para GTA VI",
+      "video_title": "Trucos y Atajos Confirmados para GTA VI",
+      "date": "20261217-235712",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-56a3118c8642298a64d8"
     }
   ]
 }
