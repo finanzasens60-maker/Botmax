@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261203",
-      "title": "¡LOS MOMENTOS MÁS VIRALES DE GTA SEIS HOY!",
-      "video_title": "¡LOS MOMENTOS MÁS VIRALES DE GTA SEIS HOY!",
-      "date": "20261203-003048",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-36fb167168b61e00c4ef",
-      "instagram": null
-    },
-    {
       "key": "7b0c6a1c4bfbcae4",
       "title": "La razón por la que no puedes entrar a los casinos en GTA 6",
       "video_title": "La razón por la que no puedes entrar a los casinos en GTA 6",
@@ -2606,6 +2596,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5aa85be8dd79c0c13b94",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Secretos",
+      "key": "long-20261219-233025",
+      "title": "Secretos y Misterios de GTA 6 que Nadie Notó",
+      "video_title": "Secretos y Misterios de GTA 6 que Nadie Notó",
+      "date": "20261219-233025",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6a6383c9534a4b890a18"
     }
   ]
 }
