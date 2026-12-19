@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261123-014125-westcol_02",
-      "title": "Leandro se accidenta con la cuatrimoto en la ruta",
-      "date": "20261202-171000",
-      "youtube": "https://youtube.com/shorts/uIv-z_BZhGI",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261123-014125"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261123-014125-westcol_03",
       "title": "La tragedia de Leandro al volcarse en la cuatrimoto",
       "date": "20261202-171000",
@@ -2605,6 +2597,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e4bb9e12580988786b86",
       "instagram": null
+    },
+    {
+      "key": "ce2b0721e4425d2f",
+      "title": "¡La conspiración más asquerosa oculta en GTA 6!",
+      "video_title": "¡La conspiración más asquerosa oculta en GTA 6!",
+      "date": "20261219-200126",
+      "youtube": "https://youtube.com/shorts/MRqp0hB2Ayk",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-a27685b98d4ffa33d419",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
