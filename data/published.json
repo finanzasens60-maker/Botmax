@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-170545-westcol_05",
-      "title": "La ganga arma un tribunal en el carro para dar consejos",
-      "date": "20261203-171106",
-      "youtube": "https://youtube.com/shorts/W2yeAJNO5NQ",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
-    },
-    {
       "key": "249482ded7b61384",
       "title": "¡El auto más clásico de GTA 3 reaparece en GTA 6!",
       "video_title": "¡El auto más clásico de GTA 3 reaparece en GTA 6!",
@@ -2608,6 +2600,15 @@
       "ts": 1797802876,
       "tiktok": "v_inbox_file~v2.7721504244657883156",
       "caption": "Asi quedo despues del choque en la ruta #westcol #accidente #clipsvirales #GTA6 #fyp"
+    },
+    {
+      "key": "6807ed0aeede22cb",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "video_title": "¡Prohibieron GTA 6 en este país antes de su estreno!",
+      "date": "20261220-233042",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-27d296e9a88c5ea41611",
+      "instagram": null
     }
   ]
 }
