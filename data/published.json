@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-094346-westcol_01",
-      "title": "Leandro cuenta cómo salió volando de la cuatrimoto",
-      "date": "20261203-112943",
-      "ts": 1796297717,
-      "tiktok": "v_inbox_file~v2.7715039587286075412",
-      "caption": "Leandro cuenta cómo salió volando de la cuatrimoto #westcol #laganga #leandro #caida #humor #GTA6 #fyp"
-    },
-    {
       "key": "a3761189a7f0c1f8",
       "title": "GTA 6: Carter Mining Boathouse | Illegal Operation Walkthrough & All Key Valuables - IGN India",
       "video_title": "¿Misiones ilegales filtradas de GTA 6? IGN publica guías",
@@ -2606,6 +2597,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c6cfb928ad6bb29d301a",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "f9bc530786175cd8",
+      "title": "Iran blocks GTA 6 sales citing concerns over sexual content and drug use",
+      "video_title": "¡Prohibieron GTA 6 en este país! ¿Por qué lo bloquearon?",
+      "date": "20261220-174755",
+      "youtube": "https://youtube.com/shorts/myuVTMroEwk",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1fdd189c90f85e5ad0c8",
+      "instagram": null
     }
   ]
 }
