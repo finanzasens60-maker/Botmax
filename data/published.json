@@ -1,45 +1,6 @@
 {
   "items": [
     {
-      "key": "249482ded7b61384",
-      "title": "¡El auto más clásico de GTA 3 reaparece en GTA 6!",
-      "video_title": "¡El auto más clásico de GTA 3 reaparece en GTA 6!",
-      "date": "20261203-184131",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-064356b1d3ab0532c16f",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "key": "a06d70a07ceea5e3",
-      "title": "Todas las recompensas exclusivas de la Ultimate Edition de GTA 6: dónde encontrarlas y cuándo se desbloquean - Diario AS",
-      "video_title": "¡Todo sobre la Ultimate Edition, armas y Easter eggs de GTA 6!",
-      "date": "20261203-220016",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cc18ff202a694a803f9e",
-      "instagram": null
-    },
-    {
-      "type": "ranking",
-      "key": "ranking-20261204",
-      "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Clips locos y momentos épicos",
-      "video_title": "¡LO MÁS VIRAL DE GTA SEIS HOY! Clips locos y momentos épicos",
-      "date": "20261204-002015",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-eea1f6f3323e1beb61dd",
-      "instagram": null
-    },
-    {
-      "key": "d406d2dd6f92a09c",
-      "title": "El secreto de la caja fuerte de Sunrise RV Park en GTA 6",
-      "video_title": "El secreto de la caja fuerte de Sunrise RV Park en GTA 6",
-      "date": "20261204-024106",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-3e98052f062260869c08",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261123-094346-westcol_02",
       "title": "¡Terminaron con la cuatrimoto volteada a un lado de la vía!",
@@ -2609,6 +2570,42 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-27d296e9a88c5ea41611",
       "instagram": null
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-211424-westcol_02",
+      "title": "El momento de la caída en cuatrimoto en la ruta",
+      "date": "20261221-053256",
+      "ts": 1797831572,
+      "tiktok": "v_inbox_file~v2.7721626968306878485",
+      "caption": "El momento de la caída en cuatrimoto en la ruta #westcol #caidas #motos #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_01",
+      "title": "Un seguidor tumbo a Westcol mientras andaba en minimoto",
+      "date": "20261221-053256",
+      "ts": 1797831635,
+      "tiktok": "v_inbox_file~v2.7721626968307042325",
+      "caption": "Un seguidor tumbo a Westcol mientras andaba en minimoto #Westcol #Minimotos #Anecdota #Colombia #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_02",
+      "title": "La ganga se despide tras completar más de 70 horas en directo",
+      "date": "20261221-053256",
+      "ts": 1797831680,
+      "tiktok": "v_inbox_file~v2.7721627500027316245",
+      "caption": "La ganga se despide tras completar más de 70 horas en directo #Westcol #LaGanga #Stream #70Horas #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_03",
+      "title": "El eufórico cierre de la ganga tras 70 horas en vivo",
+      "date": "20261221-053256",
+      "ts": 1797831737,
+      "tiktok": "v_inbox_file~v2.7721627810615494677",
+      "caption": "El eufórico cierre de la ganga tras 70 horas en vivo #Westcol #LaGanga #Streamer #Motos #GTA6 #fyp"
     }
   ]
 }
