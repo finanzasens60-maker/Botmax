@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261122-170545-westcol_08",
-      "title": "Westcol y su grupo paseando al aire libre",
-      "date": "20261204-191631",
-      "youtube": "https://youtube.com/shorts/xd7X4X9q4H0",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261122-170545-westcol_09",
       "title": "Westcol recorriendo las instalaciones de noche",
       "date": "20261204-191631",
@@ -2602,6 +2594,16 @@
       "ts": 1797892978,
       "tiktok": "v_inbox_file~v2.7721890939425507346",
       "caption": "Westcol y la ganga en peligro por una caída en el carro #westcol #laganga #susto #streamer #GTA6 #fyp"
+    },
+    {
+      "key": "4c5ece533482ef2e",
+      "title": "¡El secreto de los CONTENEDORES AMARILLOS en GTA 6!",
+      "video_title": "¡El secreto de los CONTENEDORES AMARILLOS en GTA 6!",
+      "date": "20261221-231828",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-07cdc31d45eda3b16756",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
