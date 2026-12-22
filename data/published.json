@@ -1,41 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_01",
-      "title": "Westcol y la ganga debaten sobre las invitadas del show",
-      "date": "20261204-191631",
-      "youtube": "https://youtube.com/shorts/NSsjoBxjmRA",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_02",
-      "title": "La única mujer de la ganga habla de su papel en el grupo",
-      "date": "20261204-191631",
-      "youtube": "https://youtube.com/shorts/sj13Bd4e5nk",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "key": "8aeb31ebfc74f867",
-      "title": "Where to find Satan in GTA 6",
-      "video_title": "¿Cómo encontrar a Satanás en GTA 6? Ubicación y secreto",
-      "date": "20261204-205916",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-07c00fb10fce73d75999",
-      "instagram": null
-    },
-    {
-      "type": "ranking",
-      "key": "ranking-20261204",
-      "title": "LO MÁS VIRAL DE GTA SEIS HOY | TOP 5 CLIPS",
-      "video_title": "LO MÁS VIRAL DE GTA SEIS HOY | TOP 5 CLIPS",
-      "date": "20261204-233001",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d44ce5ebda9a1a7345e0",
-      "instagram": null
-    },
-    {
       "key": "9d4d65d6734b6f61",
       "title": "¡Encuentran el departamento de Dexter en GTA 6!",
       "video_title": "¡Encuentran el departamento de Dexter en GTA 6!",
@@ -2605,6 +2570,42 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-76d082e064ec93b5eba7",
       "instagram": null
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_05",
+      "title": "Accidente en la trocha durante la ruta en minimotos",
+      "date": "20261222-064043",
+      "ts": 1797922050,
+      "tiktok": "v_inbox_file~v2.7722015896713283636",
+      "caption": "Accidente en la trocha durante la ruta en minimotos #Westcol #Caida #Minimotos #Humor #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_06",
+      "title": "El parche organizando un reto extremo con las minimotos",
+      "date": "20261222-064043",
+      "ts": 1797922100,
+      "tiktok": "v_inbox_file~v2.7722015899666057234",
+      "caption": "El parche organizando un reto extremo con las minimotos #Westcol #Reto #Minimotos #Ganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-135118-westcol_07",
+      "title": "El agradecimiento de la ganga tras terminar el directo",
+      "date": "20261222-064043",
+      "ts": 1797922145,
+      "tiktok": "v_inbox_file~v2.7722016114791925812",
+      "caption": "El agradecimiento de la ganga tras terminar el directo #Westcol #LaGanga #Directo #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_01",
+      "title": "Leandro cuenta cómo salió volando de la cuatrimoto",
+      "date": "20261222-064043",
+      "ts": 1797922197,
+      "tiktok": "v_inbox_file~v2.7722016303749498887",
+      "caption": "Leandro cuenta cómo salió volando de la cuatrimoto #westcol #laganga #leandro #caida #humor #GTA6 #fyp"
     }
   ]
 }
