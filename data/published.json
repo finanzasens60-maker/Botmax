@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261122-170545-westcol_09",
-      "title": "Westcol recorriendo las instalaciones de noche",
-      "date": "20261204-191631",
-      "youtube": "https://youtube.com/shorts/Sa6f0wJMsmo",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261122-132201-westcol_01",
       "title": "Westcol y la ganga debaten sobre las invitadas del show",
       "date": "20261204-191631",
@@ -2604,6 +2596,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-07cdc31d45eda3b16756",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "f3a3a77b5f225caa",
+      "title": "La Cascara Motel GTA 6 Safe Code and All Key Valuables Locations - VICE",
+      "video_title": "¡El secreto del motel La Cáscara en GTA 6!",
+      "date": "20261222-020825",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-76d082e064ec93b5eba7",
+      "instagram": null
     }
   ]
 }
