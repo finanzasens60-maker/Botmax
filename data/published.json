@@ -1,100 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-094346-westcol_08",
-      "title": "¡Estrellaron la cuatrimoto de la ganga contra el barranco!",
-      "date": "20261205-115249",
-      "ts": 1796471918,
-      "tiktok": "v_inbox_file~v2.7715787783927793716",
-      "caption": "¡Estrellaron la cuatrimoto de la ganga contra el barranco! #Westcol #LaGanga #Cuatrimoto #Fail #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-094346-westcol_09",
-      "title": "Revisando la conexión del stream afuera de la casa",
-      "date": "20261205-115249",
-      "ts": 1796471957,
-      "tiktok": "v_inbox_file~v2.7715787984180496390",
-      "caption": "Revisando la conexión del stream afuera de la casa #westcol #stream #laganga #en #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-094346-westcol_10",
-      "title": "La ganga se despide tras completar las 72 horas",
-      "date": "20261205-115249",
-      "ts": 1796471997,
-      "tiktok": "v_inbox_file~v2.7715788134424004609",
-      "caption": "La ganga se despide tras completar las 72 horas #westcol #laganga #72horas #streamer #GTA6 #fyp"
-    },
-    {
-      "key": "7484ea3cb6bd2822",
-      "title": "Guía definitiva para jugar a GTA 6 desde (casi) cualquier lugar tanto en Xbox como en PlayStation - elsotanoperdido",
-      "video_title": "¿CÓMO JUGAR GTA 6 DESDE CUALQUIER LUGAR? Novedades y Trucos",
-      "date": "20261205-142053",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fe856cd5ef9787634f91",
-      "instagram": null
-    },
-    {
-      "key": "2fb1009c6f95c1c1",
-      "title": "¡El secreto del transporte público en GTA 6!",
-      "video_title": "¡El secreto del transporte público en GTA 6!",
-      "date": "20261205-173052",
-      "youtube": "https://youtube.com/shorts/d20zvxKL3OE",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-5ab33b527e50ffd2e667",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_03",
-      "title": "Westcol prende la fiesta y defiende el ambiente en la chiva",
-      "date": "20261205-202706",
-      "youtube": "https://youtube.com/shorts/DA2039QEuwM",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_04",
-      "title": "¡Samy descontrolado en la discoteca junto a Westcol!",
-      "date": "20261205-202706",
-      "youtube": "https://youtube.com/shorts/7Fm9QZHYvoA",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_05",
-      "title": "¡Motos de agua a toda velocidad con la ganga!",
-      "date": "20261205-202706",
-      "youtube": "https://youtube.com/shorts/HLqvOYvJEjk",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_06",
-      "title": "¡Intensa discusión entre una invitada y uno del parche!",
-      "date": "20261205-202706",
-      "youtube": "https://youtube.com/shorts/iiZpRJLs8PY",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_07",
-      "title": "Fiesta desenfrenada en la chiva con la ganga",
-      "date": "20261205-202706",
-      "youtube": "https://youtube.com/shorts/kuLa0yx9eKE",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_08",
-      "title": "Uno del parche confiesa si ha rogado por amor",
-      "date": "20261205-202706",
-      "youtube": "https://youtube.com/shorts/196uOZ65p_0",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
       "type": "cola",
       "key": "cola-kick-westcol-20261122-132201-westcol_09",
       "title": "¿Una mujer no puede ponerse la camisa de otro hombre?",
@@ -2606,6 +2512,95 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-13c58019e2fa9c8e2ecd",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-210304-westcol_08",
+      "title": "Rumba intensa a bordo de la chiva rumbera",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/1Mbem-RIjA8",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-210304"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-210304-westcol_09",
+      "title": "La ganga habla sobre lo que pasó anoche en la finca",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/qJ4PpJ6vtT8",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-210304"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-170545-westcol_01",
+      "title": "Leandro confiesa lo que le gusta de Katy Cardona",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/a3sPCrL62l4",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-170545-westcol_02",
+      "title": "Momento caótico cuando un miembro de la ganga termina en el suelo",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/W66rt4eCMoA",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-170545-westcol_03",
+      "title": "Así nació La Ganga: el origen que empezó como un meme",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/N6W3QqJ5pqs",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-170545-westcol_04",
+      "title": "Westcol y la ganga en pleno concierto con el público",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/HtooBnEJX_0",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-170545-westcol_05",
+      "title": "La ganga arma un tribunal en el carro para dar consejos",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/poTU6eVow3w",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-170545-westcol_06",
+      "title": "Westcol habla sobre un evento importante en Panamá",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/xrFFCxEwqbw",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-170545-westcol_07",
+      "title": "Westcol explica los próximos proyectos grandes de la ganga",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/n0bj9lGXgsY",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261122-170545-westcol_08",
+      "title": "Westcol y su grupo paseando al aire libre",
+      "date": "20261222-230145",
+      "youtube": "https://youtube.com/shorts/XtH-Ce1UoiU",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-170545"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_02",
+      "title": "¡Terminaron con la cuatrimoto volteada a un lado de la vía!",
+      "date": "20261222-230145",
+      "ts": 1797980870,
+      "tiktok": "v_inbox_file~v2.7722268769342720007",
+      "caption": "¡Terminaron con la cuatrimoto volteada a un lado de la vía! #westcol #laganga #fail #motos #GTA6 #fyp"
     }
   ]
 }
