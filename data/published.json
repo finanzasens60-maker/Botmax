@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_10",
-      "title": "Fiesta descontrolada a bordo de la chiva rumbera",
-      "date": "20261205-202706",
-      "youtube": "https://youtube.com/shorts/GYUAPmAJrxc",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261122-090717-westcol_01",
       "title": "Westcol revela la verdad del negocio detras de sus eventos",
       "date": "20261205-202706",
@@ -2602,6 +2594,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-af4b0f60aea48105ef48",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Consejos",
+      "key": "long-20261223-004657",
+      "title": "GTA seis: Guía definitiva para principiantes y secretos ocultos",
+      "video_title": "GTA seis: Guía definitiva para principiantes y secretos ocultos",
+      "date": "20261223-004657",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-af08867cdd51c0ae7892"
     }
   ]
 }
