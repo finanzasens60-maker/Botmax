@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261122-090717-westcol_02",
-      "title": "Westcol y el parche sufren en el lago tras caer al agua",
-      "date": "20261206-202756",
-      "youtube": "https://youtube.com/shorts/e7VRBoiXk2E",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-090717"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261122-090717-westcol_03",
       "title": "La ganga descontrolada en las motos de agua",
       "date": "20261206-202756",
@@ -2603,6 +2595,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-753edeb791f9d0f84824",
       "instagram": null
+    },
+    {
+      "key": "15dbabe7d6f92811",
+      "title": "¡La APLICACIÓN SECRETA del teléfono en GTA 6!",
+      "video_title": "¡La APLICACIÓN SECRETA del teléfono en GTA 6!",
+      "date": "20261223-213639",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-95ee1459ea24da6fc68b",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
