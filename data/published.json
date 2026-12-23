@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261122-132201-westcol_09",
-      "title": "¿Una mujer no puede ponerse la camisa de otro hombre?",
-      "date": "20261205-202706",
-      "youtube": "https://youtube.com/shorts/RywQPhvK4-Q",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-132201"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261122-132201-westcol_10",
       "title": "Fiesta descontrolada a bordo de la chiva rumbera",
       "date": "20261205-202706",
@@ -2601,6 +2593,15 @@
       "ts": 1797980870,
       "tiktok": "v_inbox_file~v2.7722268769342720007",
       "caption": "¡Terminaron con la cuatrimoto volteada a un lado de la vía! #westcol #laganga #fail #motos #GTA6 #fyp"
+    },
+    {
+      "key": "c59cae50594aa356",
+      "title": "GTA 6 players among those affected by Xbox network outage - wtwcfox",
+      "video_title": "¿La caída de Xbox afectó a GTA 6? Lo que pasó",
+      "date": "20261223-002903",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-af4b0f60aea48105ef48",
+      "instagram": null
     }
   ]
 }
