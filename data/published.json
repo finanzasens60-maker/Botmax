@@ -1,44 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-053820-westcol_01",
-      "title": "Casi se matan en cuatrimoto en la ruta",
-      "date": "20261205-202706",
-      "ts": 1796502822,
-      "tiktok": "v_inbox_file~v2.7715919261839198216",
-      "caption": "Casi se matan en cuatrimoto en la ruta #westcol #ganga #humor #clips #GTA6 #fyp"
-    },
-    {
-      "type": "long",
-      "theme": "Resumen semanal",
-      "key": "long-20261205-213016",
-      "title": "¡Grandes novedades de GTA seis esta semana!",
-      "video_title": "¡Grandes novedades de GTA seis esta semana!",
-      "date": "20261205-213016",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-633143eb9179158897aa"
-    },
-    {
-      "key": "2ec440c345badb20",
-      "title": "GTA 6 devs say they want players to be constantly presented with a feeling of wonder",
-      "video_title": "La ambiciosa meta de Rockstar para GTA 6 revelada por su director",
-      "date": "20261206-014226",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c99556288700d5cd2e81",
-      "instagram": null
-    },
-    {
-      "type": "ranking",
-      "key": "ranking-20261206",
-      "title": "¡Los Momentos Más Virales y Épicos de GTA Seis Hoy!",
-      "video_title": "¡Los Momentos Más Virales y Épicos de GTA Seis Hoy!",
-      "date": "20261206-032750",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-77949b4427b90e0a7ee9",
-      "instagram": null
-    },
-    {
       "key": "3ef54030d56e914f",
       "title": "¡3 detalles increíbles que no viste en GTA 6!",
       "video_title": "¡3 detalles increíbles que no viste en GTA 6!",
@@ -2606,6 +2568,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-dcb7dd09de949f1162bc",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_03",
+      "title": "Leandro explica cómo se estrelló en la cuatrimoto",
+      "date": "20261223-134251",
+      "ts": 1798033768,
+      "tiktok": "v_inbox_file~v2.7722495724725897236",
+      "caption": "Leandro explica cómo se estrelló en la cuatrimoto #westcol #laganga #leandro #accidente #cuatrimoto #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_04",
+      "title": "Así quedó la cuatrimoto después del choque",
+      "date": "20261223-134251",
+      "ts": 1798033825,
+      "tiktok": "v_inbox_file~v2.7722495971766192148",
+      "caption": "Así quedó la cuatrimoto después del choque #westcol #laganga #leandro #cuatrimoto #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_05",
+      "title": "¡Casi se cae Tabique manejando la moto por la trocha!",
+      "date": "20261223-134251",
+      "ts": 1798033871,
+      "tiktok": "v_inbox_file~v2.7722496330097133588",
+      "caption": "¡Casi se cae Tabique manejando la moto por la trocha! #westcol #tabique #motos #laganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-094346-westcol_06",
+      "title": "¡Mensaje de agradecimiento por las 72 horas de directo!",
+      "date": "20261223-134251",
+      "ts": 1798033917,
+      "tiktok": "v_inbox_file~v2.7722496521568012309",
+      "caption": "¡Mensaje de agradecimiento por las 72 horas de directo! #westcol #72horas #laganga #viral #GTA6 #fyp"
     }
   ]
 }
