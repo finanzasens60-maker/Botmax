@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-053820-westcol_06",
-      "title": "El momento en que ayudan a levantar la cuatrimoto",
-      "date": "20261207-023225",
-      "ts": 1796611178,
-      "tiktok": "v_inbox_file~v2.7716385826216724500",
-      "caption": "El momento en que ayudan a levantar la cuatrimoto #Westcol #LaGanga #Cuatrimoto #GTA6 #fyp"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261207",
       "title": "¡LO MÁS VIRAL DE GTA 6 HOY! 😱🔥",
@@ -2605,6 +2596,15 @@
       "ts": 1798138225,
       "tiktok": "v_inbox_file~v2.7722944575232362504",
       "caption": "Casi se matan en cuatrimoto en la ruta #westcol #ganga #humor #clips #GTA6 #fyp"
+    },
+    {
+      "key": "87eaa1e85483233a",
+      "title": "Actor de GTA 6 confiesa que recibió amenazas de muerte de los jugadores por la forma en que su personaje trata a Lucía: “sentían que era su chica” - LEVELUP",
+      "video_title": "¡Amenazan a actor de GTA 6 por culpa de Lucía!",
+      "date": "20261224-193249",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1b52138db2e51aa30ecf",
+      "instagram": null
     }
   ]
 }
