@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261207",
-      "title": "¡LO MÁS VIRAL DE GTA 6 HOY! 😱🔥",
-      "video_title": "¡LO MÁS VIRAL DE GTA 6 HOY! 😱🔥",
-      "date": "20261207-034557",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-93d14a0beb5e8ecdd87d",
-      "instagram": null
-    },
-    {
       "key": "73c0d803b86e37aa",
       "title": "¡Cómo conseguir la MOTO DE FRANKLIN en GTA 6!",
       "video_title": "¡Cómo conseguir la MOTO DE FRANKLIN en GTA 6!",
@@ -2605,6 +2595,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1b52138db2e51aa30ecf",
       "instagram": null
+    },
+    {
+      "key": "ac2f67ef08d24d6c",
+      "title": "¡El SECRETO MILITAR de Jason en GTA 6!",
+      "video_title": "¡El SECRETO MILITAR de Jason en GTA 6!",
+      "date": "20261224-213506",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e6584d071001c37682d8",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
