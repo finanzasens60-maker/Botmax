@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "b7cec517967842b4",
-      "title": "GTA 6: Gear Up and Lab Fees | Gameplay Walkthrough (4K) - IGN India",
-      "video_title": "¿IGN FILTRÓ MISIONES DE GTA 6? Aparecen guías de gameplay",
-      "date": "20261208-030047",
-      "youtube": "https://youtube.com/shorts/N4f3OsN7iMI",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2188ee4b59e18f681c4d",
-      "instagram": null
-    },
-    {
       "type": "cola",
       "key": "cola-kick-westcol-20261122-051809-westcol_02",
       "title": "Westcol y la ganga cantando a todo volumen en la chiva",
@@ -2604,6 +2595,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-72a92fd1f60b44a8983d",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Resumen semanal",
+      "key": "long-20261225-004338",
+      "title": "NOTICIAS GTA 6: ¡Multijugador de 512 Jugadores y Canciones Canceladas!",
+      "video_title": "NOTICIAS GTA 6: ¡Multijugador de 512 Jugadores y Canciones Canceladas!",
+      "date": "20261225-004338",
+      "youtube": "https://youtu.be/Q0UC1oWP1Jw",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-03492a71becb7c392a37"
     }
   ]
 }
