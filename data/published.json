@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-053820-westcol_10",
-      "title": "Paseo en motos por la montaña con la ganga",
-      "date": "20261208-042123",
-      "ts": 1796704144,
-      "tiktok": "v_inbox_file~v2.7716784603411056692",
-      "caption": "Paseo en motos por la montaña con la ganga #westcol #motos #aventura #GTA6 #fyp"
-    },
-    {
       "key": "89da6566941f3f68",
       "title": "¡Un actor de GTA 6 ocultó este secreto durante 5 años!",
       "video_title": "¡Un actor de GTA 6 ocultó este secreto durante 5 años!",
@@ -2606,6 +2597,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2c87b3a701cca80cd5ef",
       "instagram": null
+    },
+    {
+      "key": "0c198c2149619372",
+      "title": "¡Guardó el SECRETO de GTA 6 por 6 AÑOS!",
+      "video_title": "¡Guardó el SECRETO de GTA 6 por 6 AÑOS!",
+      "date": "20261225-213814",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0bf67c7d0023ca427bdb",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
