@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261123-053820-westcol_08",
-      "title": "Así despertaron a un amigo a gritos durante las 72 horas",
-      "date": "20261208-042123",
-      "ts": 1796704054,
-      "tiktok": "v_inbox_file~v2.7716784089843648518",
-      "caption": "Así despertaron a un amigo a gritos durante las 72 horas #Westcol #LaGanga #Bromas #72Horas #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261123-053820-westcol_09",
       "title": "Tuvieron que levantar el cuatrimoto que se volcó",
       "date": "20261208-042123",
@@ -2606,6 +2597,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b8f736d24e7039de7402",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-053820-westcol_02",
+      "title": "¡Leandro se volcó en la cuatrimoto!",
+      "date": "20261225-102521",
+      "ts": 1798194730,
+      "tiktok": "v_inbox_file~v2.7723187302738118664",
+      "caption": "¡Leandro se volcó en la cuatrimoto! #Westcol #Leandro #Cuatrimoto #Accidente #GTA6 #fyp"
     }
   ]
 }
