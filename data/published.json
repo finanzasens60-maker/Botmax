@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261122-013420-westcol_04",
-      "title": "Westcol planea alquilar una chiva en Guatapé",
-      "date": "20261209-034816",
-      "youtube": "https://youtube.com/shorts/11FU6IkPPhw",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-013420"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261122-013420-westcol_05",
       "title": "Debate sobre la privacidad y los problemas de pareja",
       "date": "20261209-034816",
@@ -2601,6 +2593,15 @@
       "ts": 1798247764,
       "tiktok": "v_inbox_file~v2.7723414805717190657",
       "caption": "El momento en que ayudan a levantar la cuatrimoto #Westcol #LaGanga #Cuatrimoto #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-211424-westcol_01",
+      "title": "Leandro se vueltea con la cuatrimoto en pleno directo",
+      "date": "20261226-173935",
+      "ts": 1798307069,
+      "tiktok": "v_inbox_file~v2.7723669644682266630",
+      "caption": "Leandro se vueltea con la cuatrimoto en pleno directo #westcol #accidentes #cuatrimoto #risas #GTA6 #fyp"
     }
   ]
 }
