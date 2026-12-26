@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "6023f00dc6469212",
-      "title": "Es oficial: GTA VI ya se puede jugar sin consola gracias a Xbox Cloud Gaming. Sólo necesitas una Smart TV de Samsung - 3DJuegos México",
-      "video_title": "¡GTA 6 se podrá jugar sin consola en Smart TV de Samsung!",
-      "date": "20261209-044643",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1fa74df347f89255ea3a",
-      "instagram": null
-    },
-    {
       "type": "long",
       "theme": "Trucos",
       "key": "long-20261209-050311",
@@ -2603,6 +2594,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-786a10f3c0b6fd0f2a8c",
       "instagram": null
+    },
+    {
+      "key": "2f6b7a719174ae0e",
+      "title": "¡5 Lugares que Debes REVISITAR en GTA 6 para Recompensas Secretas!",
+      "video_title": "¡5 Lugares que Debes REVISITAR en GTA 6 para Recompensas Secretas!",
+      "date": "20261226-203151",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4ff01a31d95abec0c1b3",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
