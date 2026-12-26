@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "long",
-      "theme": "Trucos",
-      "key": "long-20261209-050311",
-      "title": "Trucos y Secretos de GTA seis: Consejos, Cajas Fuertes y Parches",
-      "video_title": "Trucos y Secretos de GTA seis: Consejos, Cajas Fuertes y Parches",
-      "date": "20261209-050311",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c993fed74b57f2aad456"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261209",
       "title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡REACCIONES ÉPICAS!",
@@ -2604,6 +2594,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4ff01a31d95abec0c1b3",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "a1a870952342cdfa",
+      "title": "All Bulletproof Car Locations In GTA 6 & Where To Find Them - Insider Gaming",
+      "video_title": "¡Dónde encontrar autos blindados y concesionarios en GTA 6!",
+      "date": "20261226-233930",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d7b4a38f91c740cd7d9b",
+      "instagram": null
     }
   ]
 }
