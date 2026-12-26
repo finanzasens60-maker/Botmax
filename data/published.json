@@ -1,14 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261122-013420-westcol_05",
-      "title": "Debate sobre la privacidad y los problemas de pareja",
-      "date": "20261209-034816",
-      "youtube": "https://youtube.com/shorts/aiWXZ9F4XaQ",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261122-013420"
-    },
-    {
       "key": "6023f00dc6469212",
       "title": "Es oficial: GTA VI ya se puede jugar sin consola gracias a Xbox Cloud Gaming. Sólo necesitas una Smart TV de Samsung - 3DJuegos México",
       "video_title": "¡GTA 6 se podrá jugar sin consola en Smart TV de Samsung!",
@@ -2602,6 +2594,15 @@
       "ts": 1798307069,
       "tiktok": "v_inbox_file~v2.7723669644682266630",
       "caption": "Leandro se vueltea con la cuatrimoto en pleno directo #westcol #accidentes #cuatrimoto #risas #GTA6 #fyp"
+    },
+    {
+      "key": "4529316fab761987",
+      "title": "GTA VI esconde una emisora de radio secreta con clásicos de Korn y Linkin Park: así puedes encontrarla y escuchar sus canciones - Futuro Chile",
+      "video_title": "¿Korn y Linkin Park en GTA 6? La emisora secreta del mapa",
+      "date": "20261226-180708",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-786a10f3c0b6fd0f2a8c",
+      "instagram": null
     }
   ]
 }
