@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261209",
-      "title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡REACCIONES ÉPICAS!",
-      "video_title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡REACCIONES ÉPICAS!",
-      "date": "20261209-070304",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-a3d76a65a832faada096",
-      "instagram": null
-    },
-    {
       "key": "9751a5445fa09439",
       "title": "El aterrador secreto de la radio en GTA 6 que pocos notaron",
       "video_title": "El aterrador secreto de la radio en GTA 6 que pocos notaron",
@@ -2603,6 +2593,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d7b4a38f91c740cd7d9b",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Trucos",
+      "key": "long-20261227-000326",
+      "title": "¡Los Mejores Trucos, Códigos y Atajos de GTA Seis!",
+      "video_title": "¡Los Mejores Trucos, Códigos y Atajos de GTA Seis!",
+      "date": "20261227-000326",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-18c4e3385d8d2f8ecae9"
     }
   ]
 }
