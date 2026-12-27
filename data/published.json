@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261210",
-      "title": "LO MÁS VIRAL DE GTA SEIS HOY: Bancos, risas y caos total",
-      "video_title": "LO MÁS VIRAL DE GTA SEIS HOY: Bancos, risas y caos total",
-      "date": "20261210-104416",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-9b5b622726bf5876189d",
-      "instagram": null
-    },
-    {
       "key": "c4867159b917d6ac",
       "title": "¡Cómo conseguir el sombrero de Arthur Morgan en GTA 6!",
       "video_title": "¡Cómo conseguir el sombrero de Arthur Morgan en GTA 6!",
@@ -2599,6 +2589,16 @@
       "ts": 1798400936,
       "tiktok": "v_inbox_file~v2.7724072708786423828",
       "caption": "¡Se fueron de lado! Accidente en cuatrimoto #Westcol #accidente #cuatrimoto #fails #GTA6 #fyp"
+    },
+    {
+      "key": "43e07633cc87dbb5",
+      "title": "¡Médicos reales piden PROHIBIR esto en GTA 6!",
+      "video_title": "¡Médicos reales piden PROHIBIR esto en GTA 6!",
+      "date": "20261227-210326",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-463164c47d448fa0a2fb",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
