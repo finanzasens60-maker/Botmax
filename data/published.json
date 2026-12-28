@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261121-210118-westcol_04",
-      "title": "La ganga se prende de fiesta en la chiva",
-      "date": "20261211-055029",
-      "youtube": "https://youtube.com/shorts/A0IHfFDnE-g",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261121-210118"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261121-210118-westcol_05",
       "title": "Westcol y la ganga cantando a todo volumen",
       "date": "20261211-055029",
@@ -2598,6 +2590,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0c7fc8fd9a9f6c640232",
       "instagram": null
+    },
+    {
+      "key": "c98816068a9f4f40",
+      "title": "El gran secreto del capítulo dos de GTA 6 que cambiará tu partida",
+      "video_title": "El gran secreto del capítulo dos de GTA 6 que cambiará tu partida",
+      "date": "20261228-065238",
+      "youtube": "https://youtube.com/shorts/Q1FcvNCEDEQ",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d04f98c86ad1a4eeb7fa",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
