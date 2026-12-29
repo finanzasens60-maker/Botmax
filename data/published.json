@@ -1,40 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-211743-westcol_05",
-      "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
-      "date": "20261212-144517",
-      "youtube": "https://youtube.com/shorts/5Ba-3pkzdWY",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-172139-westcol_01",
-      "title": "El desmadre en la habitación con la ganga",
-      "date": "20261212-144517",
-      "youtube": "https://youtube.com/shorts/oWExdu_5gzI",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-172139"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-211743-westcol_02",
-      "title": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto",
-      "date": "20261212-144517",
-      "ts": 1797087081,
-      "tiktok": "v_inbox_file~v2.7718429806672676916",
-      "caption": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto #westcol #leandro #accidente #fail #momentosdivertidos #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-211743-westcol_03",
-      "title": "La extraña situación de Leandro en la cama con la ganga",
-      "date": "20261212-144517",
-      "ts": 1797087134,
-      "tiktok": "v_inbox_file~v2.7718430081005307905",
-      "caption": "La extraña situación de Leandro en la cama con la ganga #westcol #leandro #laganga #momentosrandom #streamers #GTA6 #fyp"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261124-211743-westcol_04",
       "title": "La ganga se despide tras 70 horas de directo",
@@ -2590,6 +2556,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-39868c18b2277fa1396d",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_01",
+      "title": "Wilito se cae de la moto en plena ruta",
+      "date": "20261229-171405",
+      "ts": 1798564797,
+      "tiktok": "v_inbox_file~v2.7724776513061308437",
+      "caption": "Wilito se cae de la moto en plena ruta #westcol #wilito #fail #accidentemoto #momentosgraciosos #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-014125-westcol_03",
+      "title": "La tragedia de Leandro al volcarse en la cuatrimoto",
+      "date": "20261229-171405",
+      "ts": 1798564842,
+      "tiktok": "v_inbox_file~v2.7724776593100572673",
+      "caption": "La tragedia de Leandro al volcarse en la cuatrimoto #Westcol #Leandro #Tragedia #Cuatrimoto #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-014125-westcol_04",
+      "title": "Willito sufre una caída en pit bike y muestra la raspadura",
+      "date": "20261229-171405",
+      "ts": 1798564888,
+      "tiktok": "v_inbox_file~v2.7724776997683054613",
+      "caption": "Willito sufre una caída en pit bike y muestra la raspadura #westcol #willito #caida #minimoto #laganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261123-014125-westcol_05",
+      "title": "Leandro volando en cuatrimoto por la montaña",
+      "date": "20261229-171405",
+      "ts": 1798564928,
+      "tiktok": "v_inbox_file~v2.7724777190218336277",
+      "caption": "Leandro volando en cuatrimoto por la montaña #Westcol #LaGanga #Cuatrimoto #Motos #GTA6 #fyp"
     }
   ]
 }
