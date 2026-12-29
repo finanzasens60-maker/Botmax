@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "long",
-      "theme": "Secretos",
-      "key": "long-20261211-103750",
-      "title": "¡7 SECRETOS Y EASTER EGGS OCULTOS QUE NO NOTASTE EN GTA SEIS!",
-      "video_title": "¡7 SECRETOS Y EASTER EGGS OCULTOS QUE NO NOTASTE EN GTA SEIS!",
-      "date": "20261211-103750",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fa671b545413216eb174"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261211",
       "title": "¡LO MÁS VIRAL DE GTA SEIS HOY! CLIPS INCREÍBLES",
@@ -2600,6 +2590,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-115e8d079d0b99eafb3d",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "9e67f31777864bef",
+      "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+      "video_title": "¡Demandaron a Rockstar Games por este personaje de GTA 6!",
+      "date": "20261229-025652",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-31a50c54dbff1b159faf",
+      "instagram": null
     }
   ]
 }
