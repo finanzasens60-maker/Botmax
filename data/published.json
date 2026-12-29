@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-211743-westcol_05",
-      "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
-      "date": "20261212-144517",
-      "ts": 1797087229,
-      "tiktok": "v_inbox_file~v2.7718430428721629204",
-      "caption": "Westcol y la ganga en el campo: ¡No me lo recuerdes! #westcol #laganga #aventura #risas #GTA6 #fyp"
-    },
-    {
       "key": "87891a35aed9afd6",
       "title": "GTA 6: Todas las misiones del Capítulo 4 y cómo completarlas - Vandal",
       "video_title": "¿Se filtraron misiones del Capítulo 4 de GTA 6?",
@@ -2592,6 +2583,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2d1389ca62815fb8c70e",
       "instagram": null
+    },
+    {
+      "key": "b2e5ede64e951877",
+      "title": "¡El secreto de SCARFACE y su arma oculta en GTA 6!",
+      "video_title": "¡El secreto de SCARFACE y su arma oculta en GTA 6!",
+      "date": "20261229-222843",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cc76b13076debf1719f3",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
