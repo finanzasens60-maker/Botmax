@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-211743-westcol_04",
-      "title": "La ganga se despide tras 70 horas de directo",
-      "date": "20261212-144517",
-      "ts": 1797087181,
-      "tiktok": "v_inbox_file~v2.7718430204930263061",
-      "caption": "La ganga se despide tras 70 horas de directo #westcol #laganga #streamer #final #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-211743-westcol_05",
       "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
       "date": "20261212-144517",
@@ -2592,6 +2583,15 @@
       "ts": 1798564928,
       "tiktok": "v_inbox_file~v2.7724777190218336277",
       "caption": "Leandro volando en cuatrimoto por la montaña #Westcol #LaGanga #Cuatrimoto #Motos #GTA6 #fyp"
+    },
+    {
+      "key": "21d31e9219f21473",
+      "title": "Rockstar Games, demandada por GTA 6: un actor del nuevo Grand Theft Auto defiende que usaron su apariencia sin permiso - Vandal",
+      "video_title": "¡Demandaron a Rockstar Games por GTA 6!",
+      "date": "20261229-204835",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2d1389ca62815fb8c70e",
+      "instagram": null
     }
   ]
 }
