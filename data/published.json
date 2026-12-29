@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "34340aa06fcc6565",
-      "title": "'GTA VI' arrasa en los Game Awards, los Oscar de los videojuegos, con 8 premios, incluido el ansiado título de Juego del Año (GOTY) - 20 Minutos",
-      "video_title": "¡GTA 6 gana el Juego del Año y se lleva 8 premios históricos!",
-      "date": "20261211-101418",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-e961ffcc7f6e3e4d425d",
-      "instagram": null
-    },
-    {
       "type": "long",
       "theme": "Secretos",
       "key": "long-20261211-103750",
@@ -2599,6 +2590,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-3044c32471629754b7f1",
       "instagram": null
+    },
+    {
+      "key": "7af19f64127cc702",
+      "title": "¡Gana $200,000 en 20 SEGUNDOS en GTA 6 con este TRUCO!",
+      "video_title": "¡Gana $200,000 en 20 SEGUNDOS en GTA 6 con este TRUCO!",
+      "date": "20261229-005006",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-115e8d079d0b99eafb3d",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
