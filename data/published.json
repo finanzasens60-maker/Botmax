@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "key": "87891a35aed9afd6",
-      "title": "GTA 6: Todas las misiones del Capítulo 4 y cómo completarlas - Vandal",
-      "video_title": "¿Se filtraron misiones del Capítulo 4 de GTA 6?",
-      "date": "20261213-051517",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-83d17636e991ffc05bfb",
-      "instagram": null
-    },
-    {
       "type": "cola",
       "key": "cola-kick-westcol-20261124-172139-westcol_02",
       "title": "La ganga posando para las fotos afuera",
@@ -2593,6 +2584,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-cc76b13076debf1719f3",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_02",
+      "title": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto",
+      "date": "20261229-233256",
+      "ts": 1798587506,
+      "tiktok": "v_inbox_file~v2.7724873774365100033",
+      "caption": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto #westcol #leandro #accidente #fail #momentosdivertidos #GTA6 #fyp"
     }
   ]
 }
