@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-211743-westcol_04",
-      "title": "La ganga se despide tras 70 horas de directo",
-      "date": "20261212-144517",
-      "youtube": "https://youtube.com/shorts/DkVZcTAxQI4",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-211743"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-211743-westcol_05",
       "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
       "date": "20261212-144517",
@@ -2588,6 +2580,16 @@
       "date": "20261229-070030",
       "youtube": "https://youtube.com/shorts/8HVvMl_pdWg",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/video-20261227-060013"
+    },
+    {
+      "key": "8c065677694d1018",
+      "title": "¡Elimina los BORDES OSCUROS de GTA 6 con este ajuste secreto!",
+      "video_title": "¡Elimina los BORDES OSCUROS de GTA 6 con este ajuste secreto!",
+      "date": "20261229-071808",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-39868c18b2277fa1396d",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
