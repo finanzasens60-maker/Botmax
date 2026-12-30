@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-134031-westcol_01",
-      "title": "La reacción épica de la ganga ante un momento insólito",
-      "date": "20261213-212807",
-      "ts": 1797197745,
-      "tiktok": "v_inbox_file~v2.7718905163343333394",
-      "caption": "La reacción épica de la ganga ante un momento insólito #westcol #laganga #clips #viral #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-134031-westcol_02",
       "title": "El accidente en cuatrimoto que sorprendió a todos",
       "date": "20261213-212807",
@@ -2591,6 +2582,16 @@
       "ts": 1798665936,
       "tiktok": "v_inbox_file~v2.7725210801283385345",
       "caption": "El desmadre en la habitación con la ganga #westcol #clips #humor #stream #GTA6 #fyp"
+    },
+    {
+      "key": "8501f1f7d0d9befa",
+      "title": "¡Encuentra la Casa de Navidad Oculta en GTA 6!",
+      "video_title": "¡Encuentra la Casa de Navidad Oculta en GTA 6!",
+      "date": "20261230-223519",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b3c4ca54c246a1723d9b",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
