@@ -1,44 +1,6 @@
 {
   "items": [
     {
-      "type": "ranking",
-      "key": "ranking-20261213",
-      "title": "¡Lo Más Viral de GTA seis Hoy! Los 5 Clips Más Épicos",
-      "video_title": "¡Lo Más Viral de GTA seis Hoy! Los 5 Clips Más Épicos",
-      "date": "20261213-094549",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-0016cd8e9419be7cc86b",
-      "instagram": null
-    },
-    {
-      "key": "f636a38b932e917b",
-      "title": "¡El secreto de Gomez el gato no-muerto en GTA 6!",
-      "video_title": "¡El secreto de Gomez el gato no-muerto en GTA 6!",
-      "date": "20261213-133420",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-1c047b1ea2301aa09b88",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-172139-westcol_02",
-      "title": "La ganga posando para las fotos afuera",
-      "date": "20261213-212807",
-      "ts": 1797197658,
-      "tiktok": "v_inbox_file~v2.7718904750062028852",
-      "caption": "La ganga posando para las fotos afuera #westcol #laganga #momentos #streamer #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-172139-westcol_03",
-      "title": "La ganga reunida afuera analizando la situación",
-      "date": "20261213-212807",
-      "ts": 1797197708,
-      "tiktok": "v_inbox_file~v2.7718904856924178440",
-      "caption": "La ganga reunida afuera analizando la situación #westcol #laganga #directo #twitch #GTA6 #fyp"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261124-134031-westcol_01",
       "title": "La reacción épica de la ganga ante un momento insólito",
@@ -2593,6 +2555,42 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-942cc1757e4462c17fb8",
       "instagram": null
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_03",
+      "title": "La extraña situación de Leandro en la cama con la ganga",
+      "date": "20261230-211933",
+      "ts": 1798665808,
+      "tiktok": "v_inbox_file~v2.7725210114684323860",
+      "caption": "La extraña situación de Leandro en la cama con la ganga #westcol #leandro #laganga #momentosrandom #streamers #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_04",
+      "title": "La ganga se despide tras 70 horas de directo",
+      "date": "20261230-211933",
+      "ts": 1798665853,
+      "tiktok": "v_inbox_file~v2.7725210268908800052",
+      "caption": "La ganga se despide tras 70 horas de directo #westcol #laganga #streamer #final #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-211743-westcol_05",
+      "title": "Westcol y la ganga en el campo: ¡No me lo recuerdes!",
+      "date": "20261230-211933",
+      "ts": 1798665898,
+      "tiktok": "v_inbox_file~v2.7725210581090748436",
+      "caption": "Westcol y la ganga en el campo: ¡No me lo recuerdes! #westcol #laganga #aventura #risas #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-172139-westcol_01",
+      "title": "El desmadre en la habitación con la ganga",
+      "date": "20261230-211933",
+      "ts": 1798665936,
+      "tiktok": "v_inbox_file~v2.7725210801283385345",
+      "caption": "El desmadre en la habitación con la ganga #westcol #clips #humor #stream #GTA6 #fyp"
     }
   ]
 }
