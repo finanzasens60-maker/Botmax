@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-172139-westcol_03",
-      "title": "La ganga reunida afuera analizando la situación",
-      "date": "20261213-055747",
-      "youtube": "https://youtube.com/shorts/dpwikUH4sqg",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-172139"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-134031-westcol_01",
       "title": "La reacción épica de la ganga ante un momento insólito",
       "date": "20261213-055747",
@@ -2594,6 +2586,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ff348553db6f883f5a20",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Secretos",
+      "key": "long-20261230-013522",
+      "title": "Siete secretos y misterios ocultos de GTA seis que no viste",
+      "video_title": "Siete secretos y misterios ocultos de GTA seis que no viste",
+      "date": "20261230-013522",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-be3245efb809023ca9c7"
     }
   ]
 }
