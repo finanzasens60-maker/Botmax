@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "type": "long",
-      "theme": "Consejos",
-      "key": "long-20261213-085652",
-      "title": "Consejos de GTA 6 para Principiantes: Dinero, Autos y Misiones",
-      "video_title": "Consejos de GTA 6 para Principiantes: Dinero, Autos y Misiones",
-      "date": "20261213-085652",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-8794f5f281a88cafd88b"
-    },
-    {
       "type": "ranking",
       "key": "ranking-20261213",
       "title": "¡Lo Más Viral de GTA seis Hoy! Los 5 Clips Más Épicos",
@@ -2594,6 +2584,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-33d8832c18d0cea0c704",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "8a8103f152fc61d5",
+      "title": "Un actor demanda a Rockstar por usar su imagen para crear un personaje en GTA 6... y ya le han respondido - VidaExtra",
+      "video_title": "¡Demandan a Rockstar por un personaje de GTA 6!",
+      "date": "20261230-201629",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-942cc1757e4462c17fb8",
+      "instagram": null
     }
   ]
 }
