@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-172139-westcol_02",
-      "title": "La ganga posando para las fotos afuera",
-      "date": "20261213-055747",
-      "youtube": "https://youtube.com/shorts/Ll5zO6YTqRU",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-172139"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-172139-westcol_03",
       "title": "La ganga reunida afuera analizando la situación",
       "date": "20261213-055747",
@@ -2593,6 +2585,15 @@
       "ts": 1798587506,
       "tiktok": "v_inbox_file~v2.7724873774365100033",
       "caption": "¡Casi se nos mata! El accidente de Leandro en cuatrimoto #westcol #leandro #accidente #fail #momentosdivertidos #GTA6 #fyp"
+    },
+    {
+      "key": "91a22014608dfded",
+      "title": "If you’re not playing Grand Theft Auto 6 as a buff Lucia and jacked-up Jason, you’re doing it wrong - GameSpew",
+      "video_title": "¿Vas a poner mamadísimos a Lucía y Jason en GTA 6?",
+      "date": "20261230-012022",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ff348553db6f883f5a20",
+      "instagram": null
     }
   ]
 }
