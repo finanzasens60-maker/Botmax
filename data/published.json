@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-134031-westcol_03",
-      "title": "Diversión y baile con la ganga en el exterior",
-      "date": "20261214-135907",
-      "ts": 1797257111,
-      "tiktok": "v_inbox_file~v2.7719160328335984646",
-      "caption": "Diversión y baile con la ganga en el exterior #westcol #laganga #baile #risas #GTA6 #fyp"
-    },
-    {
       "key": "39174352cc9d18c3",
       "title": "¡Dónde encontrar el auto de Cazafantasmas en GTA 6!",
       "video_title": "¡Dónde encontrar el auto de Cazafantasmas en GTA 6!",
@@ -2587,6 +2578,16 @@
       "ts": 1798697918,
       "tiktok": "v_inbox_file~v2.7725348253852436501",
       "caption": "La ganga posando para las fotos afuera #westcol #laganga #momentos #streamer #GTA6 #fyp"
+    },
+    {
+      "key": "f1835d0cd8494a4f",
+      "title": "¡El secreto de la bóveda de Fleeca en GTA 6!",
+      "video_title": "¡El secreto de la bóveda de Fleeca en GTA 6!",
+      "date": "20261231-063711",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-d7fcb816ba913b99723d",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
