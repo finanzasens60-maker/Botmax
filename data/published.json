@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_01",
-      "title": "Casi se voltean en el cuatrimoto en plena trocha",
-      "date": "20261215-115937",
-      "youtube": "https://youtube.com/shorts/IHn11coQ7Kw",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-052741-westcol_02",
       "title": "Terminaron volcados en la trocha por buñuelos",
       "date": "20261215-115937",
@@ -2590,6 +2582,16 @@
       "ts": 1798752555,
       "tiktok": "v_inbox_file~v2.7725582889336899590",
       "caption": "Diversión y baile con la ganga en el exterior #westcol #laganga #baile #risas #GTA6 #fyp"
+    },
+    {
+      "key": "14bcdf19885ca11c",
+      "title": "¡Encuentra el auto más veloz en GTA 6!",
+      "video_title": "¡Encuentra el auto más veloz en GTA 6!",
+      "date": "20261231-221730",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4f53cb6da171f24d127f",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
