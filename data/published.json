@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_02",
-      "title": "Ruta extrema en mini motos por la trocha",
-      "date": "20261216-055553",
-      "ts": 1797401038,
-      "tiktok": "v_inbox_file~v2.7719778412462147605",
-      "caption": "Ruta extrema en mini motos por la trocha #Westcol #Motos #LaGanga #GTA6 #fyp"
-    },
-    {
       "key": "753c54651e935f0c",
       "title": "Reúnete con Dre'Quan para colarte en la Mansión de Dante en GTA 6 - Walkthrough de Pruebas dantescas en el Capítulo 4 - Eurogamer.es",
       "video_title": "¡Nuevas misiones filtradas de GTA 6! Mansión de Dante y más",
@@ -2585,6 +2576,16 @@
       "ts": 1798786350,
       "tiktok": "v_inbox_file~v2.7725727984845375506",
       "caption": "¡Encontramos un METEORITO secreto en GTA 6! #GTA6 #fyp"
+    },
+    {
+      "key": "1f01ce38f1ce55f0",
+      "title": "¡Glitch de Dinero Infinito con HOT DOGS en GTA 6!",
+      "video_title": "¡Glitch de Dinero Infinito con HOT DOGS en GTA 6!",
+      "date": "20270101-070605",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-fd7fdb579745933fb689",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
