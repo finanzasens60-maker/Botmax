@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_03",
-      "title": "Wilito se dio durísimo al caerse de la mini moto",
-      "date": "20261215-115937",
-      "youtube": "https://youtube.com/shorts/tiUGs9gWHTs",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-052741-westcol_04",
       "title": "La ganga rodando junta por el camino destapado",
       "date": "20261215-115937",
@@ -2593,6 +2585,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7b3995afa6f62fda5bd9",
       "instagram": null
+    },
+    {
+      "type": "long",
+      "theme": "Consejos",
+      "key": "long-20270101-014057",
+      "title": "Consejos Esenciales para Principiantes en GTA Seis",
+      "video_title": "Consejos Esenciales para Principiantes en GTA Seis",
+      "date": "20270101-014057",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b3b8bafc4cc176ddae9e"
     }
   ]
 }
