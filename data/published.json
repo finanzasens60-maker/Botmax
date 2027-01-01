@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_02",
-      "title": "Terminaron volcados en la trocha por buñuelos",
-      "date": "20261215-115937",
-      "youtube": "https://youtube.com/shorts/5HvNw1WNvfQ",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-052741-westcol_03",
       "title": "Wilito se dio durísimo al caerse de la mini moto",
       "date": "20261215-115937",
@@ -2592,6 +2584,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-4f53cb6da171f24d127f",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "key": "917c9a1cf4bb889e",
+      "title": "GTA 6 Update History, What Each Patch Fixed",
+      "video_title": "GTA 6: Todos los arreglos del parche del 8 de diciembre",
+      "date": "20270101-012338",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7b3995afa6f62fda5bd9",
+      "instagram": null
     }
   ]
 }
