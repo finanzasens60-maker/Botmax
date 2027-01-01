@@ -1,16 +1,6 @@
 {
   "items": [
     {
-      "key": "447842d4ecc0176d",
-      "title": "¡El secreto de Breaking Bad oculto en GTA 6!",
-      "video_title": "¡El secreto de Breaking Bad oculto en GTA 6!",
-      "date": "20261216-075059",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-6fcaf9f405798168f62a",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
       "key": "05ef765ef4771937",
       "title": "Epic Games COO says AI could build a GTA VI-scale game in months, Sweeney agrees - Inven Global",
       "video_title": "¿GTA 6 hecho en meses? Epic Games dice que sí",
@@ -2586,6 +2576,16 @@
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-9d2c64641e5d0f1d5f84",
       "instagram": null
+    },
+    {
+      "key": "fc19e0082f555c25",
+      "title": "¡El rifle flotante oculto en GTA 6!",
+      "video_title": "¡El rifle flotante oculto en GTA 6!",
+      "date": "20270101-222821",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ba583f47833cd7c977ba",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
