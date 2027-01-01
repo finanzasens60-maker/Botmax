@@ -1,105 +1,6 @@
 {
   "items": [
     {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_04",
-      "title": "La ganga rodando junta por el camino destapado",
-      "date": "20261215-115937",
-      "youtube": "https://youtube.com/shorts/p2tvgkStEtA",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_05",
-      "title": "Se cayó una cuatrimoto a la zanja en plena rodada",
-      "date": "20261215-115937",
-      "youtube": "https://youtube.com/shorts/dsmhrAl2iHE",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_06",
-      "title": "Se volcó la cuatrimoto en plena ruta con la ganga",
-      "date": "20261215-115937",
-      "youtube": "https://youtube.com/shorts/44znF2n-9bY",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-134031-westcol_04",
-      "title": "Carrera de motos con la ganga por el campo",
-      "date": "20261215-115937",
-      "ts": 1797336343,
-      "tiktok": "v_inbox_file~v2.7719500640527009810",
-      "caption": "Carrera de motos con la ganga por el campo #motos #westcol #carrera #laganga #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-134031-westcol_05",
-      "title": "Bromas y descontrol en la habitación con la ganga",
-      "date": "20261215-115937",
-      "ts": 1797336375,
-      "tiktok": "v_inbox_file~v2.7719500788330006535",
-      "caption": "Bromas y descontrol en la habitación con la ganga #westcol #laganga #broma #habitacion #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-134031-westcol_06",
-      "title": "¡Si te caes te levantas y te subes otra vez!",
-      "date": "20261215-115937",
-      "ts": 1797336419,
-      "tiktok": "v_inbox_file~v2.7719500875739416583",
-      "caption": "¡Si te caes te levantas y te subes otra vez! #Westcol #LaGanga #MiniMoto #Humor #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_01",
-      "title": "Listos para arrancar el paseo en motos",
-      "date": "20261215-115937",
-      "ts": 1797336456,
-      "tiktok": "v_inbox_file~v2.7719501045261436935",
-      "caption": "Listos para arrancar el paseo en motos #Westcol #Motos #LaGanga #GTA6 #fyp"
-    },
-    {
-      "key": "54ec411d02bfb7d6",
-      "title": "Descubre las misiones que más pagan en GTA 6",
-      "video_title": "Descubre las misiones que más pagan en GTA 6",
-      "date": "20261215-130342",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b43221d91c2d16005fe4",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
-      "key": "3fe6250bccee75d6",
-      "title": "GTA 6: todas las canciones de Dirty South Classics, la lista de reproducción completa de la emisora de radio - Sortir à Paris",
-      "video_title": "¡Filtran las emisoras de radio de GTA 6 y sus canciones!",
-      "date": "20261215-145920",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-7e7cb282cb1dbd4f3945",
-      "instagram": null
-    },
-    {
-      "type": "ranking",
-      "key": "ranking-20261215",
-      "title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡CAOS TOTAL Y HEADSHOTS!",
-      "video_title": "LO MÁS VIRAL DE GTA SEIS HOY: ¡CAOS TOTAL Y HEADSHOTS!",
-      "date": "20261215-161259",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ec5a4006b296a3e3f465",
-      "instagram": null
-    },
-    {
-      "key": "475e3f2bcdefa5fb",
-      "title": "¡Cómo encontrar a la CHICA FANTASMA en GTA 6!",
-      "video_title": "¡Cómo encontrar a la CHICA FANTASMA en GTA 6!",
-      "date": "20261215-194020",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b782fe2d33f8cfac5732",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
       "type": "tiktok",
       "key": "tt-kick-westcol-20261124-093357-westcol_02",
       "title": "Ruta extrema en mini motos por la trocha",
@@ -2595,6 +2496,95 @@
       "date": "20270101-014057",
       "youtube": null,
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-b3b8bafc4cc176ddae9e"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-134031-westcol_03",
+      "title": "Diversión y baile con la ganga en el exterior",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/ZgwtkPoaVPQ",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-134031"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-134031-westcol_04",
+      "title": "Carrera de motos con la ganga por el campo",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/VwvUoCpzAYQ",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-134031"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-134031-westcol_05",
+      "title": "Bromas y descontrol en la habitación con la ganga",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/YbsINjhdwbk",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-134031"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-134031-westcol_06",
+      "title": "¡Si te caes te levantas y te subes otra vez!",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/xUuwh_xWa7Q",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-134031"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_01",
+      "title": "Listos para arrancar el paseo en motos",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/rOHBL0FXkiY",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_02",
+      "title": "Ruta extrema en mini motos por la trocha",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/dEtpUWo_PgM",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_03",
+      "title": "Toda la ganga rodando en mini motos",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/bZ3qcdtziF4",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_04",
+      "title": "Manejando mini motos en la trocha",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/BIEZgvDuzFk",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_05",
+      "title": "Caravana de mini motos y cuatrimotos",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/zPnNYYNoU8o",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "cola",
+      "key": "cola-kick-westcol-20261124-093357-westcol_06",
+      "title": "Westcol se emociona en medio de la ruta en cuatrimoto",
+      "date": "20270101-064743",
+      "youtube": "https://youtube.com/shorts/R20rls02Dek",
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-093357"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-directo-20261125-013342-clip_unido",
+      "title": "¡Encontramos un METEORITO secreto en GTA 6!",
+      "date": "20270101-064743",
+      "ts": 1798786350,
+      "tiktok": "v_inbox_file~v2.7725727984845375506",
+      "caption": "¡Encontramos un METEORITO secreto en GTA 6! #GTA6 #fyp"
     }
   ]
 }
