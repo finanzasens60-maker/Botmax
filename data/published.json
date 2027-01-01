@@ -1,45 +1,6 @@
 {
   "items": [
     {
-      "key": "05ef765ef4771937",
-      "title": "Epic Games COO says AI could build a GTA VI-scale game in months, Sweeney agrees - Inven Global",
-      "video_title": "¿GTA 6 hecho en meses? Epic Games dice que sí",
-      "date": "20261216-091259",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-dd6f8510b011cfcd209a",
-      "instagram": null
-    },
-    {
-      "type": "long",
-      "theme": "Resumen semanal",
-      "key": "long-20261216-092214",
-      "title": "Noticias de GTA seis: Fecha en PC, DLC de Historia y Trucos de Manejo",
-      "video_title": "Noticias de GTA seis: Fecha en PC, DLC de Historia y Trucos de Manejo",
-      "date": "20261216-092214",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2f0202052d6243239bd5"
-    },
-    {
-      "type": "ranking",
-      "key": "ranking-20261216",
-      "title": "¡Lo más viral de GTA seis hoy! 💥",
-      "video_title": "¡Lo más viral de GTA seis hoy! 💥",
-      "date": "20261216-095738",
-      "youtube": null,
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-467e12957a032d9a6c6c",
-      "instagram": null
-    },
-    {
-      "key": "071b97d341ae0b6c",
-      "title": "El detalle más triste de GTA 6 que rompe el corazón",
-      "video_title": "El detalle más triste de GTA 6 que rompe el corazón",
-      "date": "20261216-114929",
-      "youtube": "https://youtube.com/shorts/qDokpa3utFE",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-76c5cffcebc57a4dee01",
-      "instagram": null,
-      "type": "tip"
-    },
-    {
       "type": "cola",
       "key": "cola-kick-westcol-20261124-052741-westcol_07",
       "title": "La ganga de Westcol recorriendo las trochas en moto",
@@ -2586,6 +2547,42 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-ba583f47833cd7c977ba",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-134031-westcol_04",
+      "title": "Carrera de motos con la ganga por el campo",
+      "date": "20270101-233354",
+      "ts": 1798846721,
+      "tiktok": "v_inbox_file~v2.7725987341805864980",
+      "caption": "Carrera de motos con la ganga por el campo #motos #westcol #carrera #laganga #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-134031-westcol_05",
+      "title": "Bromas y descontrol en la habitación con la ganga",
+      "date": "20270101-233354",
+      "ts": 1798846758,
+      "tiktok": "v_inbox_file~v2.7725987000679155733",
+      "caption": "Bromas y descontrol en la habitación con la ganga #westcol #laganga #broma #habitacion #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-134031-westcol_06",
+      "title": "¡Si te caes te levantas y te subes otra vez!",
+      "date": "20270101-233354",
+      "ts": 1798846798,
+      "tiktok": "v_inbox_file~v2.7725987396474587156",
+      "caption": "¡Si te caes te levantas y te subes otra vez! #Westcol #LaGanga #MiniMoto #Humor #GTA6 #fyp"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-093357-westcol_01",
+      "title": "Listos para arrancar el paseo en motos",
+      "date": "20270101-233354",
+      "ts": 1798846832,
+      "tiktok": "v_inbox_file~v2.7725987812880762900",
+      "caption": "Listos para arrancar el paseo en motos #Westcol #Motos #LaGanga #GTA6 #fyp"
     }
   ]
 }
