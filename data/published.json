@@ -2,15 +2,6 @@
   "items": [
     {
       "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_05",
-      "title": "Caravana de mini motos y cuatrimotos",
-      "date": "20261216-171037",
-      "ts": 1797441611,
-      "tiktok": "v_inbox_file~v2.7719952659628738581",
-      "caption": "Caravana de mini motos y cuatrimotos #Westcol #Motos #Cuatrimoto #GTA6 #fyp"
-    },
-    {
-      "type": "tiktok",
       "key": "tt-kick-westcol-20261124-093357-westcol_06",
       "title": "Westcol se emociona en medio de la ruta en cuatrimoto",
       "date": "20261216-171037",
@@ -2582,6 +2573,16 @@
       "date": "20270102-060328",
       "youtube": "https://youtube.com/shorts/ZJ6H-JQCjDw",
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/video-20270101-205337"
+    },
+    {
+      "key": "094d822eb3f0b56c",
+      "title": "¡Cómo encontrar al ZORRILLO MANCHADO en GTA 6!",
+      "video_title": "¡Cómo encontrar al ZORRILLO MANCHADO en GTA 6!",
+      "date": "20270102-063839",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2499a577c53dd67f479e",
+      "instagram": null,
+      "type": "tip"
     }
   ]
 }
