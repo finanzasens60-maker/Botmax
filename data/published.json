@@ -1,15 +1,6 @@
 {
   "items": [
     {
-      "type": "tiktok",
-      "key": "tt-kick-westcol-20261124-093357-westcol_06",
-      "title": "Westcol se emociona en medio de la ruta en cuatrimoto",
-      "date": "20261216-171037",
-      "ts": 1797441669,
-      "tiktok": "v_inbox_file~v2.7719952857771853845",
-      "caption": "Westcol se emociona en medio de la ruta en cuatrimoto #Westcol #LaGanga #Cuatrimoto #Directo #GTA6 #fyp"
-    },
-    {
       "key": "8cf783cb1f9ea7c5",
       "title": "Rockstar Releases GTA 6's NSFW Real Dimez Song With a Fun Easter Egg That Makes One Version of the Lyrics Official Canon - IGN",
       "video_title": "¡Rockstar lanza canción de GTA 6 con easter egg secreto!",
@@ -2583,6 +2574,15 @@
       "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-2499a577c53dd67f479e",
       "instagram": null,
       "type": "tip"
+    },
+    {
+      "type": "tiktok",
+      "key": "tt-kick-westcol-20261124-093357-westcol_02",
+      "title": "Ruta extrema en mini motos por la trocha",
+      "date": "20270102-133745",
+      "ts": 1798897303,
+      "tiktok": "v_inbox_file~v2.7726204668174682132",
+      "caption": "Ruta extrema en mini motos por la trocha #Westcol #Motos #LaGanga #GTA6 #fyp"
     }
   ]
 }
