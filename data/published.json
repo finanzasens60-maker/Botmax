@@ -2,14 +2,6 @@
   "items": [
     {
       "type": "cola",
-      "key": "cola-kick-westcol-20261124-052741-westcol_07",
-      "title": "La ganga de Westcol recorriendo las trochas en moto",
-      "date": "20261216-171037",
-      "youtube": "https://youtube.com/shorts/IK3k-nCXWfg",
-      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/kick-westcol-20261124-052741"
-    },
-    {
-      "type": "cola",
       "key": "cola-kick-westcol-20261124-052741-westcol_08",
       "title": "La ganga dominando los caminos destapados en moto",
       "date": "20261216-171037",
@@ -2583,6 +2575,15 @@
       "ts": 1798846832,
       "tiktok": "v_inbox_file~v2.7725987812880762900",
       "caption": "Listos para arrancar el paseo en motos #Westcol #Motos #LaGanga #GTA6 #fyp"
+    },
+    {
+      "key": "5aeb7e28bb767670",
+      "title": "Los fans esperan que el CEO de Take-Two anuncie novedades sobre GTA 6 para PC o GTA Online en la conferencia inaugural del CES 2027 - Notebookcheck.org",
+      "video_title": "¿GTA 6 en PC y Online para 2027? La pista del CEO de Take-Two",
+      "date": "20270102-011312",
+      "youtube": null,
+      "release": "https://github.com/finanzasens60-maker/Botmax/releases/tag/untagged-c39c1c6aa7baf5fba626",
+      "instagram": null
     }
   ]
 }
